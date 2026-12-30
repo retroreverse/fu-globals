@@ -1,0 +1,13 @@
+{
+  "file_scope": {
+    "DIALGLO.C": "385f106e6128dff329ccbe88b00f43605518e2b6103f42b6481094f2d02dc020",
+    "FUEDIT.C": "e3d989eefce47759ff1ba0d0df9e425f88e2afdad0d1ff384aacc0923719a6bf",
+    "FUGRAM.C": "04de59d8b51abbbf1d98a23ecff2380c420bd70dfe5f3d87d63503671b90b97e",
+    "FURTKS.C": "eba8ab831be4560c705c60f8cedbc20e4ba78915d03ad7227e4bdfc02030c9d2",
+    "FUTVAR.C": "36d345ac4219ef8831fd7a39a2d241f0eacb288df0e6db183884bd6a2e42f844"
+  },
+  "retained_routines": {
+    "chkact": "959f473a15c211905021ad7153ff1037a5126102da814bb614307e7773103026",
+    "fuglob": "bf1f628475c05e388c4858bc0b1e3ee0bc555eb782b601a0f2b59b6b8e3969bb"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "exports_sha256": "56708d947d351f77987f3a33b4029fc3f27851e1f4a3340f14263d9bd1aad0c5",
+  "file_scope": {
+    "DIALGLO.C": "638d13bd903fea5baddbcb1d596706b6b81228b72566eed26ec6995acc983cf6",
+    "FUEDIT.C": "7c2e1ffa4c96e9a4650595d40a37f2c8080dde189bb5102bb6a7958c2ee28050",
+    "FUGRAM.C": "ed5ea6cbc0263ca28f071589a01765928080b80a77acaea3b457934ada025a21",
+    "FURTKS.C": "df70a7427b96c6dc61fe16650e44047695dbafa8c1574c5ccd9051d7d7b72d64",
+    "FUTVAR.C": "b93dc5a7681b105eed8be7e73293e05f0a45e38084bf97e08be9496ac2084cff"
+  },
+  "retained_routines": {
+    "chkact": "e9733c003ed5ede845bacd73088d062670715abc08e3ade40863b6d8a21136a5",
+    "chkexp": "9c0abfa350f017ceb1fb45c2f6760c00c29f677d2a2bdea8487bc04fe34328c5",
+    "fuglob": "85c7a113e2ddca9f1d819b35dab4dfc6122bcb710a121bb6a8899198cb2b5179",
+    "volser": "b7ac65b760c5bad4342fbbb3c198a6c2338f923c4882439308985fe1c14da155"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "functions_reconciled": 351,
+  "file_scope_order_reconciled": true,
+  "changes": "Recorded identifier/tag substitutions and, on DOS, nine verified goto-to-return substitutions only."
+}

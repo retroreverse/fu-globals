@@ -1,0 +1,46 @@
+[
+  {
+    "site": 11,
+    "return_exact": true
+  },
+  {
+    "site": 10,
+    "return_exact": true
+  },
+  {
+    "site": 9,
+    "return_exact": false
+  },
+  {
+    "site": 8,
+    "return_exact": true
+  },
+  {
+    "site": 7,
+    "return_exact": true
+  },
+  {
+    "site": 6,
+    "return_exact": true
+  },
+  {
+    "site": 5,
+    "return_exact": true
+  },
+  {
+    "site": 4,
+    "return_exact": false
+  },
+  {
+    "site": 3,
+    "return_exact": true
+  },
+  {
+    "site": 2,
+    "return_exact": true
+  },
+  {
+    "site": 1,
+    "return_exact": true
+  }
+]

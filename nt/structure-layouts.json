@@ -1,0 +1,1598 @@
+[
+  {
+    "struct": "fu_config",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_config)",
+    "value": 8224
+  },
+  {
+    "struct": "fu_config",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_config, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_config",
+    "field": "module_name",
+    "base": "",
+    "expression": "offsetof(struct fu_config, module_name)",
+    "value": 30
+  },
+  {
+    "struct": "fu_config",
+    "field": "actcode",
+    "base": "",
+    "expression": "offsetof(struct fu_config, actcode)",
+    "value": 55
+  },
+  {
+    "struct": "fu_config",
+    "field": "demodays",
+    "base": "",
+    "expression": "offsetof(struct fu_config, demodays)",
+    "value": 80
+  },
+  {
+    "struct": "fu_config",
+    "field": "disflag",
+    "base": "",
+    "expression": "offsetof(struct fu_config, disflag)",
+    "value": 81
+  },
+  {
+    "struct": "fu_config",
+    "field": "disdate",
+    "base": "",
+    "expression": "offsetof(struct fu_config, disdate)",
+    "value": 82
+  },
+  {
+    "struct": "fu_config",
+    "field": "version",
+    "base": "",
+    "expression": "offsetof(struct fu_config, version)",
+    "value": 89
+  },
+  {
+    "struct": "fu_config",
+    "field": "master_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, master_key)",
+    "value": 99
+  },
+  {
+    "struct": "fu_config",
+    "field": "logon_invisible_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, logon_invisible_key)",
+    "value": 115
+  },
+  {
+    "struct": "fu_config",
+    "field": "see_invisible_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, see_invisible_key)",
+    "value": 131
+  },
+  {
+    "struct": "fu_config",
+    "field": "audit_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, audit_key)",
+    "value": 147
+  },
+  {
+    "struct": "fu_config",
+    "field": "adult_age_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, adult_age_key)",
+    "value": 163
+  },
+  {
+    "struct": "fu_config",
+    "field": "minor_age_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, minor_age_key)",
+    "value": 179
+  },
+  {
+    "struct": "fu_config",
+    "field": "postal_code_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, postal_code_key)",
+    "value": 195
+  },
+  {
+    "struct": "fu_config",
+    "field": "sysop_flag_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, sysop_flag_key)",
+    "value": 211
+  },
+  {
+    "struct": "fu_config",
+    "field": "go_ask_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, go_ask_key)",
+    "value": 227
+  },
+  {
+    "struct": "fu_config",
+    "field": "logon_user_list_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, logon_user_list_key)",
+    "value": 243
+  },
+  {
+    "struct": "fu_config",
+    "field": "sysop_info_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, sysop_info_key)",
+    "value": 259
+  },
+  {
+    "struct": "fu_config",
+    "field": "staff_info_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, staff_info_key)",
+    "value": 275
+  },
+  {
+    "struct": "fu_config",
+    "field": "page_override_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, page_override_key)",
+    "value": 291
+  },
+  {
+    "struct": "fu_config",
+    "field": "force_message_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, force_message_key)",
+    "value": 307
+  },
+  {
+    "struct": "fu_config",
+    "field": "toggle_globals_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, toggle_globals_key)",
+    "value": 323
+  },
+  {
+    "struct": "fu_config",
+    "field": "private_logon_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, private_logon_key)",
+    "value": 339
+  },
+  {
+    "struct": "fu_config",
+    "field": "private_logoff_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, private_logoff_key)",
+    "value": 355
+  },
+  {
+    "struct": "fu_config",
+    "field": "no_broadcast_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, no_broadcast_key)",
+    "value": 371
+  },
+  {
+    "struct": "fu_config",
+    "field": "no_suspension_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, no_suspension_key)",
+    "value": 387
+  },
+  {
+    "struct": "fu_config",
+    "field": "no_input_lock_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, no_input_lock_key)",
+    "value": 403
+  },
+  {
+    "struct": "fu_config",
+    "field": "copy_password_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, copy_password_key)",
+    "value": 419
+  },
+  {
+    "struct": "fu_config",
+    "field": "credit_surcharge_exempt_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, credit_surcharge_exempt_key)",
+    "value": 435
+  },
+  {
+    "struct": "fu_config",
+    "field": "day_surcharge_exempt_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, day_surcharge_exempt_key)",
+    "value": 451
+  },
+  {
+    "struct": "fu_config",
+    "field": "afk_limit_exempt_key",
+    "base": "",
+    "expression": "offsetof(struct fu_config, afk_limit_exempt_key)",
+    "value": 467
+  },
+  {
+    "struct": "fu_config",
+    "field": "spare1",
+    "base": "",
+    "expression": "offsetof(struct fu_config, spare1)",
+    "value": 483
+  },
+  {
+    "struct": "fu_config",
+    "field": "no_pull_modules",
+    "base": "",
+    "expression": "offsetof(struct fu_config, no_pull_modules)",
+    "value": 899
+  },
+  {
+    "struct": "fu_config",
+    "field": "auto_busy_modules",
+    "base": "",
+    "expression": "offsetof(struct fu_config, auto_busy_modules)",
+    "value": 1399
+  },
+  {
+    "struct": "fu_config",
+    "field": "auto_invisible_modules",
+    "base": "",
+    "expression": "offsetof(struct fu_config, auto_invisible_modules)",
+    "value": 1899
+  },
+  {
+    "struct": "fu_config",
+    "field": "no_go_modules",
+    "base": "",
+    "expression": "offsetof(struct fu_config, no_go_modules)",
+    "value": 2399
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_logon_message",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_logon_message)",
+    "value": 2899
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_logoff_message",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_logoff_message)",
+    "value": 2974
+  },
+  {
+    "struct": "fu_config",
+    "field": "adult_age",
+    "base": "",
+    "expression": "offsetof(struct fu_config, adult_age)",
+    "value": 3052
+  },
+  {
+    "struct": "fu_config",
+    "field": "refused_adult_class",
+    "base": "",
+    "expression": "offsetof(struct fu_config, refused_adult_class)",
+    "value": 3056
+  },
+  {
+    "struct": "fu_config",
+    "field": "refused_minor_class",
+    "base": "",
+    "expression": "offsetof(struct fu_config, refused_minor_class)",
+    "value": 3065
+  },
+  {
+    "struct": "fu_config",
+    "field": "heartbeat_seconds",
+    "base": "",
+    "expression": "offsetof(struct fu_config, heartbeat_seconds)",
+    "value": 3076
+  },
+  {
+    "struct": "fu_config",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_config, flags)",
+    "value": 3080
+  },
+  {
+    "struct": "fu_config",
+    "field": "max_waiting_fugrams",
+    "base": "",
+    "expression": "offsetof(struct fu_config, max_waiting_fugrams)",
+    "value": 3084
+  },
+  {
+    "struct": "fu_config",
+    "field": "fugram_expiry_days",
+    "base": "",
+    "expression": "offsetof(struct fu_config, fugram_expiry_days)",
+    "value": 3088
+  },
+  {
+    "struct": "fu_config",
+    "field": "max_recent_callers",
+    "base": "",
+    "expression": "offsetof(struct fu_config, max_recent_callers)",
+    "value": 3092
+  },
+  {
+    "struct": "fu_config",
+    "field": "max_file_edit_size",
+    "base": "",
+    "expression": "offsetof(struct fu_config, max_file_edit_size)",
+    "value": 3096
+  },
+  {
+    "struct": "fu_config",
+    "field": "shared_editor_count",
+    "base": "",
+    "expression": "offsetof(struct fu_config, shared_editor_count)",
+    "value": 3100
+  },
+  {
+    "struct": "fu_config",
+    "field": "shared_editor_size",
+    "base": "",
+    "expression": "offsetof(struct fu_config, shared_editor_size)",
+    "value": 3104
+  },
+  {
+    "struct": "fu_config",
+    "field": "registry_description",
+    "base": "",
+    "expression": "offsetof(struct fu_config, registry_description)",
+    "value": 3108
+  },
+  {
+    "struct": "fu_config",
+    "field": "email_subject",
+    "base": "",
+    "expression": "offsetof(struct fu_config, email_subject)",
+    "value": 3133
+  },
+  {
+    "struct": "fu_config",
+    "field": "min_credit_transfer",
+    "base": "",
+    "expression": "offsetof(struct fu_config, min_credit_transfer)",
+    "value": 3184
+  },
+  {
+    "struct": "fu_config",
+    "field": "credit_surcharge",
+    "base": "",
+    "expression": "offsetof(struct fu_config, credit_surcharge)",
+    "value": 3188
+  },
+  {
+    "struct": "fu_config",
+    "field": "min_day_transfer",
+    "base": "",
+    "expression": "offsetof(struct fu_config, min_day_transfer)",
+    "value": 3192
+  },
+  {
+    "struct": "fu_config",
+    "field": "day_surcharge",
+    "base": "",
+    "expression": "offsetof(struct fu_config, day_surcharge)",
+    "value": 3196
+  },
+  {
+    "struct": "fu_config",
+    "field": "pause_seconds",
+    "base": "",
+    "expression": "offsetof(struct fu_config, pause_seconds)",
+    "value": 3200
+  },
+  {
+    "struct": "fu_config",
+    "field": "flags2",
+    "base": "",
+    "expression": "offsetof(struct fu_config, flags2)",
+    "value": 3204
+  },
+  {
+    "struct": "fu_config",
+    "field": "spare2",
+    "base": "",
+    "expression": "offsetof(struct fu_config, spare2)",
+    "value": 3208
+  },
+  {
+    "struct": "fu_config",
+    "field": "master_male_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, master_male_foreground)",
+    "value": 3224
+  },
+  {
+    "struct": "fu_config",
+    "field": "master_male_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, master_male_background)",
+    "value": 3232
+  },
+  {
+    "struct": "fu_config",
+    "field": "master_female_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, master_female_foreground)",
+    "value": 3240
+  },
+  {
+    "struct": "fu_config",
+    "field": "master_female_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, master_female_background)",
+    "value": 3248
+  },
+  {
+    "struct": "fu_config",
+    "field": "key_names",
+    "base": "",
+    "expression": "offsetof(struct fu_config, key_names)",
+    "value": 3256
+  },
+  {
+    "struct": "fu_config",
+    "field": "key_male_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, key_male_foreground)",
+    "value": 3336
+  },
+  {
+    "struct": "fu_config",
+    "field": "key_male_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, key_male_background)",
+    "value": 3376
+  },
+  {
+    "struct": "fu_config",
+    "field": "key_female_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, key_female_foreground)",
+    "value": 3416
+  },
+  {
+    "struct": "fu_config",
+    "field": "key_female_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, key_female_background)",
+    "value": 3456
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_male_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_male_foreground)",
+    "value": 3496
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_male_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_male_background)",
+    "value": 3504
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_female_foreground",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_female_foreground)",
+    "value": 3512
+  },
+  {
+    "struct": "fu_config",
+    "field": "default_female_background",
+    "base": "",
+    "expression": "offsetof(struct fu_config, default_female_background)",
+    "value": 3520
+  },
+  {
+    "struct": "fu_config",
+    "field": "swm",
+    "base": "",
+    "expression": "offsetof(struct fu_config, swm)",
+    "value": 3528
+  },
+  {
+    "struct": "fu_config",
+    "field": "swm[0].cmd",
+    "base": "swm",
+    "expression": "offsetof(struct fu_config, swm[0].cmd) - offsetof(struct fu_config, swm)",
+    "value": 0
+  },
+  {
+    "struct": "fu_config",
+    "field": "swm[0].ref",
+    "base": "swm",
+    "expression": "offsetof(struct fu_config, swm[0].ref) - offsetof(struct fu_config, swm)",
+    "value": 200
+  },
+  {
+    "struct": "fu_config",
+    "field": "long_away_description",
+    "base": "",
+    "expression": "offsetof(struct fu_config, long_away_description)",
+    "value": 4728
+  },
+  {
+    "struct": "fu_config",
+    "field": "short_away_description",
+    "base": "",
+    "expression": "offsetof(struct fu_config, short_away_description)",
+    "value": 4753
+  },
+  {
+    "struct": "fu_config",
+    "field": "afk_minutes",
+    "base": "",
+    "expression": "offsetof(struct fu_config, afk_minutes)",
+    "value": 4772
+  },
+  {
+    "struct": "fu_config",
+    "field": "spare3",
+    "base": "",
+    "expression": "offsetof(struct fu_config, spare3)",
+    "value": 4776
+  },
+  {
+    "struct": "fu_user",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_user)",
+    "value": 792
+  },
+  {
+    "struct": "fu_user",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_user, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_user",
+    "field": "last_used",
+    "base": "",
+    "expression": "offsetof(struct fu_user, last_used)",
+    "value": 32
+  },
+  {
+    "struct": "fu_user",
+    "field": "nickname",
+    "base": "",
+    "expression": "offsetof(struct fu_user, nickname)",
+    "value": 36
+  },
+  {
+    "struct": "fu_user",
+    "field": "tagline",
+    "base": "",
+    "expression": "offsetof(struct fu_user, tagline)",
+    "value": 86
+  },
+  {
+    "struct": "fu_user",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_user, flags)",
+    "value": 136
+  },
+  {
+    "struct": "fu_user",
+    "field": "flags2",
+    "base": "",
+    "expression": "offsetof(struct fu_user, flags2)",
+    "value": 140
+  },
+  {
+    "struct": "fu_user",
+    "field": "audit_style",
+    "base": "",
+    "expression": "offsetof(struct fu_user, audit_style)",
+    "value": 144
+  },
+  {
+    "struct": "fu_user",
+    "field": "sender_id",
+    "base": "",
+    "expression": "offsetof(struct fu_user, sender_id)",
+    "value": 145
+  },
+  {
+    "struct": "fu_user",
+    "field": "last_page_user",
+    "base": "",
+    "expression": "offsetof(struct fu_user, last_page_user)",
+    "value": 175
+  },
+  {
+    "struct": "fu_user",
+    "field": "waiting_fugrams",
+    "base": "",
+    "expression": "offsetof(struct fu_user, waiting_fugrams)",
+    "value": 208
+  },
+  {
+    "struct": "fu_user",
+    "field": "page_forward_mode",
+    "base": "",
+    "expression": "offsetof(struct fu_user, page_forward_mode)",
+    "value": 212
+  },
+  {
+    "struct": "fu_user",
+    "field": "suspension_date",
+    "base": "",
+    "expression": "offsetof(struct fu_user, suspension_date)",
+    "value": 216
+  },
+  {
+    "struct": "fu_user",
+    "field": "suspension_time",
+    "base": "",
+    "expression": "offsetof(struct fu_user, suspension_time)",
+    "value": 220
+  },
+  {
+    "struct": "fu_user",
+    "field": "afk_minutes",
+    "base": "",
+    "expression": "offsetof(struct fu_user, afk_minutes)",
+    "value": 224
+  },
+  {
+    "struct": "fu_user",
+    "field": "logon_time",
+    "base": "",
+    "expression": "offsetof(struct fu_user, logon_time)",
+    "value": 228
+  },
+  {
+    "struct": "fu_user",
+    "field": "logon_date",
+    "base": "",
+    "expression": "offsetof(struct fu_user, logon_date)",
+    "value": 232
+  },
+  {
+    "struct": "fu_user",
+    "field": "last_input",
+    "base": "",
+    "expression": "offsetof(struct fu_user, last_input)",
+    "value": 236
+  },
+  {
+    "struct": "fu_user",
+    "field": "work",
+    "base": "",
+    "expression": "offsetof(struct fu_user, work)",
+    "value": 492
+  },
+  {
+    "struct": "fu_user",
+    "field": "newpsw",
+    "base": "",
+    "expression": "offsetof(struct fu_user, newpsw)",
+    "value": 548
+  },
+  {
+    "struct": "fu_user",
+    "field": "fp",
+    "base": "",
+    "expression": "offsetof(struct fu_user, fp)",
+    "value": 560
+  },
+  {
+    "struct": "fu_user",
+    "field": "fb",
+    "base": "",
+    "expression": "offsetof(struct fu_user, fb)",
+    "value": 564
+  },
+  {
+    "struct": "fu_user",
+    "field": "saved_state",
+    "base": "",
+    "expression": "offsetof(struct fu_user, saved_state)",
+    "value": 568
+  },
+  {
+    "struct": "fu_user",
+    "field": "saved_substate",
+    "base": "",
+    "expression": "offsetof(struct fu_user, saved_substate)",
+    "value": 572
+  },
+  {
+    "struct": "fu_user",
+    "field": "module_state",
+    "base": "",
+    "expression": "offsetof(struct fu_user, module_state)",
+    "value": 576
+  },
+  {
+    "struct": "fu_user",
+    "field": "saved_message",
+    "base": "",
+    "expression": "offsetof(struct fu_user, saved_message)",
+    "value": 580
+  },
+  {
+    "struct": "fu_user",
+    "field": "counter1",
+    "base": "",
+    "expression": "offsetof(struct fu_user, counter1)",
+    "value": 584
+  },
+  {
+    "struct": "fu_user",
+    "field": "counter2",
+    "base": "",
+    "expression": "offsetof(struct fu_user, counter2)",
+    "value": 588
+  },
+  {
+    "struct": "fu_user",
+    "field": "counter3",
+    "base": "",
+    "expression": "offsetof(struct fu_user, counter3)",
+    "value": 592
+  },
+  {
+    "struct": "fu_user",
+    "field": "total",
+    "base": "",
+    "expression": "offsetof(struct fu_user, total)",
+    "value": 596
+  },
+  {
+    "struct": "fu_user",
+    "field": "current_fugram",
+    "base": "",
+    "expression": "offsetof(struct fu_user, current_fugram)",
+    "value": 600
+  },
+  {
+    "struct": "fu_user",
+    "field": "ignore",
+    "base": "",
+    "expression": "offsetof(struct fu_user, ignore)",
+    "value": 604
+  },
+  {
+    "struct": "fu_user",
+    "field": "macro_names",
+    "base": "",
+    "expression": "offsetof(struct fu_user, macro_names)",
+    "value": 668
+  },
+  {
+    "struct": "fu_user",
+    "field": "idle",
+    "base": "",
+    "expression": "offsetof(struct fu_user, idle)",
+    "value": 788
+  },
+  {
+    "struct": "fu_settings",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_settings)",
+    "value": 700
+  },
+  {
+    "struct": "fu_settings",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_settings",
+    "field": "last_used",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, last_used)",
+    "value": 32
+  },
+  {
+    "struct": "fu_settings",
+    "field": "nickname",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, nickname)",
+    "value": 36
+  },
+  {
+    "struct": "fu_settings",
+    "field": "tagline",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, tagline)",
+    "value": 86
+  },
+  {
+    "struct": "fu_settings",
+    "field": "audit_style",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, audit_style)",
+    "value": 136
+  },
+  {
+    "struct": "fu_settings",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, flags)",
+    "value": 140
+  },
+  {
+    "struct": "fu_settings",
+    "field": "last_page_user",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, last_page_user)",
+    "value": 144
+  },
+  {
+    "struct": "fu_settings",
+    "field": "waiting_fugrams",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, waiting_fugrams)",
+    "value": 176
+  },
+  {
+    "struct": "fu_settings",
+    "field": "logon_message",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, logon_message)",
+    "value": 180
+  },
+  {
+    "struct": "fu_settings",
+    "field": "logoff_message",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, logoff_message)",
+    "value": 255
+  },
+  {
+    "struct": "fu_settings",
+    "field": "page_forward_mode",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, page_forward_mode)",
+    "value": 330
+  },
+  {
+    "struct": "fu_settings",
+    "field": "suspension_date",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, suspension_date)",
+    "value": 332
+  },
+  {
+    "struct": "fu_settings",
+    "field": "suspension_time",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, suspension_time)",
+    "value": 336
+  },
+  {
+    "struct": "fu_settings",
+    "field": "suspension_reason",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, suspension_reason)",
+    "value": 340
+  },
+  {
+    "struct": "fu_settings",
+    "field": "afk_minutes",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, afk_minutes)",
+    "value": 392
+  },
+  {
+    "struct": "fu_settings",
+    "field": "spare",
+    "base": "",
+    "expression": "offsetof(struct fu_settings, spare)",
+    "value": 396
+  },
+  {
+    "struct": "fu_macro",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_macro)",
+    "value": 1800
+  },
+  {
+    "struct": "fu_macro",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_macro, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_macro",
+    "field": "name",
+    "base": "",
+    "expression": "offsetof(struct fu_macro, name)",
+    "value": 30
+  },
+  {
+    "struct": "fu_macro",
+    "field": "def",
+    "base": "",
+    "expression": "offsetof(struct fu_macro, def)",
+    "value": 150
+  },
+  {
+    "struct": "fu_gram_key",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_gram_key)",
+    "value": 36
+  },
+  {
+    "struct": "fu_gram_key",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_key, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_gram_key",
+    "field": "num",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_key, num)",
+    "value": 32
+  },
+  {
+    "struct": "fu_gram",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_gram)",
+    "value": 1244
+  },
+  {
+    "struct": "fu_gram",
+    "field": "num",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, num)",
+    "value": 0
+  },
+  {
+    "struct": "fu_gram",
+    "field": "from",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, from)",
+    "value": 4
+  },
+  {
+    "struct": "fu_gram",
+    "field": "to",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, to)",
+    "value": 34
+  },
+  {
+    "struct": "fu_gram",
+    "field": "status",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, status)",
+    "value": 64
+  },
+  {
+    "struct": "fu_gram",
+    "field": "date",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, date)",
+    "value": 65
+  },
+  {
+    "struct": "fu_gram",
+    "field": "time",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, time)",
+    "value": 71
+  },
+  {
+    "struct": "fu_gram",
+    "field": "topic",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, topic)",
+    "value": 75
+  },
+  {
+    "struct": "fu_gram",
+    "field": "attach",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, attach)",
+    "value": 146
+  },
+  {
+    "struct": "fu_gram",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_gram, text)",
+    "value": 217
+  },
+  {
+    "struct": "fu_command",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_command)",
+    "value": 646
+  },
+  {
+    "struct": "fu_command",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_command, flags)",
+    "value": 0
+  },
+  {
+    "struct": "fu_command",
+    "field": "num",
+    "base": "",
+    "expression": "offsetof(struct fu_command, num)",
+    "value": 2
+  },
+  {
+    "struct": "fu_command",
+    "field": "permanent_description",
+    "base": "",
+    "expression": "offsetof(struct fu_command, permanent_description)",
+    "value": 7
+  },
+  {
+    "struct": "fu_command",
+    "field": "name1",
+    "base": "",
+    "expression": "offsetof(struct fu_command, name1)",
+    "value": 37
+  },
+  {
+    "struct": "fu_command",
+    "field": "name2",
+    "base": "",
+    "expression": "offsetof(struct fu_command, name2)",
+    "value": 46
+  },
+  {
+    "struct": "fu_command",
+    "field": "key",
+    "base": "",
+    "expression": "offsetof(struct fu_command, key)",
+    "value": 55
+  },
+  {
+    "struct": "fu_command",
+    "field": "desc",
+    "base": "",
+    "expression": "offsetof(struct fu_command, desc)",
+    "value": 71
+  },
+  {
+    "struct": "fu_command",
+    "field": "syntax",
+    "base": "",
+    "expression": "offsetof(struct fu_command, syntax)",
+    "value": 101
+  },
+  {
+    "struct": "fu_command",
+    "field": "help",
+    "base": "",
+    "expression": "offsetof(struct fu_command, help)",
+    "value": 176
+  },
+  {
+    "struct": "fu_command",
+    "field": "spare",
+    "base": "",
+    "expression": "offsetof(struct fu_command, spare)",
+    "value": 551
+  },
+  {
+    "struct": "fu_picture",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_picture)",
+    "value": 225
+  },
+  {
+    "struct": "fu_picture",
+    "field": "prefix",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, prefix)",
+    "value": 0
+  },
+  {
+    "struct": "fu_picture",
+    "field": "name",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, name)",
+    "value": 3
+  },
+  {
+    "struct": "fu_picture",
+    "field": "desc",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, desc)",
+    "value": 12
+  },
+  {
+    "struct": "fu_picture",
+    "field": "send_key",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, send_key)",
+    "value": 42
+  },
+  {
+    "struct": "fu_picture",
+    "field": "receive_key",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, receive_key)",
+    "value": 58
+  },
+  {
+    "struct": "fu_picture",
+    "field": "path",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, path)",
+    "value": 74
+  },
+  {
+    "struct": "fu_picture",
+    "field": "spare",
+    "base": "",
+    "expression": "offsetof(struct fu_picture, spare)",
+    "value": 135
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_recent_caller)",
+    "value": 128
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "num",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, num)",
+    "value": 0
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, userid)",
+    "value": 4
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "cls",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, cls)",
+    "value": 34
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "logon_time",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, logon_time)",
+    "value": 52
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "logon_date",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, logon_date)",
+    "value": 56
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "loftim",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, loftim)",
+    "value": 60
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "lofdat",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, lofdat)",
+    "value": 64
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "color",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, color)",
+    "value": 68
+  },
+  {
+    "struct": "fu_recent_caller",
+    "field": "spare",
+    "base": "",
+    "expression": "offsetof(struct fu_recent_caller, spare)",
+    "value": 82
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_statistics)",
+    "value": 3128
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "calls",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, calls)",
+    "value": 0
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "dwnlds",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, dwnlds)",
+    "value": 32
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "uplds",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, uplds)",
+    "value": 36
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "numact",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, numact)",
+    "value": 40
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "totcalls",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, totcalls)",
+    "value": 44
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "paidpst",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, paidpst)",
+    "value": 48
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "freepst",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, freepst)",
+    "value": 52
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "secghr",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, secghr)",
+    "value": 56
+  },
+  {
+    "struct": "fu_statistics",
+    "field": "crdghr",
+    "base": "",
+    "expression": "offsetof(struct fu_statistics, crdghr)",
+    "value": 1592
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_command_entry)",
+    "value": 68
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_command_entry, flags)",
+    "value": 0
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "name1",
+    "base": "",
+    "expression": "offsetof(struct fu_command_entry, name1)",
+    "value": 4
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "name2",
+    "base": "",
+    "expression": "offsetof(struct fu_command_entry, name2)",
+    "value": 13
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "key",
+    "base": "",
+    "expression": "offsetof(struct fu_command_entry, key)",
+    "value": 22
+  },
+  {
+    "struct": "fu_command_entry",
+    "field": "desc",
+    "base": "",
+    "expression": "offsetof(struct fu_command_entry, desc)",
+    "value": 38
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_file_copy)",
+    "value": 164
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "userid",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, userid)",
+    "value": 0
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "src",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, src)",
+    "value": 30
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "dst",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, dst)",
+    "value": 91
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "in",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, in)",
+    "value": 152
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "out",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, out)",
+    "value": 156
+  },
+  {
+    "struct": "fu_file_copy",
+    "field": "done",
+    "base": "",
+    "expression": "offsetof(struct fu_file_copy, done)",
+    "value": 160
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_email_edit)",
+    "value": 818
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "owner",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, owner)",
+    "value": 0
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "from",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, from)",
+    "value": 30
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "to",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, to)",
+    "value": 60
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, flags)",
+    "value": 316
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "topic",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, topic)",
+    "value": 317
+  },
+  {
+    "struct": "fu_email_edit",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_email_edit, text)",
+    "value": 817
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_gram_edit)",
+    "value": 163
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "owner",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, owner)",
+    "value": 0
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "from",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, from)",
+    "value": 30
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "to",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, to)",
+    "value": 60
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "topic",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, topic)",
+    "value": 90
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "flags",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, flags)",
+    "value": 161
+  },
+  {
+    "struct": "fu_gram_edit",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_gram_edit, text)",
+    "value": 162
+  },
+  {
+    "struct": "fu_repeat_edit",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_repeat_edit)",
+    "value": 31
+  },
+  {
+    "struct": "fu_repeat_edit",
+    "field": "owner",
+    "base": "",
+    "expression": "offsetof(struct fu_repeat_edit, owner)",
+    "value": 0
+  },
+  {
+    "struct": "fu_repeat_edit",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_repeat_edit, text)",
+    "value": 30
+  },
+  {
+    "struct": "fu_announcement_edit",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_announcement_edit)",
+    "value": 61
+  },
+  {
+    "struct": "fu_announcement_edit",
+    "field": "owner",
+    "base": "",
+    "expression": "offsetof(struct fu_announcement_edit, owner)",
+    "value": 0
+  },
+  {
+    "struct": "fu_announcement_edit",
+    "field": "to",
+    "base": "",
+    "expression": "offsetof(struct fu_announcement_edit, to)",
+    "value": 30
+  },
+  {
+    "struct": "fu_announcement_edit",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_announcement_edit, text)",
+    "value": 60
+  },
+  {
+    "struct": "fu_menu_option",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_menu_option)",
+    "value": 126
+  },
+  {
+    "struct": "fu_menu_option",
+    "field": "option_number",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_option, option_number)",
+    "value": 0
+  },
+  {
+    "struct": "fu_menu_option",
+    "field": "text",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_option, text)",
+    "value": 2
+  },
+  {
+    "struct": "fu_menu_page",
+    "field": "",
+    "base": "",
+    "expression": "sizeof(struct fu_menu_page)",
+    "value": 3492
+  },
+  {
+    "struct": "fu_menu_page",
+    "field": "spare",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_page, spare)",
+    "value": 0
+  },
+  {
+    "struct": "fu_menu_page",
+    "field": "option_count",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_page, option_count)",
+    "value": 264
+  },
+  {
+    "struct": "fu_menu_page",
+    "field": "spare2",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_page, spare2)",
+    "value": 268
+  },
+  {
+    "struct": "fu_menu_page",
+    "field": "options",
+    "base": "",
+    "expression": "offsetof(struct fu_menu_page, options)",
+    "value": 342
+  }
+]

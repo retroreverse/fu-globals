@@ -1,0 +1,56 @@
+{
+  "target": "/home/retroreverse/agent/dedos/reconstructions/utilities/fu-globals-nt/reference/DIALGLO.DLL",
+  "candidate": "/home/retroreverse/agent/dedos/reconstructions/utilities/fu-globals-nt/DIALGLO.DLL",
+  "target_sha256": "b09645d1dd63e695e52d4b97f2254ba6079d2a0260aab0bbd2cfc1dda80467ec",
+  "candidate_sha256": "b09645d1dd63e695e52d4b97f2254ba6079d2a0260aab0bbd2cfc1dda80467ec",
+  "target_bytes": 167936,
+  "candidate_bytes": 167936,
+  "whole_file_byte_differences": 0,
+  "identical": true,
+  "target_timestamp": "0x75ca26c9",
+  "candidate_timestamp": "0x75ca26c9",
+  "regions": [
+    {
+      "name": "PE header",
+      "target_bytes": 1536,
+      "candidate_bytes": 1536,
+      "byte_differences": 0
+    },
+    {
+      "name": "CODE",
+      "target_bytes": 123904,
+      "candidate_bytes": 123904,
+      "byte_differences": 0
+    },
+    {
+      "name": "DATA",
+      "target_bytes": 17408,
+      "candidate_bytes": 17408,
+      "byte_differences": 0
+    },
+    {
+      "name": ".INIT",
+      "target_bytes": 3072,
+      "candidate_bytes": 3072,
+      "byte_differences": 0
+    },
+    {
+      "name": ".idata",
+      "target_bytes": 2048,
+      "candidate_bytes": 2048,
+      "byte_differences": 0
+    },
+    {
+      "name": ".edata",
+      "target_bytes": 4608,
+      "candidate_bytes": 4608,
+      "byte_differences": 0
+    },
+    {
+      "name": ".reloc",
+      "target_bytes": 11776,
+      "candidate_bytes": 11776,
+      "byte_differences": 0
+    }
+  ]
+}

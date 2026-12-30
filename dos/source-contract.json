@@ -1,0 +1,1747 @@
+{
+  "announcement_editor_buffer": {
+    "address": "04:470A",
+    "file": "FUGRAM.C",
+    "original": "pfmblk"
+  },
+  "begin_audit_comment": {
+    "address": "04:4AA8",
+    "file": "FUGRAM.C",
+    "original": "begaud"
+  },
+  "begin_macros": {
+    "address": "04:4D07",
+    "file": "FUGRAM.C",
+    "original": "begmac"
+  },
+  "begin_preferences": {
+    "address": "04:4BB4",
+    "file": "FUGRAM.C",
+    "original": "begprf"
+  },
+  "birthday_age": {
+    "address": "06:0BDE",
+    "file": "FUTVAR.C",
+    "original": "agestr"
+  },
+  "can_receive_fugram": {
+    "address": "04:0BB5",
+    "file": "FUGRAM.C",
+    "original": "fugok"
+  },
+  "can_start_editor": {
+    "address": "04:014C",
+    "file": "FUGRAM.C",
+    "original": "canedt"
+  },
+  "capture_audit_entry": {
+    "address": "05:4338",
+    "file": "FURTKS.C",
+    "original": "fucstx"
+  },
+  "channel_user": {
+    "address": "02:245C",
+    "file": "DIALGLO.C",
+    "original": "fuoff"
+  },
+  "charge_surcharge": {
+    "address": "05:380E",
+    "file": "FURTKS.C",
+    "original": "cresur"
+  },
+  "check_transfer": {
+    "address": "05:3420",
+    "file": "FURTKS.C",
+    "original": "chkxfr"
+  },
+  "chkact": {
+    "address": "05:4CBD",
+    "file": "FURTKS.C",
+    "original": "chkact"
+  },
+  "chkreg": {
+    "address": "02:1BCA",
+    "file": "DIALGLO.C",
+    "original": "chkreg"
+  },
+  "clear_user_activity": {
+    "address": "02:2AA4",
+    "file": "DIALGLO.C",
+    "original": "clrsub"
+  },
+  "color_escape": {
+    "address": "06:0CCC",
+    "file": "FUTVAR.C",
+    "original": "colesc"
+  },
+  "color_index": {
+    "address": "06:0C5D",
+    "file": "FUTVAR.C",
+    "original": "colidx"
+  },
+  "copy_fugram": {
+    "address": "04:2AB9",
+    "file": "FUGRAM.C",
+    "original": "cpyfug"
+  },
+  "copy_fugram_to_email": {
+    "address": "04:2D33",
+    "file": "FUGRAM.C",
+    "original": "cpyeml"
+  },
+  "cycle_file_copies": {
+    "address": "05:2621",
+    "file": "FURTKS.C",
+    "original": "cpycyc"
+  },
+  "cycle_file_displays": {
+    "address": "05:1F9F",
+    "file": "FURTKS.C",
+    "original": "dircyc"
+  },
+  "cycle_user_lists": {
+    "address": "05:157A",
+    "file": "FURTKS.C",
+    "original": "hdlcyc"
+  },
+  "delete_account_now": {
+    "address": "05:4ABC",
+    "file": "FURTKS.C",
+    "original": "prudel"
+  },
+  "delete_fugram": {
+    "address": "04:1E40",
+    "file": "FUGRAM.C",
+    "original": "delfug"
+  },
+  "dispatch_global_command": {
+    "address": "02:83AC",
+    "file": "DIALGLO.C",
+    "original": "dofucmd"
+  },
+  "edit_announcement": {
+    "address": "04:4730",
+    "file": "FUGRAM.C",
+    "original": "edtpfm"
+  },
+  "edit_audit_comment": {
+    "address": "03:20A5",
+    "file": "FUEDIT.C",
+    "original": "edtaud"
+  },
+  "edit_auto_busy_modules": {
+    "address": "03:12A9",
+    "file": "FUEDIT.C",
+    "original": "edtaby"
+  },
+  "edit_auto_invisible_modules": {
+    "address": "03:15AC",
+    "file": "FUEDIT.C",
+    "original": "edtain"
+  },
+  "edit_command": {
+    "address": "03:007B",
+    "file": "FUEDIT.C",
+    "original": "edtcmd"
+  },
+  "edit_config_page_1": {
+    "address": "03:33D3",
+    "file": "FUEDIT.C",
+    "original": "edtcf1"
+  },
+  "edit_config_page_2": {
+    "address": "03:392A",
+    "file": "FUEDIT.C",
+    "original": "edtcf2"
+  },
+  "edit_config_page_3": {
+    "address": "03:3DC3",
+    "file": "FUEDIT.C",
+    "original": "edtcf3"
+  },
+  "edit_config_page_4": {
+    "address": "03:440E",
+    "file": "FUEDIT.C",
+    "original": "edtcf4"
+  },
+  "edit_config_page_5": {
+    "address": "03:4CB6",
+    "file": "FUEDIT.C",
+    "original": "edtcf5"
+  },
+  "edit_config_page_6": {
+    "address": "03:55F1",
+    "file": "FUEDIT.C",
+    "original": "edtcf6"
+  },
+  "edit_email": {
+    "address": "04:049F",
+    "file": "FUGRAM.C",
+    "original": "edteml"
+  },
+  "edit_fugram": {
+    "address": "04:0CBD",
+    "file": "FUGRAM.C",
+    "original": "edtfug"
+  },
+  "edit_key_colors": {
+    "address": "03:06F1",
+    "file": "FUEDIT.C",
+    "original": "edtcol"
+  },
+  "edit_macros": {
+    "address": "03:2D26",
+    "file": "FUEDIT.C",
+    "original": "edtmac"
+  },
+  "edit_module_switches": {
+    "address": "03:1BB2",
+    "file": "FUEDIT.C",
+    "original": "edtswm"
+  },
+  "edit_no_go_modules": {
+    "address": "03:18AF",
+    "file": "FUEDIT.C",
+    "original": "edtngo"
+  },
+  "edit_no_pull_modules": {
+    "address": "03:0FA6",
+    "file": "FUEDIT.C",
+    "original": "edtnpl"
+  },
+  "edit_picture": {
+    "address": "03:0C91",
+    "file": "FUEDIT.C",
+    "original": "edtpic"
+  },
+  "edit_preferences": {
+    "address": "03:232B",
+    "file": "FUEDIT.C",
+    "original": "edtprf"
+  },
+  "edit_repeated_command": {
+    "address": "04:017F",
+    "file": "FUGRAM.C",
+    "original": "edtrpt"
+  },
+  "email_editor_buffer": {
+    "address": "04:0479",
+    "file": "FUGRAM.C",
+    "original": "emlblk"
+  },
+  "expand_command_name": {
+    "address": "02:61D9",
+    "file": "DIALGLO.C",
+    "original": "cvtcr"
+  },
+  "find_account": {
+    "address": "02:367C",
+    "file": "DIALGLO.C",
+    "original": "cvtuid"
+  },
+  "find_address_fixer": {
+    "address": "04:003B",
+    "file": "FUGRAM.C",
+    "original": "inifix"
+  },
+  "find_command": {
+    "address": "02:60F9",
+    "file": "DIALGLO.C",
+    "original": "fndcmd"
+  },
+  "find_online_user": {
+    "address": "02:3552",
+    "file": "DIALGLO.C",
+    "original": "fndonl"
+  },
+  "finish_announcement": {
+    "address": "04:4863",
+    "file": "FUGRAM.C",
+    "original": "dunpfm"
+  },
+  "finish_audit_comment": {
+    "address": "03:215D",
+    "file": "FUEDIT.C",
+    "original": "dunedau"
+  },
+  "finish_auto_busy_modules": {
+    "address": "03:14F3",
+    "file": "FUEDIT.C",
+    "original": "dunedab"
+  },
+  "finish_auto_invisible_modules": {
+    "address": "03:17F6",
+    "file": "FUEDIT.C",
+    "original": "dunedai"
+  },
+  "finish_command": {
+    "address": "03:026F",
+    "file": "FUEDIT.C",
+    "original": "dunedcm"
+  },
+  "finish_config_page_1": {
+    "address": "03:3616",
+    "file": "FUEDIT.C",
+    "original": "dunedc1"
+  },
+  "finish_config_page_2": {
+    "address": "03:3B2A",
+    "file": "FUEDIT.C",
+    "original": "dunedc2"
+  },
+  "finish_config_page_3": {
+    "address": "03:404D",
+    "file": "FUEDIT.C",
+    "original": "dunedc3"
+  },
+  "finish_config_page_4": {
+    "address": "03:4783",
+    "file": "FUEDIT.C",
+    "original": "dunedc4"
+  },
+  "finish_config_page_5": {
+    "address": "03:5077",
+    "file": "FUEDIT.C",
+    "original": "dunedc5"
+  },
+  "finish_config_page_6": {
+    "address": "03:58E4",
+    "file": "FUEDIT.C",
+    "original": "dunedc6"
+  },
+  "finish_console_setup": {
+    "address": "02:0C44",
+    "file": "DIALGLO.C",
+    "original": "resall"
+  },
+  "finish_email": {
+    "address": "04:06D7",
+    "file": "FUGRAM.C",
+    "original": "duneml"
+  },
+  "finish_file_edit": {
+    "address": "03:5D9A",
+    "file": "FUEDIT.C",
+    "original": "dunged"
+  },
+  "finish_fugram": {
+    "address": "04:0EC2",
+    "file": "FUGRAM.C",
+    "original": "dunfug"
+  },
+  "finish_key_colors": {
+    "address": "03:0A3F",
+    "file": "FUEDIT.C",
+    "original": "dunedcl"
+  },
+  "finish_macros": {
+    "address": "03:3145",
+    "file": "FUEDIT.C",
+    "original": "dunedma"
+  },
+  "finish_module_switches": {
+    "address": "03:1F12",
+    "file": "FUEDIT.C",
+    "original": "dunedsw"
+  },
+  "finish_no_go_modules": {
+    "address": "03:1AF9",
+    "file": "FUEDIT.C",
+    "original": "dunedng"
+  },
+  "finish_no_pull_modules": {
+    "address": "03:11F0",
+    "file": "FUEDIT.C",
+    "original": "dunednp"
+  },
+  "finish_picture": {
+    "address": "03:0DC1",
+    "file": "FUEDIT.C",
+    "original": "dunedpc"
+  },
+  "finish_preferences": {
+    "address": "03:272A",
+    "file": "FUEDIT.C",
+    "original": "dunedpr"
+  },
+  "finish_repeated_command": {
+    "address": "04:02CA",
+    "file": "FUGRAM.C",
+    "original": "dunrpt"
+  },
+  "first_fugram": {
+    "address": "04:1842",
+    "file": "FUGRAM.C",
+    "original": "frsfug"
+  },
+  "first_new_fugram": {
+    "address": "04:1A1A",
+    "file": "FUGRAM.C",
+    "original": "newfug"
+  },
+  "format_byte_count": {
+    "address": "02:745A",
+    "file": "DIALGLO.C",
+    "original": "bytstr"
+  },
+  "format_command_record": {
+    "address": "02:44CC",
+    "file": "DIALGLO.C",
+    "original": "cmd2vda"
+  },
+  "format_directory_entry": {
+    "address": "02:79DA",
+    "file": "DIALGLO.C",
+    "original": "dirlin"
+  },
+  "format_long_date": {
+    "address": "06:0B2C",
+    "file": "FUTVAR.C",
+    "original": "lngdat"
+  },
+  "format_short_date": {
+    "address": "06:0B85",
+    "file": "FUTVAR.C",
+    "original": "shtdat"
+  },
+  "format_time": {
+    "address": "06:0A94",
+    "file": "FUTVAR.C",
+    "original": "timstr"
+  },
+  "forward_fugram_prompt": {
+    "address": "04:3C30",
+    "file": "FUGRAM.C",
+    "original": "fugfwd"
+  },
+  "forward_page": {
+    "address": "02:E36F",
+    "file": "DIALGLO.C",
+    "original": "fwdpag"
+  },
+  "fu_thunk_setup": {
+    "address": "05:4122",
+    "file": "FURTKS.C",
+    "original": "fu_thunk_setup"
+  },
+  "fuglob": {
+    "address": "02:E43A",
+    "file": "DIALGLO.C",
+    "original": "fuglob"
+  },
+  "fugram_editor_buffer": {
+    "address": "04:0C97",
+    "file": "FUGRAM.C",
+    "original": "fugblk"
+  },
+  "furtkick_autoafk": {
+    "address": "05:0E0A",
+    "file": "FURTKS.C",
+    "original": "furtkick_autoafk"
+  },
+  "furtkick_autobusy": {
+    "address": "05:0A63",
+    "file": "FURTKS.C",
+    "original": "furtkick_autobusy"
+  },
+  "furtkick_autoinvis": {
+    "address": "05:0C19",
+    "file": "FURTKS.C",
+    "original": "furtkick_autoinvis"
+  },
+  "furtkick_funotify": {
+    "address": "05:073D",
+    "file": "FURTKS.C",
+    "original": "furtkick_funotify"
+  },
+  "furtkick_globalcmd": {
+    "address": "05:0616",
+    "file": "FURTKS.C",
+    "original": "furtkick_globalcmd"
+  },
+  "furtkick_heartmon": {
+    "address": "05:14F1",
+    "file": "FURTKS.C",
+    "original": "furtkick_heartmon"
+  },
+  "furtkick_loadusers": {
+    "address": "05:0100",
+    "file": "FURTKS.C",
+    "original": "furtkick_loadusers"
+  },
+  "furtkick_saveusers": {
+    "address": "05:0570",
+    "file": "FURTKS.C",
+    "original": "furtkick_saveusers"
+  },
+  "furtkick_unbsyntfy": {
+    "address": "05:1132",
+    "file": "FURTKS.C",
+    "original": "furtkick_unbsyntfy"
+  },
+  "handle_delete_account": {
+    "address": "02:FCD9",
+    "file": "DIALGLO.C",
+    "original": "fudla"
+  },
+  "handle_hangup": {
+    "address": "02:F648",
+    "file": "DIALGLO.C",
+    "original": "fuhup"
+  },
+  "handle_input": {
+    "address": "02:4D7F",
+    "file": "DIALGLO.C",
+    "original": "fuinp"
+  },
+  "handle_logoff": {
+    "address": "02:F616",
+    "file": "DIALGLO.C",
+    "original": "fulof"
+  },
+  "handle_logon": {
+    "address": "02:3D30",
+    "file": "DIALGLO.C",
+    "original": "fulon"
+  },
+  "handle_midnight": {
+    "address": "02:F7CD",
+    "file": "DIALGLO.C",
+    "original": "fumcu"
+  },
+  "handle_shutdown": {
+    "address": "02:FE68",
+    "file": "DIALGLO.C",
+    "original": "fufin"
+  },
+  "handle_status": {
+    "address": "02:5F06",
+    "file": "DIALGLO.C",
+    "original": "fusts"
+  },
+  "hangup_user": {
+    "address": "05:48C1",
+    "file": "FURTKS.C",
+    "original": "fuhang"
+  },
+  "has_master_key": {
+    "address": "02:320C",
+    "file": "DIALGLO.C",
+    "original": "fukey"
+  },
+  "init__fu_globals": {
+    "address": "02:0269",
+    "file": "DIALGLO.C",
+    "original": "init__fu_globals"
+  },
+  "inject_command": {
+    "address": "05:466A",
+    "file": "FURTKS.C",
+    "original": "injcmd"
+  },
+  "is_away_key": {
+    "address": "02:3373",
+    "file": "DIALGLO.C",
+    "original": "afkkey"
+  },
+  "is_network_address": {
+    "address": "04:0000",
+    "file": "FUGRAM.C",
+    "original": "inetadr"
+  },
+  "is_private_key": {
+    "address": "02:33B0",
+    "file": "DIALGLO.C",
+    "original": "prvkey"
+  },
+  "lacks_key": {
+    "address": "02:32FF",
+    "file": "DIALGLO.C",
+    "original": "notkey"
+  },
+  "last_fugram": {
+    "address": "04:1932",
+    "file": "FUGRAM.C",
+    "original": "lstfwd"
+  },
+  "list_commands": {
+    "address": "02:4232",
+    "file": "DIALGLO.C",
+    "original": "lstcmd"
+  },
+  "list_fugrams": {
+    "address": "04:14D7",
+    "file": "FUGRAM.C",
+    "original": "lstfug"
+  },
+  "list_keyring": {
+    "address": "02:6E85",
+    "file": "DIALGLO.C",
+    "original": "keyrng"
+  },
+  "list_pictures": {
+    "address": "02:4378",
+    "file": "DIALGLO.C",
+    "original": "lstpic"
+  },
+  "load_statistics": {
+    "address": "02:0000",
+    "file": "DIALGLO.C",
+    "original": "rdvbls"
+  },
+  "load_user_settings": {
+    "address": "02:247B",
+    "file": "DIALGLO.C",
+    "original": "loadfu"
+  },
+  "next_fugram": {
+    "address": "04:1B16",
+    "file": "FUGRAM.C",
+    "original": "nxtfug"
+  },
+  "notify_logon_logoff": {
+    "address": "05:2F04",
+    "file": "FURTKS.C",
+    "original": "notfus"
+  },
+  "notify_sysops": {
+    "address": "02:39AF",
+    "file": "DIALGLO.C",
+    "original": "fuannc"
+  },
+  "order_menu_options": {
+    "address": "06:1170",
+    "file": "FUTVAR.C",
+    "original": "ordopt"
+  },
+  "parse_user_id": {
+    "address": "02:3732",
+    "file": "DIALGLO.C",
+    "original": "getuid"
+  },
+  "pass_global_input": {
+    "address": "05:0000",
+    "file": "FURTKS.C",
+    "original": "hdlsin"
+  },
+  "post_account_days": {
+    "address": "05:3316",
+    "file": "FURTKS.C",
+    "original": "dayscrd"
+  },
+  "prepare_account_delete": {
+    "address": "05:491C",
+    "file": "FURTKS.C",
+    "original": "prucmd"
+  },
+  "previous_fugram": {
+    "address": "04:1C08",
+    "file": "FUGRAM.C",
+    "original": "prvfug"
+  },
+  "quote_fugram_prompt": {
+    "address": "04:3B45",
+    "file": "FUGRAM.C",
+    "original": "fugqte"
+  },
+  "read_color_option": {
+    "address": "02:2117",
+    "file": "DIALGLO.C",
+    "original": "colval"
+  },
+  "read_command_number": {
+    "address": "02:4AFC",
+    "file": "DIALGLO.C",
+    "original": "inpcmd"
+  },
+  "read_config_options": {
+    "address": "02:0D90",
+    "file": "DIALGLO.C",
+    "original": "rdcfg"
+  },
+  "read_fugram": {
+    "address": "04:1FD3",
+    "file": "FUGRAM.C",
+    "original": "rdfug"
+  },
+  "read_module_name": {
+    "address": "02:01BB",
+    "file": "DIALGLO.C",
+    "original": "gtmodnam"
+  },
+  "read_picture_name": {
+    "address": "02:4C23",
+    "file": "DIALGLO.C",
+    "original": "inppic"
+  },
+  "received_fugram_actions": {
+    "address": "04:31C4",
+    "file": "FUGRAM.C",
+    "original": "fugrop"
+  },
+  "received_fugram_menu": {
+    "address": "04:2F8A",
+    "file": "FUGRAM.C",
+    "original": "fugmnu"
+  },
+  "refund_surcharge": {
+    "address": "05:3971",
+    "file": "FURTKS.C",
+    "original": "daysur"
+  },
+  "register_text_variables": {
+    "address": "06:0000",
+    "file": "FUTVAR.C",
+    "original": "initvar"
+  },
+  "relog_user": {
+    "address": "05:4814",
+    "file": "FURTKS.C",
+    "original": "relogu"
+  },
+  "reply_fugram": {
+    "address": "04:23A3",
+    "file": "FUGRAM.C",
+    "original": "rplfug"
+  },
+  "reply_fugram_by_email": {
+    "address": "04:273D",
+    "file": "FUGRAM.C",
+    "original": "rpleml"
+  },
+  "reset_command": {
+    "address": "02:4761",
+    "file": "DIALGLO.C",
+    "original": "rstcmd"
+  },
+  "reset_key_colors": {
+    "address": "02:2229",
+    "file": "DIALGLO.C",
+    "original": "rstcol"
+  },
+  "restore_user_state": {
+    "address": "02:3C9D",
+    "file": "DIALGLO.C",
+    "original": "rstfu"
+  },
+  "save_config": {
+    "address": "02:2090",
+    "file": "DIALGLO.C",
+    "original": "savcfg"
+  },
+  "save_user_settings": {
+    "address": "02:2B22",
+    "file": "DIALGLO.C",
+    "original": "savefu"
+  },
+  "save_user_state": {
+    "address": "02:3C0F",
+    "file": "DIALGLO.C",
+    "original": "savfu"
+  },
+  "select_user": {
+    "address": "02:30E1",
+    "file": "DIALGLO.C",
+    "original": "fndusr"
+  },
+  "send_announcement": {
+    "address": "04:4964",
+    "file": "FUGRAM.C",
+    "original": "sndann"
+  },
+  "send_email": {
+    "address": "04:085B",
+    "file": "FUGRAM.C",
+    "original": "sndeml"
+  },
+  "send_fugram": {
+    "address": "04:1044",
+    "file": "FUGRAM.C",
+    "original": "sndfug"
+  },
+  "sent_fugram_actions": {
+    "address": "04:377A",
+    "file": "FUGRAM.C",
+    "original": "fugcop"
+  },
+  "sent_fugram_menu": {
+    "address": "04:35A9",
+    "file": "FUGRAM.C",
+    "original": "fugcrt"
+  },
+  "set_audit_display": {
+    "address": "02:6533",
+    "file": "DIALGLO.C",
+    "original": "audset"
+  },
+  "set_audit_filename": {
+    "address": "05:45CF",
+    "file": "FURTKS.C",
+    "original": "setaud"
+  },
+  "set_logon_message": {
+    "address": "05:2B3E",
+    "file": "FURTKS.C",
+    "original": "setlog"
+  },
+  "shared_editor_buffer": {
+    "address": "04:0080",
+    "file": "FUGRAM.C",
+    "original": "getblk"
+  },
+  "show_command": {
+    "address": "02:49D3",
+    "file": "DIALGLO.C",
+    "original": "vwcmd"
+  },
+  "show_command_help": {
+    "address": "02:6293",
+    "file": "DIALGLO.C",
+    "original": "cmdhlp"
+  },
+  "show_command_menu": {
+    "address": "02:63FF",
+    "file": "DIALGLO.C",
+    "original": "cmdmnu"
+  },
+  "show_large_digits": {
+    "address": "02:67F9",
+    "file": "DIALGLO.C",
+    "original": "disbar"
+  },
+  "show_user_file": {
+    "address": "02:6FBF",
+    "file": "DIALGLO.C",
+    "original": "sndfil"
+  },
+  "show_user_keys": {
+    "address": "02:6B4E",
+    "file": "DIALGLO.C",
+    "original": "keycmd"
+  },
+  "show_user_password": {
+    "address": "02:6DBE",
+    "file": "DIALGLO.C",
+    "original": "lkppsw"
+  },
+  "show_user_picture": {
+    "address": "02:7279",
+    "file": "DIALGLO.C",
+    "original": "sndpic"
+  },
+  "start_directory_list": {
+    "address": "02:7515",
+    "file": "DIALGLO.C",
+    "original": "fudir"
+  },
+  "start_recent_callers": {
+    "address": "02:828A",
+    "file": "DIALGLO.C",
+    "original": "rctlst"
+  },
+  "suspend_user": {
+    "address": "02:7D41",
+    "file": "DIALGLO.C",
+    "original": "suscmd"
+  },
+  "toggle_permanent_fugram": {
+    "address": "04:1CFA",
+    "file": "FUGRAM.C",
+    "original": "prmfug"
+  },
+  "track_channel_activity": {
+    "address": "05:41D4",
+    "file": "FURTKS.C",
+    "original": "fustsx"
+  },
+  "transfer_credits": {
+    "address": "05:3AA4",
+    "file": "FURTKS.C",
+    "original": "xfrcrd"
+  },
+  "transfer_days": {
+    "address": "05:3E3E",
+    "file": "FURTKS.C",
+    "original": "xfrday"
+  },
+  "trim_last_word": {
+    "address": "02:348D",
+    "file": "DIALGLO.C",
+    "original": "cutlst"
+  },
+  "tvar_at_date": {
+    "address": "06:1F93",
+    "file": "FUTVAR.C",
+    "original": "tv_at_date"
+  },
+  "tvar_at_line1": {
+    "address": "06:20AA",
+    "file": "FUTVAR.C",
+    "original": "tv_at_line1"
+  },
+  "tvar_at_line2": {
+    "address": "06:20F1",
+    "file": "FUTVAR.C",
+    "original": "tv_at_line2"
+  },
+  "tvar_at_location": {
+    "address": "06:1FDA",
+    "file": "FUTVAR.C",
+    "original": "tv_at_location"
+  },
+  "tvar_at_locshort": {
+    "address": "06:2021",
+    "file": "FUTVAR.C",
+    "original": "tv_at_locshort"
+  },
+  "tvar_at_time": {
+    "address": "06:1F4F",
+    "file": "FUTVAR.C",
+    "original": "tv_at_time"
+  },
+  "tvar_fu_avgage": {
+    "address": "06:221E",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_avgage"
+  },
+  "tvar_fu_avgage2": {
+    "address": "06:229F",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_avgage2"
+  },
+  "tvar_fu_cmd": {
+    "address": "06:243B",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd"
+  },
+  "tvar_fu_cmd107_1": {
+    "address": "06:2543",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd107_1"
+  },
+  "tvar_fu_cmd107_2": {
+    "address": "06:255C",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd107_2"
+  },
+  "tvar_fu_cmd37_1": {
+    "address": "06:2449",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd37_1"
+  },
+  "tvar_fu_cmd37_2": {
+    "address": "06:2462",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd37_2"
+  },
+  "tvar_fu_cmd38_1": {
+    "address": "06:247B",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd38_1"
+  },
+  "tvar_fu_cmd38_2": {
+    "address": "06:2494",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd38_2"
+  },
+  "tvar_fu_cmd60_1": {
+    "address": "06:24AD",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd60_1"
+  },
+  "tvar_fu_cmd60_2": {
+    "address": "06:24C6",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd60_2"
+  },
+  "tvar_fu_cmd62_1": {
+    "address": "06:24DF",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd62_1"
+  },
+  "tvar_fu_cmd62_2": {
+    "address": "06:24F8",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd62_2"
+  },
+  "tvar_fu_cmd99_1": {
+    "address": "06:2511",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd99_1"
+  },
+  "tvar_fu_cmd99_2": {
+    "address": "06:252A",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_cmd99_2"
+  },
+  "tvar_fu_date": {
+    "address": "06:21A5",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_date"
+  },
+  "tvar_fu_daytoday": {
+    "address": "06:2192",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_daytoday"
+  },
+  "tvar_fu_dmsgwhsp": {
+    "address": "06:2317",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_dmsgwhsp"
+  },
+  "tvar_fu_fromuser": {
+    "address": "06:2138",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_fromuser"
+  },
+  "tvar_fu_invisible": {
+    "address": "06:23D5",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_invisible"
+  },
+  "tvar_fu_invtoggle": {
+    "address": "06:2419",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_invtoggle"
+  },
+  "tvar_fu_killansi": {
+    "address": "06:2211",
+    "file": "FUTVAR.C",
+    "original": "tv_x"
+  },
+  "tvar_fu_lastcmd": {
+    "address": "06:21C8",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_lastcmd"
+  },
+  "tvar_fu_lastline": {
+    "address": "06:22FE",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_lastline"
+  },
+  "tvar_fu_time": {
+    "address": "06:216F",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_time"
+  },
+  "tvar_fu_visible": {
+    "address": "06:23F7",
+    "file": "FUTVAR.C",
+    "original": "tv_fu_visible"
+  },
+  "tvar_fuo_address2": {
+    "address": "06:2C64",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_address2"
+  },
+  "tvar_fuo_address3": {
+    "address": "06:2C7D",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_address3"
+  },
+  "tvar_fuo_address4": {
+    "address": "06:2D3C",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_address4"
+  },
+  "tvar_fuo_afk": {
+    "address": "06:37A5",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_afk"
+  },
+  "tvar_fuo_age": {
+    "address": "06:2E35",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_age"
+  },
+  "tvar_fuo_baud": {
+    "address": "06:33FF",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_baud"
+  },
+  "tvar_fuo_chandec": {
+    "address": "06:30E0",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_chandec"
+  },
+  "tvar_fuo_chanhex": {
+    "address": "06:30A8",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_chanhex"
+  },
+  "tvar_fuo_citystate": {
+    "address": "06:2CBB",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_citystate"
+  },
+  "tvar_fuo_class": {
+    "address": "06:2D55",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_class"
+  },
+  "tvar_fuo_classy": {
+    "address": "06:2D6E",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_classy"
+  },
+  "tvar_fuo_company": {
+    "address": "06:2C4B",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_company"
+  },
+  "tvar_fuo_credate": {
+    "address": "06:2F6B",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_credate"
+  },
+  "tvar_fuo_credits": {
+    "address": "06:2FB5",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_credits"
+  },
+  "tvar_fuo_daysleft": {
+    "address": "06:2DC7",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_daysleft"
+  },
+  "tvar_fuo_dob": {
+    "address": "06:2EDA",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_dob"
+  },
+  "tvar_fuo_dullnick": {
+    "address": "06:2AE3",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_dullnick"
+  },
+  "tvar_fuo_dulltag": {
+    "address": "06:2B7F",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_dulltag"
+  },
+  "tvar_fuo_flags": {
+    "address": "06:3118",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_flags"
+  },
+  "tvar_fuo_fususp": {
+    "address": "06:35E7",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_fususp"
+  },
+  "tvar_fuo_gcommsusp": {
+    "address": "06:3701",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_gcommsusp"
+  },
+  "tvar_fuo_hasomkey": {
+    "address": "06:368C",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_hasomkey"
+  },
+  "tvar_fuo_haspmkey": {
+    "address": "06:3653",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_haspmkey"
+  },
+  "tvar_fuo_keycolor": {
+    "address": "06:4146",
+    "file": "FUTVAR.C",
+    "original": "tv_o"
+  },
+  "tvar_fuo_lastdate": {
+    "address": "06:2F4E",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_lastdate"
+  },
+  "tvar_fuo_lasttime": {
+    "address": "06:2F32",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_lasttime"
+  },
+  "tvar_fuo_location": {
+    "address": "06:3017",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_location"
+  },
+  "tvar_fuo_longflags": {
+    "address": "06:3288",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_longflags"
+  },
+  "tvar_fuo_nickname": {
+    "address": "06:2AA9",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_nickname"
+  },
+  "tvar_fuo_password": {
+    "address": "06:2BFA",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_password"
+  },
+  "tvar_fuo_phone": {
+    "address": "06:2C32",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_phone"
+  },
+  "tvar_fuo_protected": {
+    "address": "06:36C8",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_protected"
+  },
+  "tvar_fuo_realname": {
+    "address": "06:2BE1",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_realname"
+  },
+  "tvar_fuo_repageid": {
+    "address": "06:3773",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_repageid"
+  },
+  "tvar_fuo_seeya": {
+    "address": "06:296C",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_seeya"
+  },
+  "tvar_fuo_setfuo": {
+    "address": "06:2A68",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_setfuo"
+  },
+  "tvar_fuo_sex": {
+    "address": "06:2EF3",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_sex"
+  },
+  "tvar_fuo_systype": {
+    "address": "06:2F88",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_systype"
+  },
+  "tvar_fuo_tag4kill": {
+    "address": "06:373A",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_tag4kill"
+  },
+  "tvar_fuo_tagline": {
+    "address": "06:2B4E",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_tagline"
+  },
+  "tvar_fuo_time2day": {
+    "address": "06:345B",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_time2day"
+  },
+  "tvar_fuo_time4call": {
+    "address": "06:3421",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_time4call"
+  },
+  "tvar_fuo_tleft2day": {
+    "address": "06:3570",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_tleft2day"
+  },
+  "tvar_fuo_tleft4call": {
+    "address": "06:3492",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_tleft4call"
+  },
+  "tvar_fuo_uid": {
+    "address": "06:2A93",
+    "file": "FUTVAR.C",
+    "original": "tv_fuo_uid"
+  },
+  "tvar_fur_class": {
+    "address": "06:41B2",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_class"
+  },
+  "tvar_fur_lof_date": {
+    "address": "06:4234",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_lof_date"
+  },
+  "tvar_fur_lof_time": {
+    "address": "06:4213",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_lof_time"
+  },
+  "tvar_fur_lon_date": {
+    "address": "06:41F2",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_lon_date"
+  },
+  "tvar_fur_lon_time": {
+    "address": "06:41D1",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_lon_time"
+  },
+  "tvar_fur_mins_on": {
+    "address": "06:4255",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_mins_on"
+  },
+  "tvar_fur_uid": {
+    "address": "06:4193",
+    "file": "FUTVAR.C",
+    "original": "tv_fur_uid"
+  },
+  "tvar_fur_usercolor": {
+    "address": "06:4174",
+    "file": "FUTVAR.C",
+    "original": "tv_rc"
+  },
+  "tvar_fusi_busy": {
+    "address": "06:196F",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_busy"
+  },
+  "tvar_fusi_callsmnth": {
+    "address": "06:1DDD",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_callsm"
+  },
+  "tvar_fusi_callstdy": {
+    "address": "06:1D7D",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_callst"
+  },
+  "tvar_fusi_chngrps": {
+    "address": "06:1A0D",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_chngrps"
+  },
+  "tvar_fusi_crdperhr": {
+    "address": "06:1C77",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_crdphr"
+  },
+  "tvar_fusi_dltdy": {
+    "address": "06:1E5C",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_dltdy"
+  },
+  "tvar_fusi_fcredevr": {
+    "address": "06:1AC8",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_fcrdevr"
+  },
+  "tvar_fusi_fcredtdy": {
+    "address": "06:1AE7",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_fcrdtdy"
+  },
+  "tvar_fusi_glohndlr": {
+    "address": "06:1ECE",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_glohnd"
+  },
+  "tvar_fusi_hdfree": {
+    "address": "06:16CB",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_hdfree"
+  },
+  "tvar_fusi_hdfreeb": {
+    "address": "06:16E5",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_hdfreeb"
+  },
+  "tvar_fusi_hourstdy": {
+    "address": "06:1BE9",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_hrstdy"
+  },
+  "tvar_fusi_invis": {
+    "address": "06:18E7",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_invis"
+  },
+  "tvar_fusi_lastmcu": {
+    "address": "06:1F37",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_lastmcu"
+  },
+  "tvar_fusi_lowmem": {
+    "address": "06:1749",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_lowmem"
+  },
+  "tvar_fusi_lowmemb": {
+    "address": "06:176E",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_lowmemb"
+  },
+  "tvar_fusi_newtdy": {
+    "address": "06:1DB1",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_newtdy"
+  },
+  "tvar_fusi_numchan": {
+    "address": "06:181F",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_numchan"
+  },
+  "tvar_fusi_pcredevr": {
+    "address": "06:1B1B",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_pcrdevr"
+  },
+  "tvar_fusi_pcredtdy": {
+    "address": "06:1B3A",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_pcrdtdy"
+  },
+  "tvar_fusi_sysload": {
+    "address": "06:1801",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_sysload"
+  },
+  "tvar_fusi_tcredevr": {
+    "address": "06:1A3F",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_tcrdevr"
+  },
+  "tvar_fusi_tcredtdy": {
+    "address": "06:1A6E",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_tcrdtdy"
+  },
+  "tvar_fusi_totmem": {
+    "address": "06:1793",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_totmem"
+  },
+  "tvar_fusi_totmemb": {
+    "address": "06:17CA",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_totmemb"
+  },
+  "tvar_fusi_ucredtdy": {
+    "address": "06:1B6E",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_ucrdtdy"
+  },
+  "tvar_fusi_upmem": {
+    "address": "06:16FF",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_upmem"
+  },
+  "tvar_fusi_upmemb": {
+    "address": "06:1724",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_upmemb"
+  },
+  "tvar_fusi_uptdy": {
+    "address": "06:1E28",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_uptdy"
+  },
+  "tvar_fusi_users": {
+    "address": "06:1861",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_users"
+  },
+  "tvar_fusi_vnum": {
+    "address": "06:1F21",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_vnum"
+  },
+  "tvar_fusi_x25kps": {
+    "address": "06:1E90",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_x25kps"
+  },
+  "tvar_fusi_x25mbs": {
+    "address": "06:1EAF",
+    "file": "FUTVAR.C",
+    "original": "tv_fusi_x25mbs"
+  },
+  "tvar_fuu_address4": {
+    "address": "06:397B",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_address4"
+  },
+  "tvar_fuu_afk": {
+    "address": "06:411A",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_afk"
+  },
+  "tvar_fuu_age": {
+    "address": "06:39BC",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_age"
+  },
+  "tvar_fuu_chandec": {
+    "address": "06:3AE8",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_chandec"
+  },
+  "tvar_fuu_chanhex": {
+    "address": "06:3AB0",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_chanhex"
+  },
+  "tvar_fuu_citystate": {
+    "address": "06:38FA",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_citystate"
+  },
+  "tvar_fuu_classy": {
+    "address": "06:3994",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_classy"
+  },
+  "tvar_fuu_dob": {
+    "address": "06:39EA",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_dob"
+  },
+  "tvar_fuu_dullnick": {
+    "address": "06:3815",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_dullnick"
+  },
+  "tvar_fuu_dulltag": {
+    "address": "06:3878",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_dulltag"
+  },
+  "tvar_fuu_flags": {
+    "address": "06:3B20",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_flags"
+  },
+  "tvar_fuu_fususp": {
+    "address": "06:3F5C",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_fususp"
+  },
+  "tvar_fuu_gcommsusp": {
+    "address": "06:4076",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_gcommsusp"
+  },
+  "tvar_fuu_hasomkey": {
+    "address": "06:4001",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_hasomkey"
+  },
+  "tvar_fuu_haspmkey": {
+    "address": "06:3FC8",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_haspmkey"
+  },
+  "tvar_fuu_keycolor": {
+    "address": "06:415D",
+    "file": "FUTVAR.C",
+    "original": "tv_c"
+  },
+  "tvar_fuu_lasttime": {
+    "address": "06:3A03",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_lasttime"
+  },
+  "tvar_fuu_location": {
+    "address": "06:3A1F",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_location"
+  },
+  "tvar_fuu_longflags": {
+    "address": "06:3C90",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_longflags"
+  },
+  "tvar_fuu_nickname": {
+    "address": "06:37FC",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_nickname"
+  },
+  "tvar_fuu_password": {
+    "address": "06:38C2",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_password"
+  },
+  "tvar_fuu_protected": {
+    "address": "06:403D",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_protected"
+  },
+  "tvar_fuu_repageid": {
+    "address": "06:40E8",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_repageid"
+  },
+  "tvar_fuu_seeya": {
+    "address": "06:28D0",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_seeya"
+  },
+  "tvar_fuu_setfuu": {
+    "address": "06:37D1",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_setfuu"
+  },
+  "tvar_fuu_tag4kill": {
+    "address": "06:40AF",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_tag4kill"
+  },
+  "tvar_fuu_tagline": {
+    "address": "06:385F",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_tagline"
+  },
+  "tvar_fuu_tleft2day": {
+    "address": "06:3EE5",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_tleft2day"
+  },
+  "tvar_fuu_tleft4call": {
+    "address": "06:3E07",
+    "file": "FUTVAR.C",
+    "original": "tv_fuu_tleft4call"
+  },
+  "tvar_pause_fu": {
+    "address": "06:2575",
+    "file": "FUTVAR.C",
+    "original": "tv_pause_fu"
+  },
+  "tvar_unpause_fu": {
+    "address": "06:2782",
+    "file": "FUTVAR.C",
+    "original": "tv_unpause_fu"
+  },
+  "tvar_unpause_fuo": {
+    "address": "06:280F",
+    "file": "FUTVAR.C",
+    "original": "tv_unpause_fuo"
+  },
+  "user_in_modules": {
+    "address": "05:0053",
+    "file": "FURTKS.C",
+    "original": "inmod"
+  },
+  "user_is_suspended": {
+    "address": "02:8225",
+    "file": "DIALGLO.C",
+    "original": "chksus"
+  },
+  "user_key_color": {
+    "address": "06:0D8C",
+    "file": "FUTVAR.C",
+    "original": "colkey"
+  },
+  "user_location": {
+    "address": "06:1238",
+    "file": "FUTVAR.C",
+    "original": "locstr"
+  },
+  "validate_audit_comment": {
+    "address": "03:2140",
+    "file": "FUEDIT.C",
+    "original": "vfyaud"
+  },
+  "validate_auto_busy_modules": {
+    "address": "03:14D6",
+    "file": "FUEDIT.C",
+    "original": "vfyaby"
+  },
+  "validate_auto_invisible_modules": {
+    "address": "03:17D9",
+    "file": "FUEDIT.C",
+    "original": "vfyain"
+  },
+  "validate_command": {
+    "address": "03:0252",
+    "file": "FUEDIT.C",
+    "original": "vfycmd"
+  },
+  "validate_config_page_1": {
+    "address": "03:35F9",
+    "file": "FUEDIT.C",
+    "original": "vfycf1"
+  },
+  "validate_config_page_2": {
+    "address": "03:3B0D",
+    "file": "FUEDIT.C",
+    "original": "vfycf2"
+  },
+  "validate_config_page_3": {
+    "address": "03:4030",
+    "file": "FUEDIT.C",
+    "original": "vfycf3"
+  },
+  "validate_config_page_4": {
+    "address": "03:46EC",
+    "file": "FUEDIT.C",
+    "original": "vfycf4"
+  },
+  "validate_config_page_5": {
+    "address": "03:502B",
+    "file": "FUEDIT.C",
+    "original": "vfycf5"
+  },
+  "validate_config_page_6": {
+    "address": "03:5888",
+    "file": "FUEDIT.C",
+    "original": "vfycf6"
+  },
+  "validate_key_colors": {
+    "address": "03:0A22",
+    "file": "FUEDIT.C",
+    "original": "vfycol"
+  },
+  "validate_macros": {
+    "address": "03:3128",
+    "file": "FUEDIT.C",
+    "original": "vfymac"
+  },
+  "validate_module_switches": {
+    "address": "03:1E88",
+    "file": "FUEDIT.C",
+    "original": "vfyswm"
+  },
+  "validate_no_go_modules": {
+    "address": "03:1ADC",
+    "file": "FUEDIT.C",
+    "original": "vfyngo"
+  },
+  "validate_no_pull_modules": {
+    "address": "03:11D3",
+    "file": "FUEDIT.C",
+    "original": "vfynpl"
+  },
+  "validate_number_range": {
+    "address": "03:0000",
+    "file": "FUEDIT.C",
+    "original": "rngchk"
+  },
+  "validate_picture": {
+    "address": "03:0DA4",
+    "file": "FUEDIT.C",
+    "original": "vfypic"
+  },
+  "validate_preferences": {
+    "address": "03:270D",
+    "file": "FUEDIT.C",
+    "original": "vfyprf"
+  },
+  "weekday_name": {
+    "address": "06:0B00",
+    "file": "FUTVAR.C",
+    "original": "dayname"
+  },
+  "wrap_text_line": {
+    "address": "02:33EB",
+    "file": "DIALGLO.C",
+    "original": "skpone"
+  },
+  "write_audit_comment": {
+    "address": "03:22BB",
+    "file": "FUEDIT.C",
+    "original": "audcmt"
+  }
+}

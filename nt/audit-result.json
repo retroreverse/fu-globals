@@ -1,0 +1,17 @@
+{
+  "files": 7,
+  "placeholders": 0,
+  "functions": 351,
+  "function_addresses": 351,
+  "structure_fields": 210,
+  "structure_size_checks": 18,
+  "gotos": 0,
+  "explained_gotos": 0,
+  "unauthorized_instructions": 0,
+  "unauthorized_hex_runs": 0,
+  "sic_notes": 12,
+  "clean_build": true,
+  "cmp_exit": 0,
+  "sha256": "b09645d1dd63e695e52d4b97f2254ba6079d2a0260aab0bbd2cfc1dda80467ec",
+  "bytes": 167936
+}
