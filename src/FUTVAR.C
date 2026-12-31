@@ -39,7 +39,7 @@
 #include "fuglob.h"
 #endif
 
-char *month_names[12] = {"January", "February", "March",     "April",   "May",      "June",
+char *month_names[12] = {"January", "February", "March",     "April",   "May",      "June",  /* Month labels for date output */
                          "July",    "August",   "September", "October", "November", "December"};
 char *day_names[7] = {"Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"};
 #ifdef GCWINNT
@@ -234,9 +234,9 @@ char *format_time(struct time *tim)
 {
     int  hour;
 #ifdef GCWINNT
-    char am;
+    char am;  /* AM or PM indicator */
 #else
-    char morn;
+    char morn;  /* AM or PM indicator */
 #endif
 
 #ifdef GCWINNT
@@ -332,7 +332,7 @@ char *format_short_date(struct date *dat)
 int birthday_age(char *bday)
 {
 #ifndef GCWINNT
-    int now;
+    int now;  /* Time reference from today */
     int month;
     int day;
     int year;
@@ -477,9 +477,9 @@ char *user_key_color(int user_number)
 #ifndef GCWINNT
     char           i;
 #endif
-    int            savusn;
-    struct user   *savusp;
-    struct usracc *savuap;
+    int            savusn;  /* Channel to restore after switching users */
+    struct user   *savusp;  /* User state pointer to restore */
+    struct usracc *savuap;  /* Account pointer to restore */
 #ifdef GCWINNT
     char           i;
 #else
@@ -642,14 +642,14 @@ char *user_location(int user_number)
 {
 #ifdef GCWINNT
     int  pct;
-    int  savusn;
+    int  savusn;  /* Channel to restore after switching users */
     long done;
     int  total;
     char unused[1000];
 #else
     struct usrmnu *mnu;
     char           i;
-    int            savusn;
+    int            savusn;  /* Channel to restore after switching users */
     int            pct;
     long           done;
     long           total;
@@ -1031,7 +1031,7 @@ char *tvar_fusi_numchan(void)
 {
     int count;
 #ifdef GCWINNT
-    int user_number;
+    int user_number;  /* Host channel for the selected user */
 #else
     int i;
 #endif
@@ -1070,7 +1070,7 @@ char *tvar_fusi_users(void)
     int  count;
 #endif
     int  i;
-    char see_invisible;
+    char see_invisible;  /* Whether hidden users may be listed */
 
 #ifdef GCWINNT
     n = 0;
@@ -1096,7 +1096,7 @@ char *tvar_fusi_users(void)
 char *EXPORT tvar_fusi_invis(void)
 {
     int count;
-    int user_number;
+    int user_number;  /* Host channel for the selected user */
 
     count = 0;
     if (!haskey(system_config->see_invisible_key)) {
@@ -1121,8 +1121,8 @@ char *EXPORT tvar_fusi_invis(void)
 char *EXPORT tvar_fusi_busy(void)
 {
     int  count;
-    char see_invisible;
-    int  user_number;
+    char see_invisible;  /* Whether hidden users may be listed */
+    int  user_number;  /* Host channel for the selected user */
 
     count = 0;
     see_invisible = haskey(system_config->see_invisible_key);
@@ -1191,7 +1191,7 @@ char *tvar_fusi_busy(void)
 #ifndef GCWINNT
     int  count;
     int  i;
-    char see_invisible;
+    char see_invisible;  /* Whether hidden users may be listed */
 #endif
 
 #ifndef GCWINNT
@@ -2603,9 +2603,9 @@ char *tvar_unpause_fuo(void)
 #endif
 {
 #ifdef GCWINNT
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
 #else
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
     if (othusn >= 0 && othusn < nterms) {
@@ -2670,9 +2670,9 @@ char *tvar_fuo_seeya(void)
 #endif
 {
 #ifdef GCWINNT
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
 #else
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
     if (othusn >= 0 && othusn < nterms) {
@@ -4888,7 +4888,7 @@ char *tvar_fur_mins_on(void)
  */
 void debug_log(char *msg, int val)
 {
-    FILE *fp;
+    FILE *fp;  /* Open file stream */
 
     /* (sic) The shipped routine returns before any logging. */
     return;
@@ -4999,7 +4999,7 @@ int volser(char *drive)
  */
 void append_audit_log(char *line1, char *line2)
 {
-    FILE *fp;
+    FILE *fp;  /* Open file stream */
     char *timstg;
     char *datstg;
 

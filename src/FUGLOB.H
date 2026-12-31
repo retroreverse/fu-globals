@@ -367,138 +367,138 @@ struct fu_menu_page {
 #define frmrec ((struct fu_gram *)fugrams_db->data)
 /* ---- globals ---- */
 extern struct module            module_descriptor;
-extern char                    *module_label;
-extern char                    *text_on;
-extern char                    *text_off;
-extern char                    *text_ok;
-extern char                    *text_disabled;
-extern char                    *text_list;
-extern char                    *text_public;
-extern char                    *text_private;
-extern char                    *text_view;
-extern char                    *text_ask;
-extern char                    *text_always;
-extern char                    *text_free;
-extern char                    *text_paid;
-extern char                    *text_days;
-extern char                    *text_credits;
-extern char                    *text_creds;
-extern char                    *text_long;
-extern char                    *text_short;
-extern char                    *text_unlimited;
-extern char                    *text_no;
-extern char                    *text_yes;
-extern char                    *text_credit_units;
-extern char                    *text_day_units;
-extern char                    *text_exempt;
-extern char                    *message_filename;
-extern char                    *message_temp_filename;
-extern char                     version_text[36];
-extern char                     short_version[7];
+extern char                    *module_label;  /* Display name for FU Globals */
+extern char                    *text_on;  /* Shared option label for on */
+extern char                    *text_off;  /* Shared option label for off */
+extern char                    *text_ok;  /* Shared option label for ok */
+extern char                    *text_disabled;  /* Shared option label for disabled */
+extern char                    *text_list;  /* Shared option label for list */
+extern char                    *text_public;  /* Shared option label for public */
+extern char                    *text_private;  /* Shared option label for private */
+extern char                    *text_view;  /* Shared option label for view */
+extern char                    *text_ask;  /* Shared option label for ask */
+extern char                    *text_always;  /* Shared option label for always */
+extern char                    *text_free;  /* Shared option label for free */
+extern char                    *text_paid;  /* Shared option label for paid */
+extern char                    *text_days;  /* Shared option label for days */
+extern char                    *text_credits;  /* Shared option label for credits */
+extern char                    *text_creds;  /* Shared option label for creds */
+extern char                    *text_long;  /* Shared option label for long */
+extern char                    *text_short;  /* Shared option label for short */
+extern char                    *text_unlimited;  /* Shared option label for unlimited */
+extern char                    *text_no;  /* Shared option label for no */
+extern char                    *text_yes;  /* Shared option label for yes */
+extern char                    *text_credit_units;  /* Shared option label for credit units */
+extern char                    *text_day_units;  /* Shared option label for day units */
+extern char                    *text_exempt;  /* Shared option label for exempt */
+extern char                    *message_filename;  /* Name of the compiled message catalog */
+extern char                    *message_temp_filename;  /* Temporary catalog used during updates */
+extern char                     version_text[36];  /* Printable module version */
+extern char                     short_version[7];  /* Abbreviated version for display */
 extern char                    *color_names[16];
 extern char                    *binary_extensions[13];
-extern char                    *file_attributes[8];
-extern unsigned long            system_flags;
-extern long                     last_fugram_number;
-extern long                     first_recent_number;
-extern long                     last_recent_number;
-extern long                     highest_command;
-extern char                     regstat;
-extern char                    *audit_file;
-extern char                     command_template[240];
-extern char                     command_answer_format[155];
-extern char                     color_template[4224];
-extern char                     color_answer_format[519];
-extern char                     picture_template[97];
-extern char                     picture_answer_format[55];
-extern char                     modules_template[156];
-extern char                     modules_answer_format[201];
-extern char                     switches_template[482];
-extern char                     switches_answer_format[411];
-extern char                     comment_template[48];
-extern char                     preferences_template[365];
-extern char                     preferences_answer_format[156];
-extern char                     macros_template[319];
-extern char                     macros_answer_format[272];
-extern char                     config_1_template[192];
-extern char                     config_1_answer_format[121];
-extern char                     config_2_template[148];
-extern char                     config_2_answer_format[121];
-extern char                     config_3_template[182];
-extern char                     config_3_answer_format[111];
-extern char                     config_4_template[266];
-extern char                     config_4_answer_format[111];
-extern char                     config_5_template[360];
-extern char                     config_5_answer_format[143];
-extern char                     config_6_template[238];
-extern char                     config_6_answer_format[101];
+extern char                    *file_attributes[8];  /* Attribute switches accepted by the file editor */
+extern unsigned long            system_flags;  /* Host option bits */
+extern long                     last_fugram_number;  /* Upper bound on FU-Gram record numbers */
+extern long                     first_recent_number;  /* First retained recent caller */
+extern long                     last_recent_number;  /* Last retained recent caller */
+extern long                     highest_command;  /* Upper bound for command numbers */
+extern char                     regstat;  /* Module registration status */
+extern char                    *audit_file;  /* Destination for audit entries */
+extern char                     command_template[240];  /* Field definitions for the command editor */
+extern char                     command_answer_format[155];  /* Initial values for the command editor */
+extern char                     color_template[4224];  /* Field definitions for the color editor */
+extern char                     color_answer_format[519];  /* Initial values for the color editor */
+extern char                     picture_template[97];  /* Field definitions for the picture editor */
+extern char                     picture_answer_format[55];  /* Initial values for the picture editor */
+extern char                     modules_template[156];  /* Field definitions for the modules editor */
+extern char                     modules_answer_format[201];  /* Initial values for the modules editor */
+extern char                     switches_template[482];  /* Field definitions for the switches editor */
+extern char                     switches_answer_format[411];  /* Initial values for the switches editor */
+extern char                     comment_template[48];  /* Field definitions for the comment editor */
+extern char                     preferences_template[365];  /* Field definitions for the preferences editor */
+extern char                     preferences_answer_format[156];  /* Initial values for the preferences editor */
+extern char                     macros_template[319];  /* Field definitions for the macros editor */
+extern char                     macros_answer_format[272];  /* Initial values for the macros editor */
+extern char                     config_1_template[192];  /* Field definitions for the config 1 editor */
+extern char                     config_1_answer_format[121];  /* Initial values for the config 1 editor */
+extern char                     config_2_template[148];  /* Field definitions for the config 2 editor */
+extern char                     config_2_answer_format[121];  /* Initial values for the config 2 editor */
+extern char                     config_3_template[182];  /* Field definitions for the config 3 editor */
+extern char                     config_3_answer_format[111];  /* Initial values for the config 3 editor */
+extern char                     config_4_template[266];  /* Field definitions for the config 4 editor */
+extern char                     config_4_answer_format[111];  /* Initial values for the config 4 editor */
+extern char                     config_5_template[360];  /* Field definitions for the config 5 editor */
+extern char                     config_5_answer_format[143];  /* Initial values for the config 5 editor */
+extern char                     config_6_template[238];  /* Field definitions for the config 6 editor */
+extern char                     config_6_answer_format[101];  /* Initial values for the config 6 editor */
 extern char                    *fugram_status_names[3];
-extern char                    *saved_editor_screen;
-extern char                    *month_names[12];
+extern char                    *saved_editor_screen;  /* Screen to restore on leaving the editor */
+extern char                    *month_names[12];  /* Month labels for date output */
 extern char                    *day_names[7];
 extern char                    *status_names[4];
-extern struct fu_command       *command_record;
-extern struct fu_command_entry *command_table;
-extern struct fu_command_entry *current_command;
-extern struct fu_picture       *picture_record;
-extern struct fu_picture       *current_picture;
-extern struct fu_macro         *macro_record;
-extern struct fu_settings      *settings_record;
-extern struct fu_user          *current_user;
-extern struct fu_user          *other_user;
-extern struct fu_user          *temporary_user;
-extern struct fu_file_copy     *file_copy_table;
-extern struct fu_file_copy     *current_file_copy;
-extern struct fu_statistics    *statistics;
-extern char                    *file_editor_buffer;
-extern struct fu_config        *system_config;
-extern int                      module_state;
-extern int                      transfer_state;
-extern int                      module_number;
-extern int                      max_file_edit_size;
-extern int                      max_email_size;
-extern int                      max_fugram_size;
-extern int                      max_announcement_size;
-extern int                      editor_count;
-extern int                      editor_size;
-extern char                    *editor_blocks;
-extern struct msgblk           *message_block;
-extern struct dfablk           *master_commands_db;
-extern struct dfablk           *commands_db;
-extern struct dfablk           *macros_db;
-extern struct dfablk           *fugrams_db;
-extern struct dfablk           *pictures_db;
-extern struct dfablk           *recent_callers_db;
-extern struct dfablk           *settings_db;
-extern char                     regmode;
-extern char                     legacy_host;
-extern char                    *scratch_buffer;
-extern char                    *large_buffer;
-extern char                    *audit_text;
-extern char                    *notification_buffer;
-extern char                     command_name[9];
-extern char                     previous_input[256];
-extern char                     command_toggle;
-extern struct time              current_time;
-extern struct date              current_date;
-extern struct usracc           *temporary_account;
-extern void (*previous_console_handler)(void);
-extern void (*previous_notify_handler)(char *);
-extern char            message_scratch[500];
-extern struct fu_user *channel_users;
-extern void           *user_storage;
-extern struct FILE    *listing_file;
-extern char            actcode[25];
-extern char           *transfer_filename;
+extern struct fu_command       *command_record;  /* Command record being processed */
+extern struct fu_command_entry *command_table;  /* Dispatch entries for global commands */
+extern struct fu_command_entry *current_command;  /* Selected entry in the command table */
+extern struct fu_picture       *picture_record;  /* Picture definition being processed */
+extern struct fu_picture       *current_picture;  /* Selected picture record */
+extern struct fu_macro         *macro_record;  /* Macro definition being processed */
+extern struct fu_settings      *settings_record;  /* Saved preferences for the selected account */
+extern struct fu_user          *current_user;  /* FU Globals state for the active user */
+extern struct fu_user          *other_user;  /* FU Globals state for the second user */
+extern struct fu_user          *temporary_user;  /* Temporary session state */
+extern struct fu_file_copy     *file_copy_table;  /* Outstanding file copy operations */
+extern struct fu_file_copy     *current_file_copy;  /* File copy operation in progress */
+extern struct fu_statistics    *statistics;  /* Accumulated module usage counts */
+extern char                    *file_editor_buffer;  /* Text being edited in the file editor */
+extern struct fu_config        *system_config;  /* Active configuration record */
+extern int                      module_state;  /* Host state assigned to the module */
+extern int                      transfer_state;  /* State of the current transfer */
+extern int                      module_number;  /* Module index assigned by the host */
+extern int                      max_file_edit_size;  /* Largest file accepted by the editor */
+extern int                      max_email_size;  /* Length limit for outgoing mail */
+extern int                      max_fugram_size;  /* Length limit for a FU-Gram */
+extern int                      max_announcement_size;  /* Length limit for announcement text */
+extern int                      editor_count;  /* Number of editor instances */
+extern int                      editor_size;  /* Storage required per editor */
+extern char                    *editor_blocks;  /* State blocks used by the editors */
+extern struct msgblk           *message_block;  /* Module message catalog */
+extern struct dfablk           *master_commands_db;  /* DFA handle for master commands */
+extern struct dfablk           *commands_db;  /* DFA handle for commands */
+extern struct dfablk           *macros_db;  /* DFA handle for macros */
+extern struct dfablk           *fugrams_db;  /* DFA handle for fugrams */
+extern struct dfablk           *pictures_db;  /* DFA handle for pictures */
+extern struct dfablk           *recent_callers_db;  /* DFA handle for recent callers */
+extern struct dfablk           *settings_db;  /* DFA handle for settings */
+extern char                     regmode;  /* Module registration mode */
+extern char                     legacy_host;  /* Selects compatibility with earlier hosts */
+extern char                    *scratch_buffer;  /* Shared text workspace */
+extern char                    *large_buffer;  /* Working storage for long text */
+extern char                    *audit_text;  /* Text prepared for the audit log */
+extern char                    *notification_buffer;  /* Outgoing notification text */
+extern char                     command_name[9];  /* Verb used to look up the command */
+extern char                     previous_input[256];  /* Input retained across command processing */
+extern char                     command_toggle;  /* Whether the command is enabled */
+extern struct time              current_time;  /* Time used for this operation */
+extern struct date              current_date;  /* Date used for this operation */
+extern struct usracc           *temporary_account;  /* Account loaded for this operation */
+extern void (*previous_console_handler)(void);  /* Console callback to restore at shutdown */
+extern void (*previous_notify_handler)(char *);  /* Notification callback to restore */
+extern char            message_scratch[500];  /* Working space for composing a message */
+extern struct fu_user *channel_users;  /* Session state indexed by host channel */
+extern void           *user_storage;  /* Per-channel session storage */
+extern struct FILE    *listing_file;  /* Stream for the current listing */
+extern char            actcode[25];  /* Module activation field */
+extern char           *transfer_filename;  /* Name of the file being transferred */
 extern char            edited_nickname[50];
 extern char            edited_tagline[50];
 extern char            edited_page_mode[7];
 extern char            edited_password[10];
 extern char            edited_logon_message[75];
 extern char            edited_logoff_message[75];
-extern char            address_buffer[256];
+extern char            address_buffer[256];  /* Working copy of the destination address */
 /* (sic) The original 13-byte buffer is smaller than the formatted audit path. */
-extern char audit_filename[13];
+extern char audit_filename[13];  /* Path of the audit log */
 
 /* ---- functions ---- */
 void            load_statistics(void);
@@ -641,9 +641,9 @@ void                   toggle_permanent_fugram(long num, char *uid);
 char                   delete_fugram(long num, char *uid);
 char                   read_fugram(int num, char *uid, char sent);
 char reply_fugram(long num, char *uid, char sent, char quote, char *from, char *topic,
-                  int message_number);
+                  int message_number);  /* Entry in the message catalog */
 char reply_fugram_by_email(long num, char *uid, char sent, char quote, char *from, char *topic,
-                           int message_number);
+                           int message_number);  /* Entry in the message catalog */
 char copy_fugram(int num, char *uid, char sent, char *to, char fwd);
 char copy_fugram_to_email(int num, char *uid, char sent, char *to, char fwd);
 int  received_fugram_menu(char *uid, char sent);
@@ -1356,97 +1356,97 @@ int                   sendmsg();
 /* DIALGLO.C */
 #ifndef DIALGLO_C
 extern struct module            module_descriptor;
-extern char                    *module_label;
-extern char                    *text_on;
-extern char                    *text_off;
-extern char                    *text_ok;
-extern char                    *text_disabled;
-extern char                    *text_list;
-extern char                    *text_public;
-extern char                    *text_private;
-extern char                    *text_view;
-extern char                    *text_ask;
-extern char                    *text_always;
-extern char                    *text_free;
-extern char                    *text_paid;
-extern char                    *text_days;
-extern char                    *text_credits;
-extern char                    *text_creds;
-extern char                    *text_long;
-extern char                    *text_short;
-extern char                    *text_unlimited;
-extern char                    *text_no;
-extern char                    *text_yes;
-extern char                    *text_credit_units;
-extern char                    *text_day_units;
-extern char                    *text_exempt;
-extern char                    *message_filename;
-extern char                    *message_temp_filename;
-extern char                    *version_text;
+extern char                    *module_label;  /* Display name for FU Globals */
+extern char                    *text_on;  /* Shared option label for on */
+extern char                    *text_off;  /* Shared option label for off */
+extern char                    *text_ok;  /* Shared option label for ok */
+extern char                    *text_disabled;  /* Shared option label for disabled */
+extern char                    *text_list;  /* Shared option label for list */
+extern char                    *text_public;  /* Shared option label for public */
+extern char                    *text_private;  /* Shared option label for private */
+extern char                    *text_view;  /* Shared option label for view */
+extern char                    *text_ask;  /* Shared option label for ask */
+extern char                    *text_always;  /* Shared option label for always */
+extern char                    *text_free;  /* Shared option label for free */
+extern char                    *text_paid;  /* Shared option label for paid */
+extern char                    *text_days;  /* Shared option label for days */
+extern char                    *text_credits;  /* Shared option label for credits */
+extern char                    *text_creds;  /* Shared option label for creds */
+extern char                    *text_long;  /* Shared option label for long */
+extern char                    *text_short;  /* Shared option label for short */
+extern char                    *text_unlimited;  /* Shared option label for unlimited */
+extern char                    *text_no;  /* Shared option label for no */
+extern char                    *text_yes;  /* Shared option label for yes */
+extern char                    *text_credit_units;  /* Shared option label for credit units */
+extern char                    *text_day_units;  /* Shared option label for day units */
+extern char                    *text_exempt;  /* Shared option label for exempt */
+extern char                    *message_filename;  /* Name of the compiled message catalog */
+extern char                    *message_temp_filename;  /* Temporary catalog used during updates */
+extern char                    *version_text;  /* Printable module version */
 extern char                    *color_names[16];
 extern char                    *binary_extensions[13];
-extern char                    *file_attributes[8];
-extern FILE                    *listing_file;
-extern long                     system_flags;
-extern long                     last_fugram_number;
-extern long                     first_recent_number;
-extern long                     last_recent_number;
-extern int                      highest_command;
-extern char                     regchk;
-extern char                    *audit_file;
-extern struct fu_command       *command_record;
-extern struct fu_command_entry *command_table;
-extern struct fu_command_entry *current_command;
-extern struct fu_picture       *picture_record;
-extern char                    *selected_picture_number;
-extern struct fu_macro         *macro_record;
-extern struct fu_settings      *settings_record;
-extern struct fu_user          *current_user;
-extern struct fu_user          *other_user;
-extern struct fu_user          *temporary_user;
-extern struct fu_file_copy     *file_copy_table;
-extern struct fu_file_copy     *current_file_copy;
-extern struct fu_statistics    *statistics;
-extern struct fu_file_edit     *file_editor_buffer;
-extern struct fu_config        *system_config;
-extern struct fu_host_thunk     thunk2;
-extern struct fu_host_thunk     thunk1;
-extern int                      module_state;
-extern int                      transfer_state;
-extern int                      module_number;
-extern int                      max_file_edit_size;
-extern int                      max_email_size;
-extern int                      max_fugram_size;
-extern int                      max_announcement_size;
-extern int                      editor_count;
-extern int                      editor_size;
-extern char                    *editor_blocks;
-extern FILE                    *message_block;
-extern struct btvblk           *master_commands_db;
-extern struct btvblk           *commands_db;
-extern struct btvblk           *macros_db;
-extern struct btvblk           *fugrams_db;
-extern struct btvblk           *pictures_db;
-extern struct btvblk           *recent_callers_db;
-extern struct btvblk           *settings_db;
-extern char                     regstt;
-extern char                     legacy_host;
-extern char                    *scratch_buffer;
-extern char                    *large_buffer;
-extern char                    *audit_text;
-extern char                    *notification_buffer;
-extern char                     command_name[9];
-extern char                     previous_input[256];
-extern char                     command_toggle;
-extern struct time              current_time;
-extern struct date              current_date;
-extern struct usracc           *temporary_account;
-extern void (*previous_console_handler)();
-extern void (*previous_notify_handler)(char *);
-extern struct fu_user *channel_users;
-extern char           *user_storage;
-extern char            actcod[25];
-extern char           *transfer_filename;
+extern char                    *file_attributes[8];  /* Attribute switches accepted by the file editor */
+extern FILE                    *listing_file;  /* Stream for the current listing */
+extern long                     system_flags;  /* Host option bits */
+extern long                     last_fugram_number;  /* Upper bound on FU-Gram record numbers */
+extern long                     first_recent_number;  /* First retained recent caller */
+extern long                     last_recent_number;  /* Last retained recent caller */
+extern int                      highest_command;  /* Upper bound for command numbers */
+extern char                     regchk;  /* Registration check status */
+extern char                    *audit_file;  /* Destination for audit entries */
+extern struct fu_command       *command_record;  /* Command record being processed */
+extern struct fu_command_entry *command_table;  /* Dispatch entries for global commands */
+extern struct fu_command_entry *current_command;  /* Selected entry in the command table */
+extern struct fu_picture       *picture_record;  /* Picture definition being processed */
+extern char                    *selected_picture_number;  /* Picture number entered by the user */
+extern struct fu_macro         *macro_record;  /* Macro definition being processed */
+extern struct fu_settings      *settings_record;  /* Saved preferences for the selected account */
+extern struct fu_user          *current_user;  /* FU Globals state for the active user */
+extern struct fu_user          *other_user;  /* FU Globals state for the second user */
+extern struct fu_user          *temporary_user;  /* Temporary session state */
+extern struct fu_file_copy     *file_copy_table;  /* Outstanding file copy operations */
+extern struct fu_file_copy     *current_file_copy;  /* File copy operation in progress */
+extern struct fu_statistics    *statistics;  /* Accumulated module usage counts */
+extern struct fu_file_edit     *file_editor_buffer;  /* Text being edited in the file editor */
+extern struct fu_config        *system_config;  /* Active configuration record */
+extern struct fu_host_thunk     thunk2;  /* Second host callback adapter */
+extern struct fu_host_thunk     thunk1;  /* First host callback adapter */
+extern int                      module_state;  /* Host state assigned to the module */
+extern int                      transfer_state;  /* State of the current transfer */
+extern int                      module_number;  /* Module index assigned by the host */
+extern int                      max_file_edit_size;  /* Largest file accepted by the editor */
+extern int                      max_email_size;  /* Length limit for outgoing mail */
+extern int                      max_fugram_size;  /* Length limit for a FU-Gram */
+extern int                      max_announcement_size;  /* Length limit for announcement text */
+extern int                      editor_count;  /* Number of editor instances */
+extern int                      editor_size;  /* Storage required per editor */
+extern char                    *editor_blocks;  /* State blocks used by the editors */
+extern FILE                    *message_block;  /* Module message catalog */
+extern struct btvblk           *master_commands_db;  /* Btrieve handle for master commands */
+extern struct btvblk           *commands_db;  /* Btrieve handle for commands */
+extern struct btvblk           *macros_db;  /* Btrieve handle for macros */
+extern struct btvblk           *fugrams_db;  /* Btrieve handle for fugrams */
+extern struct btvblk           *pictures_db;  /* Btrieve handle for pictures */
+extern struct btvblk           *recent_callers_db;  /* Btrieve handle for recent callers */
+extern struct btvblk           *settings_db;  /* Btrieve handle for settings */
+extern char                     regstt;  /* Module registration status */
+extern char                     legacy_host;  /* Selects compatibility with earlier hosts */
+extern char                    *scratch_buffer;  /* Shared text workspace */
+extern char                    *large_buffer;  /* Working storage for long text */
+extern char                    *audit_text;  /* Text prepared for the audit log */
+extern char                    *notification_buffer;  /* Outgoing notification text */
+extern char                     command_name[9];  /* Verb used to look up the command */
+extern char                     previous_input[256];  /* Input retained across command processing */
+extern char                     command_toggle;  /* Whether the command is enabled */
+extern struct time              current_time;  /* Time used for this operation */
+extern struct date              current_date;  /* Date used for this operation */
+extern struct usracc           *temporary_account;  /* Account loaded for this operation */
+extern void (*previous_console_handler)();  /* Console callback to restore at shutdown */
+extern void (*previous_notify_handler)(char *);  /* Notification callback to restore */
+extern struct fu_user *channel_users;  /* Session state indexed by host channel */
+extern char           *user_storage;  /* Per-channel session storage */
+extern char            actcod[25];  /* Module activation field */
+extern char           *transfer_filename;  /* Name of the file being transferred */
 #endif
 void            load_statistics(void);
 char            read_module_name(char *filename, char *dst);
@@ -1513,33 +1513,33 @@ void  handle_shutdown(void);
 
 /* FUEDIT.C */
 #ifndef FUEDIT_C
-extern char command_template[240];
-extern char command_answer_format[155];
-extern char color_template[4224];
-extern char color_answer_format[519];
-extern char picture_template[97];
-extern char picture_answer_format[55];
-extern char modules_template[156];
-extern char modules_answer_format[201];
-extern char switches_template[482];
-extern char switches_answer_format[411];
-extern char comment_template[48];
-extern char preferences_template[365];
-extern char preferences_answer_format[156];
-extern char macros_template[319];
-extern char macros_answer_format[272];
-extern char config_1_template[192];
-extern char config_1_answer_format[121];
-extern char config_2_template[148];
-extern char config_2_answer_format[121];
-extern char config_3_template[182];
-extern char config_3_answer_format[111];
-extern char config_4_template[266];
-extern char config_4_answer_format[111];
-extern char config_5_template[360];
-extern char config_5_answer_format[143];
-extern char config_6_template[278];
-extern char config_6_answer_format[121];
+extern char command_template[240];  /* Field definitions for the command editor */
+extern char command_answer_format[155];  /* Initial values for the command editor */
+extern char color_template[4224];  /* Field definitions for the color editor */
+extern char color_answer_format[519];  /* Initial values for the color editor */
+extern char picture_template[97];  /* Field definitions for the picture editor */
+extern char picture_answer_format[55];  /* Initial values for the picture editor */
+extern char modules_template[156];  /* Field definitions for the modules editor */
+extern char modules_answer_format[201];  /* Initial values for the modules editor */
+extern char switches_template[482];  /* Field definitions for the switches editor */
+extern char switches_answer_format[411];  /* Initial values for the switches editor */
+extern char comment_template[48];  /* Field definitions for the comment editor */
+extern char preferences_template[365];  /* Field definitions for the preferences editor */
+extern char preferences_answer_format[156];  /* Initial values for the preferences editor */
+extern char macros_template[319];  /* Field definitions for the macros editor */
+extern char macros_answer_format[272];  /* Initial values for the macros editor */
+extern char config_1_template[192];  /* Field definitions for the config 1 editor */
+extern char config_1_answer_format[121];  /* Initial values for the config 1 editor */
+extern char config_2_template[148];  /* Field definitions for the config 2 editor */
+extern char config_2_answer_format[121];  /* Initial values for the config 2 editor */
+extern char config_3_template[182];  /* Field definitions for the config 3 editor */
+extern char config_3_answer_format[111];  /* Initial values for the config 3 editor */
+extern char config_4_template[266];  /* Field definitions for the config 4 editor */
+extern char config_4_answer_format[111];  /* Initial values for the config 4 editor */
+extern char config_5_template[360];  /* Field definitions for the config 5 editor */
+extern char config_5_answer_format[143];  /* Initial values for the config 5 editor */
+extern char config_6_template[278];  /* Field definitions for the config 6 editor */
+extern char config_6_answer_format[121];  /* Initial values for the config 6 editor */
 extern char edited_nickname[50];
 extern char edited_tagline[50];
 extern char edited_page_mode[7];
@@ -1606,7 +1606,7 @@ int  finish_file_edit(int save);
 #ifndef FUGRAM_C
 extern char *fugram_status_names[3];
 extern int (*address_fixer)(char *, char *);
-extern char address_buffer[256];
+extern char address_buffer[256];  /* Working copy of the destination address */
 extern char address_fix_status;
 #endif
 char  is_network_address(char *adr);
@@ -1634,7 +1634,7 @@ void  toggle_permanent_fugram(long num, char *userid);
 char  delete_fugram(long num, char *userid);
 char  read_fugram(long num, char *userid, char key_number);
 char  reply_fugram(long num, char *userid, char key_number, char quote, char *from, char *topic,
-                   int message_number);
+                   int message_number);  /* Entry in the message catalog */
 char  reply_fugram_by_email(long num, char *userid, char key_number, char quote, char *from,
                             char *topic, int message_number);
 char  copy_fugram(long num, char *userid, char key_number, char *to, char fwd);
@@ -1656,8 +1656,8 @@ char  begin_macros(int message_number);
 /* FURTKS.C */
 #ifndef FURTKS_C
 extern char *seed;
-extern char  audit_filename[20];
-extern char *saved_editor_screen;
+extern char  audit_filename[20];  /* Path of the audit log */
+extern char *saved_editor_screen;  /* Screen to restore on leaving the editor */
 #endif
 void        pass_global_input(void);
 char        user_in_modules(int user_number, char (*list)[25]);
@@ -1695,7 +1695,7 @@ char        chkact(char *regno, char *code);
 
 /* FUTVAR.C */
 #ifndef FUTVAR_C
-extern char *month_names[12];
+extern char *month_names[12];  /* Month labels for date output */
 extern char *day_names[7];
 extern char *tsys;
 extern char *tbsy;

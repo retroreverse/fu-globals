@@ -49,177 +49,177 @@ struct module      module_descriptor = {"",
                                         handle_midnight,
                                         handle_delete_account,
                                         handle_shutdown};
-char              *module_label = "\367\367U\367\367F\367\367A\367\367I\367\367D\367\367";
-char              *text_on = "ON";
-char              *text_off = "OFF";
-char              *text_ok = "OK";
-char              *text_disabled = "DISABLE";
-char              *text_list = "LIST";
-char              *text_public = "PUBLIC";
-char              *text_private = "PRIVATE";
-char              *text_view = "VIEW";
-char              *text_ask = "ASK";
-char              *text_always = "ALWAYS";
-char              *text_free = "FREE";
-char              *text_paid = "PAID";
-char              *text_days = "DAYS";
-char              *text_credits = "CREDITS";
-char              *text_creds = "CREDS";
-char              *text_long = "LONG";
-char              *text_short = "SHORT";
-char              *text_unlimited = "UNLIMITED";
-char              *text_no = "NO";
-char              *text_yes = "YES";
-char              *text_credit_units = "credit(s)";
-char              *text_day_units = "day(s)";
-char              *text_exempt = "*EXEMPT*";
-char              *message_filename = "dialglo.mcv";
-char              *message_temp_filename = "dialglo.m$$";
+char              *module_label = "\367\367U\367\367F\367\367A\367\367I\367\367D\367\367";  /* Display name for FU Globals */
+char              *text_on = "ON";  /* Shared option label for on */
+char              *text_off = "OFF";  /* Shared option label for off */
+char              *text_ok = "OK";  /* Shared option label for ok */
+char              *text_disabled = "DISABLE";  /* Shared option label for disabled */
+char              *text_list = "LIST";  /* Shared option label for list */
+char              *text_public = "PUBLIC";  /* Shared option label for public */
+char              *text_private = "PRIVATE";  /* Shared option label for private */
+char              *text_view = "VIEW";  /* Shared option label for view */
+char              *text_ask = "ASK";  /* Shared option label for ask */
+char              *text_always = "ALWAYS";  /* Shared option label for always */
+char              *text_free = "FREE";  /* Shared option label for free */
+char              *text_paid = "PAID";  /* Shared option label for paid */
+char              *text_days = "DAYS";  /* Shared option label for days */
+char              *text_credits = "CREDITS";  /* Shared option label for credits */
+char              *text_creds = "CREDS";  /* Shared option label for creds */
+char              *text_long = "LONG";  /* Shared option label for long */
+char              *text_short = "SHORT";  /* Shared option label for short */
+char              *text_unlimited = "UNLIMITED";  /* Shared option label for unlimited */
+char              *text_no = "NO";  /* Shared option label for no */
+char              *text_yes = "YES";  /* Shared option label for yes */
+char              *text_credit_units = "credit(s)";  /* Shared option label for credit units */
+char              *text_day_units = "day(s)";  /* Shared option label for day units */
+char              *text_exempt = "*EXEMPT*";  /* Shared option label for exempt */
+char              *message_filename = "dialglo.mcv";  /* Name of the compiled message catalog */
+char              *message_temp_filename = "dialglo.m$$";  /* Temporary catalog used during updates */
 #ifdef GCWINNT
-char               version_text[36] = "FU Globals 95/NT v0.99a Public Beta";
-char               short_version[7] = "v0.99a";
+char               version_text[36] = "FU Globals 95/NT v0.99a Public Beta";  /* Printable module version */
+char               short_version[7] = "v0.99a";  /* Abbreviated version for display */
 #else
-char              *version_text = "v0.93";
+char              *version_text = "v0.93";  /* Printable module version */
 #endif
 char              *color_names[16] = {"BLACK", "RED",     "GREEN",  "YELLOW", "BLUE",   "PURPLE",
                                       "AQUA",  "WHITE",   "+BLACK", "+RED",   "+GREEN", "+YELLOW",
                                       "+BLUE", "+PURPLE", "+AQUA",  "+WHITE"};
 char              *binary_extensions[13] = {"ans", "bat", "com", "dat", "dll", "dmd", "exe",
                                             "h",   "mdf", "msg", "txt", "vir", "zip"};
-char              *file_attributes[8] = {"+r", "+h", "+s", "+a", "-r", "-h", "-s", "-a"};
+char              *file_attributes[8] = {"+r", "+h", "+s", "+a", "-r", "-h", "-s", "-a"};  /* Attribute switches accepted by the file editor */
 #ifdef GCWINNT
-unsigned long      system_flags = 0;
+unsigned long      system_flags = 0;  /* Host option bits */
 #else
-FILE              *listing_file = NULL;
-long               system_flags = 0;
+FILE              *listing_file = NULL;  /* Stream for the current listing */
+long               system_flags = 0;  /* Host option bits */
 #endif
-long               last_fugram_number = 0;
-long               first_recent_number = 0;
-long               last_recent_number = 0;
+long               last_fugram_number = 0;  /* Upper bound on FU-Gram record numbers */
+long               first_recent_number = 0;  /* First retained recent caller */
+long               last_recent_number = 0;  /* Last retained recent caller */
 #ifdef GCWINNT
-long               highest_command = -1;
-char               regstat = 0;
+long               highest_command = -1;  /* Upper bound for command numbers */
+char               regstat = 0;  /* Module registration status */
 #else
-int                highest_command = -1;
-char               regchk = 0;
+int                highest_command = -1;  /* Upper bound for command numbers */
+char               regchk = 0;  /* Registration check status */
 #endif
-char              *audit_file = NULL;
-struct fu_command *command_record;
-struct fu_command_entry *command_table;
-struct fu_command_entry *current_command;
-struct fu_picture       *picture_record;
+char              *audit_file = NULL;  /* Destination for audit entries */
+struct fu_command *command_record;  /* Command record being processed */
+struct fu_command_entry *command_table;  /* Dispatch entries for global commands */
+struct fu_command_entry *current_command;  /* Selected entry in the command table */
+struct fu_picture       *picture_record;  /* Picture definition being processed */
 #ifdef GCWINNT
-struct fu_picture       *current_picture;
+struct fu_picture       *current_picture;  /* Selected picture record */
 #else
-char                    *selected_picture_number;
+char                    *selected_picture_number;  /* Picture number entered by the user */
 #endif
-struct fu_macro         *macro_record;
-struct fu_settings      *settings_record;
-struct fu_user          *current_user;
-struct fu_user          *other_user;
-struct fu_user          *temporary_user;
-struct fu_file_copy     *file_copy_table;
-struct fu_file_copy     *current_file_copy;
-struct fu_statistics    *statistics;
+struct fu_macro         *macro_record;  /* Macro definition being processed */
+struct fu_settings      *settings_record;  /* Saved preferences for the selected account */
+struct fu_user          *current_user;  /* FU Globals state for the active user */
+struct fu_user          *other_user;  /* FU Globals state for the second user */
+struct fu_user          *temporary_user;  /* Temporary session state */
+struct fu_file_copy     *file_copy_table;  /* Outstanding file copy operations */
+struct fu_file_copy     *current_file_copy;  /* File copy operation in progress */
+struct fu_statistics    *statistics;  /* Accumulated module usage counts */
 #ifdef GCWINNT
-char                    *file_editor_buffer;
+char                    *file_editor_buffer;  /* Text being edited in the file editor */
 #else
-struct fu_file_edit     *file_editor_buffer;
+struct fu_file_edit     *file_editor_buffer;  /* Text being edited in the file editor */
 #endif
-struct fu_config        *system_config;
+struct fu_config        *system_config;  /* Active configuration record */
 #ifdef GCWINNT
-int                      module_state;
-int                      transfer_state;
-int                      module_number;
-int                      max_file_edit_size;
-int                      max_email_size;
-int                      max_fugram_size;
-int                      max_announcement_size;
-int                      editor_count;
-int                      editor_size;
-char                    *editor_blocks;
-struct msgblk           *message_block;
-struct dfablk           *master_commands_db;
-struct dfablk           *commands_db;
-struct dfablk           *macros_db;
-struct dfablk           *fugrams_db;
-struct dfablk           *pictures_db;
-struct dfablk           *recent_callers_db;
-struct dfablk           *settings_db;
-char                     regmode;
-char                     legacy_host;
-char                    *scratch_buffer;
-char                    *large_buffer;
-char                    *audit_text;
-char                    *notification_buffer;
-char                     command_name[9];
-char                     previous_input[256];
-char                     command_toggle;
-struct time              current_time;
-struct date              current_date;
-struct usracc           *temporary_account;
-void (*previous_console_handler)(void);
+int                      module_state;  /* Host state assigned to the module */
+int                      transfer_state;  /* State of the current transfer */
+int                      module_number;  /* Module index assigned by the host */
+int                      max_file_edit_size;  /* Largest file accepted by the editor */
+int                      max_email_size;  /* Length limit for outgoing mail */
+int                      max_fugram_size;  /* Length limit for a FU-Gram */
+int                      max_announcement_size;  /* Length limit for announcement text */
+int                      editor_count;  /* Number of editor instances */
+int                      editor_size;  /* Storage required per editor */
+char                    *editor_blocks;  /* State blocks used by the editors */
+struct msgblk           *message_block;  /* Module message catalog */
+struct dfablk           *master_commands_db;  /* DFA handle for master commands */
+struct dfablk           *commands_db;  /* DFA handle for commands */
+struct dfablk           *macros_db;  /* DFA handle for macros */
+struct dfablk           *fugrams_db;  /* DFA handle for fugrams */
+struct dfablk           *pictures_db;  /* DFA handle for pictures */
+struct dfablk           *recent_callers_db;  /* DFA handle for recent callers */
+struct dfablk           *settings_db;  /* DFA handle for settings */
+char                     regmode;  /* Module registration mode */
+char                     legacy_host;  /* Selects compatibility with earlier hosts */
+char                    *scratch_buffer;  /* Shared text workspace */
+char                    *large_buffer;  /* Working storage for long text */
+char                    *audit_text;  /* Text prepared for the audit log */
+char                    *notification_buffer;  /* Outgoing notification text */
+char                     command_name[9];  /* Verb used to look up the command */
+char                     previous_input[256];  /* Input retained across command processing */
+char                     command_toggle;  /* Whether the command is enabled */
+struct time              current_time;  /* Time used for this operation */
+struct date              current_date;  /* Date used for this operation */
+struct usracc           *temporary_account;  /* Account loaded for this operation */
+void (*previous_console_handler)(void);  /* Console callback to restore at shutdown */
 #else
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern struct fu_host_thunk thunk2;
-struct fu_host_thunk        thunk2;
+extern struct fu_host_thunk thunk2;  /* Second host callback adapter */
+struct fu_host_thunk        thunk2;  /* Second host callback adapter */
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern struct fu_host_thunk thunk1;
-struct fu_host_thunk        thunk1;
-int                         module_state;
-int                         transfer_state;
-int                         module_number;
-int                         max_file_edit_size;
-int                         max_email_size;
-int                         max_fugram_size;
-int                         max_announcement_size;
-int                         editor_count;
-int                         editor_size;
-char                       *editor_blocks;
-FILE                       *message_block;
-struct btvblk              *master_commands_db;
-struct btvblk              *commands_db;
-struct btvblk              *macros_db;
-struct btvblk              *fugrams_db;
-struct btvblk              *pictures_db;
-struct btvblk              *recent_callers_db;
-struct btvblk              *settings_db;
-char                        regstt;
-char                        legacy_host;
-char                       *scratch_buffer;
-char                       *large_buffer;
-char                       *audit_text;
-char                       *notification_buffer;
+extern struct fu_host_thunk thunk1;  /* First host callback adapter */
+struct fu_host_thunk        thunk1;  /* First host callback adapter */
+int                         module_state;  /* Host state assigned to the module */
+int                         transfer_state;  /* State of the current transfer */
+int                         module_number;  /* Module index assigned by the host */
+int                         max_file_edit_size;  /* Largest file accepted by the editor */
+int                         max_email_size;  /* Length limit for outgoing mail */
+int                         max_fugram_size;  /* Length limit for a FU-Gram */
+int                         max_announcement_size;  /* Length limit for announcement text */
+int                         editor_count;  /* Number of editor instances */
+int                         editor_size;  /* Storage required per editor */
+char                       *editor_blocks;  /* State blocks used by the editors */
+FILE                       *message_block;  /* Module message catalog */
+struct btvblk              *master_commands_db;  /* Btrieve handle for master commands */
+struct btvblk              *commands_db;  /* Btrieve handle for commands */
+struct btvblk              *macros_db;  /* Btrieve handle for macros */
+struct btvblk              *fugrams_db;  /* Btrieve handle for fugrams */
+struct btvblk              *pictures_db;  /* Btrieve handle for pictures */
+struct btvblk              *recent_callers_db;  /* Btrieve handle for recent callers */
+struct btvblk              *settings_db;  /* Btrieve handle for settings */
+char                        regstt;  /* Module registration status */
+char                        legacy_host;  /* Selects compatibility with earlier hosts */
+char                       *scratch_buffer;  /* Shared text workspace */
+char                       *large_buffer;  /* Working storage for long text */
+char                       *audit_text;  /* Text prepared for the audit log */
+char                       *notification_buffer;  /* Outgoing notification text */
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern char command_name[9];
-char        command_name[9];
+extern char command_name[9];  /* Verb used to look up the command */
+char        command_name[9];  /* Verb used to look up the command */
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern char previous_input[256];
-char        previous_input[256];
-char        command_toggle;
+extern char previous_input[256];  /* Input retained across command processing */
+char        previous_input[256];  /* Input retained across command processing */
+char        command_toggle;  /* Whether the command is enabled */
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern struct time current_time;
-struct time        current_time;
+extern struct time current_time;  /* Time used for this operation */
+struct time        current_time;  /* Time used for this operation */
 /* (sic) Keep this extern immediately before its definition: BCC selects different addressing. */
-extern struct date current_date;
-struct date        current_date;
-struct usracc     *temporary_account;
-void (*previous_console_handler)();
+extern struct date current_date;  /* Date used for this operation */
+struct date        current_date;  /* Date used for this operation */
+struct usracc     *temporary_account;  /* Account loaded for this operation */
+void (*previous_console_handler)();  /* Console callback to restore at shutdown */
 #endif
-void (*previous_notify_handler)(char *);
+void (*previous_notify_handler)(char *);  /* Notification callback to restore */
 #ifdef GCWINNT
-char            message_scratch[500];
+char            message_scratch[500];  /* Working space for composing a message */
 #endif
-struct fu_user *channel_users;
+struct fu_user *channel_users;  /* Session state indexed by host channel */
 #ifdef GCWINNT
-void           *user_storage;
-struct FILE    *listing_file;
-char            actcode[25];
+void           *user_storage;  /* Per-channel session storage */
+struct FILE    *listing_file;  /* Stream for the current listing */
+char            actcode[25];  /* Module activation field */
 #else
-char           *user_storage;
-char            actcod[25];
+char           *user_storage;  /* Per-channel session storage */
+char            actcod[25];  /* Module activation field */
 #endif
-char           *transfer_filename;
+char           *transfer_filename;  /* Name of the file being transferred */
 
 #ifdef GCWINNT
 /*
@@ -298,9 +298,9 @@ char read_module_name(char *filename, char *dst)
 {
 #ifdef GCWINNT
     char         found;
-    struct FILE *fp;
+    struct FILE *fp;  /* Open file stream */
 #else
-    FILE *fp;
+    FILE *fp;  /* Open file stream */
     char  found;
 #endif
 
@@ -1432,7 +1432,7 @@ char *read_color_option(int message_number, char keybrd)
 #endif
 void reset_key_colors(void)
 {
-    int message_number;
+    int message_number;  /* Entry in the message catalog */
     int i;
 
     setmbk(message_block);
@@ -1710,9 +1710,9 @@ void load_user_settings(char *userid, struct fu_user *ptr, char create)
 void clear_user_activity(struct fu_user *ptr)
 {
 #ifdef GCWINNT
-    int savusn;
+    int savusn;  /* Channel to restore after switching users */
 #else
-    int savchn;
+    int savchn;  /* Channel to restore on return */
 #endif
 
     switch (ptr->module_state) {
@@ -2329,7 +2329,7 @@ char *find_online_user(char *str, char *app, char see_invisible)
 {
 #ifdef GCWINNT
     int  nmatch;
-    int  user_number;
+    int  user_number;  /* Host channel for the selected user */
     char uidbuf[32];
 #else
     int  i;
@@ -2337,7 +2337,7 @@ char *find_online_user(char *str, char *app, char see_invisible)
 #endif
     int  match;
 #ifndef GCWINNT
-    char userid[30];
+    char userid[30];  /* Account identifier */
 #endif
 
 #ifdef GCWINNT
@@ -2498,7 +2498,7 @@ char *parse_user_id(char *str, int *pos, char *app, char see_invisible, char onl
     char  more;
 #ifndef GCWINNT
     char  buf[256];
-    char  userid[30];
+    char  userid[30];  /* Account identifier */
 #endif
 
     more = 1;
@@ -2618,9 +2618,9 @@ char *parse_user_id(char *str, int *pos, char *app, char see_invisible, char onl
  */
 void notify_sysops(char *str)
 {
-    int             savusn;
-    struct user    *savusp;
-    struct fu_user *savfuo;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
+    struct fu_user *savfuo;  /* FU Globals context to restore */
     char            sty;
 
     if (regmode < 2) {
@@ -2693,9 +2693,9 @@ void notify_sysops(char *str)
 void notify_sysops(char *str)
 {
     char            style;
-    int             savusn;
-    struct user    *savusp;
-    struct fu_user *saved_user;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
+    struct fu_user *saved_user;  /* User context to restore */
 
     if (regstt < 2) {
         (*previous_notify_handler)(str);
@@ -3241,9 +3241,9 @@ void format_command_record(int command_number, char *buf)
 void reset_command(int command_number)
 {
 #ifdef GCWINNT
-    struct FILE *fp;
+    struct FILE *fp;  /* Open file stream */
 #else
-    FILE *fp;
+    FILE *fp;  /* Open file stream */
 #endif
 
     fp = fopen("dialgloc.mst", "r");
@@ -5426,7 +5426,7 @@ void show_user_keys(void)
 {
 #ifdef GCWINNT
     int rc;
-    int message_number;
+    int message_number;  /* Entry in the message catalog */
 #else
     int online;
     int msg;
@@ -11043,7 +11043,7 @@ int fuglob(void)
     int   len;
     long  reg;
 #endif
-    char  see_invisible;
+    char  see_invisible;  /* Whether hidden users may be listed */
 #ifdef GCWINNT
     int   txtoff;
 #else
@@ -11729,7 +11729,7 @@ void handle_midnight(void)
     int  rctnum;
     int  expdays;
     int  daycnt;
-    char userid[32];
+    char userid[32];  /* Account identifier */
     int  frmday;
 #else
     int  expday;
@@ -11737,7 +11737,7 @@ void handle_midnight(void)
     long rctnum;
     int  tocofd;
     int  fucofd;
-    char userid[30];
+    char userid[30];  /* Account identifier */
 #endif
 
 #ifdef GCWINNT
@@ -11983,7 +11983,7 @@ void handle_delete_account(char *userid)
 #endif
 {
 #ifdef GCWINNT
-    char userid[32];
+    char userid[32];  /* Account identifier */
 #else
     char uid2[30];
 #endif
@@ -12084,7 +12084,7 @@ void handle_delete_account(char *userid)
 void handle_shutdown(void)
 {
 #ifdef GCWINNT
-    int user_number;
+    int user_number;  /* Host channel for the selected user */
 #else
     int i;
 #endif

@@ -40,9 +40,9 @@
 #endif
 
 #ifdef GCWINNT
-char *saved_editor_screen = NULL;
+char *saved_editor_screen = NULL;  /* Screen to restore on leaving the editor */
 /* (sic) The original 13-byte buffer is smaller than the formatted audit path. */
-char audit_filename[13];
+char audit_filename[13];  /* Path of the audit log */
 /* (sic) The original buffer is smaller than the formatted audit path. */ /*
  * Pass the input on to all global command handlers.
  * No arguments; uses the host module/channel context.
@@ -55,8 +55,8 @@ char audit_filename[13];
 char *seed = "\024\031\027\027\026\031\024\033\021\024\027\031\025\033\022\026\033\025"
              "\031\023\027\027\030\030\033\027\022\026\031\025\024\023\025\024\031\024"
              "\026\022\024\026\027\024\022\033\031\021\031\030\033\027";
-char  audit_filename[20];
-char *saved_editor_screen;
+char  audit_filename[20];  /* Path of the audit log */
+char *saved_editor_screen;  /* Screen to restore on leaving the editor */
 
 /*
  * Pass the input on to all global command handlers.
@@ -149,11 +149,11 @@ void EXPORT furtkick_loadusers(void)
 #endif
 {
 #ifdef GCWINNT
-    int savusn;
-    int user_number;
+    int savusn;  /* Channel to restore after switching users */
+    int user_number;  /* Host channel for the selected user */
 #else
     int i;
-    int savchn;
+    int savchn;  /* Channel to restore on return */
 #endif
 
 #ifdef GCWINNT
@@ -382,13 +382,13 @@ void EXPORT FUrtkick_FUnotify(void)
 void EXPORT furtkick_funotify(void)
 #endif
 {
-    int             savusn;
-    struct user    *savusp;
-    struct usracc  *savuap;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
+    struct usracc  *savuap;  /* Account pointer to restore */
 #ifdef GCWINNT
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
 #else
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
     savusn = othusn;
@@ -478,7 +478,7 @@ void EXPORT furtkick_autobusy(void)
 #endif
 {
 #ifdef GCWINNT
-    int user_number;
+    int user_number;  /* Host channel for the selected user */
 #else
     int i;
 #endif
@@ -550,7 +550,7 @@ void EXPORT furtkick_autoinvis(void)
 #endif
 {
 #ifdef GCWINNT
-    int user_number;
+    int user_number;  /* Host channel for the selected user */
 #else
     int i;
 #endif
@@ -628,13 +628,13 @@ void EXPORT FUrtkick_AutoAFK(void)
 void EXPORT furtkick_autoafk(void)
 #endif
 {
-    int             savusn;
-    struct user    *savusp;
-    struct usracc  *savuap;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
+    struct usracc  *savuap;  /* Account pointer to restore */
 #ifdef GCWINNT
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
 #else
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
 #ifdef GCWINNT
@@ -731,15 +731,15 @@ void EXPORT furtkick_unbsyntfy(void)
     int             j;
     int             chan;
 #endif
-    int             savusn;
-    struct user    *savusp;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
 #ifdef GCWINNT
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
     int             word;
     int             bit;
-    int             user_number;
+    int             user_number;  /* Host channel for the selected user */
 #else
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
 #ifdef GCWINNT
@@ -913,15 +913,15 @@ void cycle_user_lists(int taskid)
 {
 #ifdef GCWINNT
     int      nread;
-    int      savusn;
-    int      user_number;
+    int      savusn;  /* Channel to restore after switching users */
+    int      user_number;  /* Host channel for the selected user */
     char     more;
     unsigned len;
 #else
     int  i;
     int  count;
     char room;
-    int  savchn;
+    int  savchn;  /* Channel to restore on return */
     int  othsub;
     int  cursub;
 #endif
@@ -1293,12 +1293,12 @@ void cycle_user_lists(int taskid)
 void cycle_file_displays(int taskid)
 {
 #ifdef GCWINNT
-    int  savusn;
+    int  savusn;  /* Channel to restore after switching users */
 #endif
     int  i;
 #ifndef GCWINNT
     int  count;
-    int  savchn;
+    int  savchn;  /* Channel to restore on return */
 #endif
     char more;
 #ifdef GCWINNT
@@ -1584,7 +1584,7 @@ void cycle_file_copies(int taskid)
     int            siz;
     char           told;
     int            nrd;
-    int            message_number;
+    int            message_number;  /* Entry in the message catalog */
 #else
     int            n;
     char           ncopys;
@@ -1592,9 +1592,9 @@ void cycle_file_copies(int taskid)
     int            bufsiz;
     char           notifd;
 #endif
-    int            savusn;
-    struct user   *savusp;
-    struct usracc *savuap;
+    int            savusn;  /* Channel to restore after switching users */
+    struct user   *savusp;  /* User state pointer to restore */
+    struct usracc *savuap;  /* Account pointer to restore */
 #ifdef GCWINNT
     long           gmt;
 #else
@@ -1911,16 +1911,16 @@ void notify_logon_logoff(struct fu_user *ptr, int message_number, char invis)
     char            keyidx;
     char           *msgtxt;
 #endif
-    int             savusn;
-    struct user    *savusp;
-    struct usracc  *savuap;
+    int             savusn;  /* Channel to restore after switching users */
+    struct user    *savusp;  /* User state pointer to restore */
+    struct usracc  *savuap;  /* Account pointer to restore */
 #ifdef GCWINNT
     struct fu_user *save_user_state;
-    struct fu_user *savfuo;
+    struct fu_user *savfuo;  /* FU Globals context to restore */
 #else
     struct extusr  *savexp;
     struct fu_user *savptr;
-    struct fu_user *saved_user;
+    struct fu_user *saved_user;  /* User context to restore */
 #endif
 
     if (message_number == LONMSG) {
@@ -2883,7 +2883,7 @@ int track_channel_activity(int chan)
  */
 void capture_audit_entry(char *summry, char *detail, char *p1, char *p2, char *p3)
 {
-    FILE *fp;
+    FILE *fp;  /* Open file stream */
 
     PUSHF();
     CLI();
@@ -2994,15 +2994,15 @@ long file_timestamp(int fd)
 void inject_command(void)
 {
 #ifdef GCWINNT
-    int  savusn;
+    int  savusn;  /* Channel to restore after switching users */
     int  txtoff;
-    int  see_invisible;
+    int  see_invisible;  /* Whether hidden users may be listed */
 #else
     int  chan;
     int  len;
     char invis;
 #endif
-    char userid[32];
+    char userid[32];  /* Account identifier */
 
 #ifdef GCWINNT
     savusn = usrnum;
@@ -3154,8 +3154,8 @@ void relog_user(int user_number)
  */
 void delete_account_now(void)
 {
-    int   savusn;
-    char *userid;
+    int   savusn;  /* Channel to restore after switching users */
+    char *userid;  /* Account identifier */
     int   found;
     int   i;
     void (*delrou)(char *);
@@ -3301,8 +3301,8 @@ void delete_account_now(void)
 {
     int i;
     int chan;
-    void (*dlarou)();
-    char *userid;
+    void (*dlarou)();  /* Account deletion callback */
+    char *userid;  /* Account identifier */
 
     chan = usrnum;
     userid = current_user->work;
@@ -3343,7 +3343,7 @@ void delete_account_now(void)
 char chkact(char *regno, char *code)
 {
     char digits[10];
-    char lines[4];
+    char lines[4];  /* Number of lines matching the selection */
     char expiry[10];
     char result, s1, s2, s3, s4, s5, s6;
     int  users, mon, day, year, i, j, k;

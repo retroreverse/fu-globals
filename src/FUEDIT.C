@@ -40,14 +40,14 @@
 #endif
 
 #ifdef GCWINNT
-char command_template[240] = "CMDNUM PERMDESC(MIN=5) DISABLE(ALT=YES ALT=NO MULTICHOICE) "
+char command_template[240] = "CMDNUM PERMDESC(MIN=5) DISABLE(ALT=YES ALT=NO MULTICHOICE) "  /* Field definitions for the command editor */
                              "CMDNAME1(NOSPACES) CMDNAME2(NOSPACES) KEY SHORTDESC "
                              "MENU(ALT=MENU1 ALT=MENU2 ALT=BOTH ALT=NONE MULTICHOICE) SYNTAX "
                              "HELP1 HELP2 HELP3 HELP4 HELP5 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char command_answer_format[155] = "CMDNUM=%s%cPERMDESC=%s%cDISABLE=%s%cCMDNAME1=%s%cCMDNAME2=%s%c"
+char command_answer_format[155] = "CMDNUM=%s%cPERMDESC=%s%cDISABLE=%s%cCMDNAME1=%s%cCMDNAME2=%s%c"  /* Initial values for the command editor */
                                   "KEY=%s%cSHORTDESC=%s%cMENU=%s%cSYNTAX=%s%cHELP1=%s%cHELP2=%s%c"
                                   "HELP3=%s%cHELP4=%s%cHELP5=%s%c";
-char color_template[4224] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED "
+char color_template[4224] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED "  /* Field definitions for the color editor */
                             "ALT=PURPLE ALT=YELLOW ALT=WHITE ALT=+BLACK ALT=+BLUE ALT=+GREEN "
                             "ALT=+AQUA ALT=+RED ALT=+PURPLE ALT=+YELLOW ALT=+WHITE "
                             "MULTICHOICE) MKEY_M_BACK(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA "
@@ -118,7 +118,7 @@ char color_template[4224] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA A
                             "MULTICHOICE) DFLT_F_BACK(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA "
                             "ALT=RED ALT=PURPLE ALT=YELLOW ALT=WHITE MULTICHOICE) "
                             "DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char color_answer_format[519] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%cMKEY_F_BACK=%s%c"
+char color_answer_format[519] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%cMKEY_F_BACK=%s%c"  /* Initial values for the color editor */
                                 "KEY2_NAME=%s%cKEY2_M_FORE=%s%cKEY2_M_BACK=%s%cKEY2_F_FORE=%s%c"
                                 "KEY2_F_BACK=%s%cKEY3_NAME=%s%cKEY3_M_FORE=%s%cKEY3_M_BACK=%s%c"
                                 "KEY3_F_FORE=%s%cKEY3_F_BACK=%s%cKEY4_NAME=%s%cKEY4_M_FORE=%s%c"
@@ -127,17 +127,17 @@ char color_answer_format[519] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%
                                 "KEY6_NAME=%s%cKEY6_M_FORE=%s%cKEY6_M_BACK=%s%cKEY6_F_FORE=%s%c"
                                 "KEY6_F_BACK=%s%cDFLT_M_FORE=%s%cDFLT_M_BACK=%s%cDFLT_F_FORE=%s%c"
                                 "DFLT_F_BACK=%s%c";
-char picture_template[97] = "PICNAME(NOSPACES) DESC(MIN=5) SENDKEY RECVKEY PATH(NOSPACES) "
+char picture_template[97] = "PICNAME(NOSPACES) DESC(MIN=5) SENDKEY RECVKEY PATH(NOSPACES) "  /* Field definitions for the picture editor */
                             "DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char picture_answer_format[55] = "PICNAME=%s%cDESC=%s%cSENDKEY=%s%cRECVKEY=%s%cPATH=%s%c";
-char modules_template[156] = "MOD00 MOD01 MOD02 MOD03 MOD04 MOD05 MOD06 MOD07 MOD08 MOD09 MOD10 "
+char picture_answer_format[55] = "PICNAME=%s%cDESC=%s%cSENDKEY=%s%cRECVKEY=%s%cPATH=%s%c";  /* Initial values for the picture editor */
+char modules_template[156] = "MOD00 MOD01 MOD02 MOD03 MOD04 MOD05 MOD06 MOD07 MOD08 MOD09 MOD10 "  /* Field definitions for the modules editor */
                              "MOD11 MOD12 MOD13 MOD14 MOD15 MOD16 MOD17 MOD18 MOD19 "
                              "DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char modules_answer_format[201] = "MOD00=%s%cMOD01=%s%cMOD02=%s%cMOD03=%s%cMOD04=%s%cMOD05=%s%c"
+char modules_answer_format[201] = "MOD00=%s%cMOD01=%s%cMOD02=%s%cMOD03=%s%cMOD04=%s%cMOD05=%s%c"  /* Initial values for the modules editor */
                                   "MOD06=%s%cMOD07=%s%cMOD08=%s%cMOD09=%s%cMOD10=%s%cMOD11=%s%c"
                                   "MOD12=%s%cMOD13=%s%cMOD14=%s%cMOD15=%s%cMOD16=%s%cMOD17=%s%c"
                                   "MOD18=%s%cMOD19=%s%c";
-char switches_template[482] = "GROUP CMD00(NOSPACES) REF00 CMD01(NOSPACES) REF01 CMD02(NOSPACES) "
+char switches_template[482] = "GROUP CMD00(NOSPACES) REF00 CMD01(NOSPACES) REF01 CMD02(NOSPACES) "  /* Field definitions for the switches editor */
                               "REF02 CMD03(NOSPACES) REF03 CMD04(NOSPACES) REF04 CMD05(NOSPACES) "
                               "REF05 CMD06(NOSPACES) REF06 CMD07(NOSPACES) REF07 CMD08(NOSPACES) "
                               "REF08 CMD09(NOSPACES) REF09 CMD10(NOSPACES) REF10 CMD11(NOSPACES) "
@@ -145,82 +145,82 @@ char switches_template[482] = "GROUP CMD00(NOSPACES) REF00 CMD01(NOSPACES) REF01
                               "REF14 CMD15(NOSPACES) REF15 CMD16(NOSPACES) REF16 CMD17(NOSPACES) "
                               "REF17 CMD18(NOSPACES) REF18 CMD19(NOSPACES) REF19 DONE(ALT=SAVE "
                               "ALT=QUIT MULTICHOICE)";
-char switches_answer_format[411] = "GROUP=%s%cCMD00=%s%cREF00=%s%cCMD01=%s%cREF01=%s%cCMD02=%s%c"
+char switches_answer_format[411] = "GROUP=%s%cCMD00=%s%cREF00=%s%cCMD01=%s%cREF01=%s%cCMD02=%s%c"  /* Initial values for the switches editor */
                                    "REF02=%s%cCMD03=%s%cREF03=%s%cCMD04=%s%cREF04=%s%cCMD05=%s%c"
                                    "REF05=%s%cCMD06=%s%cREF06=%s%cCMD07=%s%cREF07=%s%cCMD08=%s%c"
                                    "REF08=%s%cCMD09=%s%cREF09=%s%cCMD10=%s%cREF10=%s%cCMD11=%s%c"
                                    "REF11=%s%cCMD12=%s%cREF12=%s%cCMD13=%s%cREF13=%s%cCMD14=%s%c"
                                    "REF14=%s%cCMD15=%s%cREF15=%s%cCMD16=%s%cREF16=%s%cCMD17=%s%c"
                                    "REF17=%s%cCMD18=%s%cREF18=%s%cCMD19=%s%cREF19=%s%c";
-char comment_template[48] = "LINE1 LINE2 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char preferences_template[365] =
+char comment_template[48] = "LINE1 LINE2 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";  /* Field definitions for the comment editor */
+char preferences_template[365] =  /* Field definitions for the preferences editor */
     "UID NICK TAG SEELON(ALT=YES ALT=NO MULTICHOICE) LONPUB(ALT=YES "
     "ALT=NO MULTICHOICE) LONMSG SEELOF(ALT=YES ALT=NO MULTICHOICE) "
     "LOFPUB(ALT=YES ALT=NO MULTICHOICE) LOFMSG FGMODE(ALT=YES ALT=NO "
     "MULTICHOICE) PFWD(ALT=ASK ALT=ALWAYS ALT=OFF MULTICHOICE) "
     "EDITOR(ALT=FSE ALT=LINE MULTICHOICE) OLDPWD(SECRET) "
     "NEWPWD(SECRET) VFYPWD(SECRET) DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char preferences_answer_format[156] =
+char preferences_answer_format[156] =  /* Initial values for the preferences editor */
     "UID=%s%cNICK=%s%cTAG=%s%cSEELON=%s%cLONPUB=%s%cLONMSG=%s%c"
     "SEELOF=%s%cLOFPUB=%s%cLOFMSG=%s%cFGMODE=%s%cPFWD=%s%cEDITOR=%s%c"
     "OLDPWD=%s%cNEWPWD=%s%cVFYPWD=%s%c";
-char macros_template[319] = "UID MACGRP SEPCHAR MAC00(NOSPACES) DEF00 MAC01(NOSPACES) DEF01 "
+char macros_template[319] = "UID MACGRP SEPCHAR MAC00(NOSPACES) DEF00 MAC01(NOSPACES) DEF01 "  /* Field definitions for the macros editor */
                             "MAC02(NOSPACES) DEF02 MAC03(NOSPACES) DEF03 MAC04(NOSPACES) DEF04 "
                             "MAC05(NOSPACES) DEF05 MAC06(NOSPACES) DEF06 MAC07(NOSPACES) DEF07 "
                             "MAC08(NOSPACES) DEF08 MAC09(NOSPACES) DEF09 MAC10(NOSPACES) DEF10 "
                             "MAC11(NOSPACES) DEF11 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char macros_answer_format[272] = "UID=%s%cMACGRP=%s%cSEPCHAR=%s%cMAC00=%s%cDEF00=%s%cMAC01=%s%c"
+char macros_answer_format[272] = "UID=%s%cMACGRP=%s%cSEPCHAR=%s%cMAC00=%s%cDEF00=%s%cMAC01=%s%c"  /* Initial values for the macros editor */
                                  "DEF01=%s%cMAC02=%s%cDEF02=%s%cMAC03=%s%cDEF03=%s%cMAC04=%s%c"
                                  "DEF04=%s%cMAC05=%s%cDEF05=%s%cMAC06=%s%cDEF06=%s%cMAC07=%s%c"
                                  "DEF07=%s%cMAC08=%s%cDEF08=%s%cMAC09=%s%cDEF09=%s%cMAC10=%s%c"
                                  "DEF10=%s%cMAC11=%s%cDEF11=%s%c";
-char config_1_template[192] = "FLD01 FLD02(ALT=YES ALT=NO MULTICHOICE) FLD03 FLD04(ALT=YES "
+char config_1_template[192] = "FLD01 FLD02(ALT=YES ALT=NO MULTICHOICE) FLD03 FLD04(ALT=YES "  /* Field definitions for the config 1 editor */
                               "ALT=NO MULTICHOICE) FLD05 FLD06(ALT=ON ALT=OFF MULTICHOICE) FLD07 "
                               "FLD08 FLD09 FLD10 FLD11 FLD12 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_1_answer_format[121] = "FLD01=%s%cFLD02=%s%cFLD03=%s%cFLD04=%s%cFLD05=%s%cFLD06=%s%c"
+char config_1_answer_format[121] = "FLD01=%s%cFLD02=%s%cFLD03=%s%cFLD04=%s%cFLD05=%s%cFLD06=%s%c"  /* Initial values for the config 1 editor */
                                    "FLD07=%s%cFLD08=%s%cFLD09=%s%cFLD10=%s%cFLD11=%s%cFLD12=%s%c";
-char config_2_template[148] = "FLD13 FLD14 FLD15 FLD16 FLD17 FLD18 FLD19 FLD20(ALT=ON ALT=OFF "
+char config_2_template[148] = "FLD13 FLD14 FLD15 FLD16 FLD17 FLD18 FLD19 FLD20(ALT=ON ALT=OFF "  /* Field definitions for the config 2 editor */
                               "ALT=DISABLE MULTICHOICE) FLD21 FLD22 FLD23 FLD24 DONE(ALT=SAVE "
                               "ALT=QUIT MULTICHOICE)";
-char config_2_answer_format[121] = "FLD13=%s%cFLD14=%s%cFLD15=%s%cFLD16=%s%cFLD17=%s%cFLD18=%s%c"
+char config_2_answer_format[121] = "FLD13=%s%cFLD14=%s%cFLD15=%s%cFLD16=%s%cFLD17=%s%cFLD18=%s%c"  /* Initial values for the config 2 editor */
                                    "FLD19=%s%cFLD20=%s%cFLD21=%s%cFLD22=%s%cFLD23=%s%cFLD24=%s%c";
-char config_3_template[182] = "FLD25 FLD26 FLD27 FLD28 FLD29(ALT=ON ALT=OFF ALT=DISABLE "
+char config_3_template[182] = "FLD25 FLD26 FLD27 FLD28 FLD29(ALT=ON ALT=OFF ALT=DISABLE "  /* Field definitions for the config 3 editor */
                               "MULTICHOICE) FLD30 FLD31 FLD32(ALT=ON ALT=OFF ALT=DISABLE "
                               "MULTICHOICE) FLD33 FLD34 FLD35 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_3_answer_format[111] = "FLD25=%s%cFLD26=%s%cFLD27=%s%cFLD28=%s%cFLD29=%s%cFLD30=%s%c"
+char config_3_answer_format[111] = "FLD25=%s%cFLD26=%s%cFLD27=%s%cFLD28=%s%cFLD29=%s%cFLD30=%s%c"  /* Initial values for the config 3 editor */
                                    "FLD31=%s%cFLD32=%s%cFLD33=%s%cFLD34=%s%cFLD35=%s%c";
-char config_4_template[266] = "FLD36 FLD37 FLD38(ALT=YES ALT=NO MULTICHOICE) FLD39(ALT=YES "
+char config_4_template[266] = "FLD36 FLD37 FLD38(ALT=YES ALT=NO MULTICHOICE) FLD39(ALT=YES "  /* Field definitions for the config 4 editor */
                               "ALT=NO MULTICHOICE) FLD40(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) "
                               "FLD41(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) FLD42 FLD43(ALT=YES "
                               "ALT=NO MULTICHOICE) FLD44 FLD45 FLD46 DONE(ALT=SAVE ALT=QUIT "
                               "MULTICHOICE)";
-char config_4_answer_format[111] = "FLD36=%s%cFLD37=%s%cFLD38=%s%cFLD39=%s%cFLD40=%s%cFLD41=%s%c"
+char config_4_answer_format[111] = "FLD36=%s%cFLD37=%s%cFLD38=%s%cFLD39=%s%cFLD40=%s%cFLD41=%s%c"  /* Initial values for the config 4 editor */
                                    "FLD42=%s%cFLD43=%s%cFLD44=%s%cFLD45=%s%cFLD46=%s%c";
-char config_5_template[360] = "FLD47(ALT=YES ALT=NO MULTICHOICE) FLD48(ALT=YES ALT=NO "
+char config_5_template[360] = "FLD47(ALT=YES ALT=NO MULTICHOICE) FLD48(ALT=YES ALT=NO "  /* Field definitions for the config 5 editor */
                               "MULTICHOICE) FLD49 FLD50(ALT=PAID ALT=FREE MULTICHOICE) FLD51 "
                               "FLD51b(ALT=DAYS ALT=CREDS MULTICHOICE) FLD52 FLD53(ALT=YES ALT=NO "
                               "MULTICHOICE) FLD54 FLD55 FLD55b(ALT=DAYS ALT=CREDS MULTICHOICE) "
                               "FLD56 FLD57(ALT=YES ALT=NO MULTICHOICE) FLD58(ALT=PAID ALT=FREE "
                               "MULTICHOICE) DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_5_answer_format[143] = "FLD47=%s%cFLD48=%s%cFLD49=%s%cFLD50=%s%cFLD51=%s%cFLD51b=%s%c"
+char config_5_answer_format[143] = "FLD47=%s%cFLD48=%s%cFLD49=%s%cFLD50=%s%cFLD51=%s%cFLD51b=%s%c"  /* Initial values for the config 5 editor */
                                    "FLD52=%s%cFLD53=%s%cFLD54=%s%cFLD55=%s%cFLD55b=%s%cFLD56=%s%c"
                                    "FLD57=%s%cFLD58=%s%c";
-char config_6_template[238] = "FLD59 FLD60 FLD61(ALT=SHORT ALT=LONG MULTICHOICE) "
+char config_6_template[238] = "FLD59 FLD60 FLD61(ALT=SHORT ALT=LONG MULTICHOICE) "  /* Field definitions for the config 6 editor */
                               "FLD62(ALT=LIMIT-INPUT ALT=AUTO-UN-AFK ALT=NONE MULTICHOICE) FLD63 "
                               "FLD64 FLD65 FLD66 FLD67(ALT=YES ALT=NO MULTICHOICE) FLD68(ALT=YES "
                               "ALT=NO MULTICHOICE) DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_6_answer_format[101] = "FLD59=%s%cFLD60=%s%cFLD61=%s%cFLD62=%s%cFLD63=%s%cFLD64=%s%c"
+char config_6_answer_format[101] = "FLD59=%s%cFLD60=%s%cFLD61=%s%cFLD62=%s%cFLD63=%s%cFLD64=%s%c"  /* Initial values for the config 6 editor */
                                    "FLD65=%s%cFLD66=%s%cFLD67=%s%cFLD68=%s%c";
 #else
-char command_template[] = "CMDNUM PERMDESC(MIN=5) DISABLE(ALT=YES ALT=NO MULTICHOICE) "
+char command_template[] = "CMDNUM PERMDESC(MIN=5) DISABLE(ALT=YES ALT=NO MULTICHOICE) "  /* Field definitions for the command editor */
                           "CMDNAME1(NOSPACES) CMDNAME2(NOSPACES) KEY SHORTDESC MENU(ALT=MENU1 "
                           "ALT=MENU2 ALT=BOTH ALT=NONE MULTICHOICE) SYNTAX HELP1 HELP2 HELP3 HELP4 "
                           "HELP5 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char command_answer_format[] =
+char command_answer_format[] =  /* Initial values for the command editor */
     "CMDNUM=%s%cPERMDESC=%s%cDISABLE=%s%cCMDNAME1=%s%cCMDNAME2=%s%cKEY=%s%c"
     "SHORTDESC=%s%cMENU=%s%cSYNTAX=%s%cHELP1=%s%cHELP2=%s%cHELP3=%s%c"
     "HELP4=%s%cHELP5=%s%c";
-char color_template[] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED ALT=PURPLE "
+char color_template[] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED ALT=PURPLE "  /* Field definitions for the color editor */
                         "ALT=YELLOW ALT=WHITE ALT=+BLACK ALT=+BLUE ALT=+GREEN ALT=+AQUA ALT=+RED "
                         "ALT=+PURPLE ALT=+YELLOW ALT=+WHITE MULTICHOICE) MKEY_M_BACK(ALT=BLACK "
                         "ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED ALT=PURPLE ALT=YELLOW ALT=WHITE "
@@ -283,7 +283,7 @@ char color_template[] = "MKEY_M_FORE(ALT=BLACK ALT=BLUE ALT=GREEN ALT=AQUA ALT=R
                         "ALT=+PURPLE ALT=+YELLOW ALT=+WHITE MULTICHOICE) DFLT_F_BACK(ALT=BLACK "
                         "ALT=BLUE ALT=GREEN ALT=AQUA ALT=RED ALT=PURPLE ALT=YELLOW ALT=WHITE "
                         "MULTICHOICE) DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char color_answer_format[] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%cMKEY_F_BACK=%s%c"
+char color_answer_format[] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%cMKEY_F_BACK=%s%c"  /* Initial values for the color editor */
                              "KEY2_NAME=%s%cKEY2_M_FORE=%s%cKEY2_M_BACK=%s%cKEY2_F_FORE=%s%c"
                              "KEY2_F_BACK=%s%cKEY3_NAME=%s%cKEY3_M_FORE=%s%cKEY3_M_BACK=%s%c"
                              "KEY3_F_FORE=%s%cKEY3_F_BACK=%s%cKEY4_NAME=%s%cKEY4_M_FORE=%s%c"
@@ -292,17 +292,17 @@ char color_answer_format[] = "MKEY_M_FORE=%s%cMKEY_M_BACK=%s%cMKEY_F_FORE=%s%cMK
                              "KEY6_NAME=%s%cKEY6_M_FORE=%s%cKEY6_M_BACK=%s%cKEY6_F_FORE=%s%c"
                              "KEY6_F_BACK=%s%cDFLT_M_FORE=%s%cDFLT_M_BACK=%s%cDFLT_F_FORE=%s%c"
                              "DFLT_F_BACK=%s%c";
-char picture_template[] = "PICNAME(NOSPACES) DESC(MIN=5) SENDKEY RECVKEY PATH(NOSPACES) "
+char picture_template[] = "PICNAME(NOSPACES) DESC(MIN=5) SENDKEY RECVKEY PATH(NOSPACES) "  /* Field definitions for the picture editor */
                           "DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char picture_answer_format[] = "PICNAME=%s%cDESC=%s%cSENDKEY=%s%cRECVKEY=%s%cPATH=%s%c";
-char modules_template[] = "MOD00 MOD01 MOD02 MOD03 MOD04 MOD05 MOD06 MOD07 MOD08 MOD09 MOD10 MOD11 "
+char picture_answer_format[] = "PICNAME=%s%cDESC=%s%cSENDKEY=%s%cRECVKEY=%s%cPATH=%s%c";  /* Initial values for the picture editor */
+char modules_template[] = "MOD00 MOD01 MOD02 MOD03 MOD04 MOD05 MOD06 MOD07 MOD08 MOD09 MOD10 MOD11 "  /* Field definitions for the modules editor */
                           "MOD12 MOD13 MOD14 MOD15 MOD16 MOD17 MOD18 MOD19 DONE(ALT=SAVE ALT=QUIT "
                           "MULTICHOICE)";
-char modules_answer_format[] =
+char modules_answer_format[] =  /* Initial values for the modules editor */
     "MOD00=%s%cMOD01=%s%cMOD02=%s%cMOD03=%s%cMOD04=%s%cMOD05=%s%cMOD06=%s%c"
     "MOD07=%s%cMOD08=%s%cMOD09=%s%cMOD10=%s%cMOD11=%s%cMOD12=%s%cMOD13=%s%c"
     "MOD14=%s%cMOD15=%s%cMOD16=%s%cMOD17=%s%cMOD18=%s%cMOD19=%s%c";
-char switches_template[] =
+char switches_template[] =  /* Field definitions for the switches editor */
     "GROUP CMD00(NOSPACES) REF00 CMD01(NOSPACES) REF01 CMD02(NOSPACES) REF02 "
     "CMD03(NOSPACES) REF03 CMD04(NOSPACES) REF04 CMD05(NOSPACES) REF05 "
     "CMD06(NOSPACES) REF06 CMD07(NOSPACES) REF07 CMD08(NOSPACES) REF08 "
@@ -311,79 +311,79 @@ char switches_template[] =
     "CMD15(NOSPACES) REF15 CMD16(NOSPACES) REF16 CMD17(NOSPACES) REF17 "
     "CMD18(NOSPACES) REF18 CMD19(NOSPACES) REF19 DONE(ALT=SAVE ALT=QUIT "
     "MULTICHOICE)";
-char switches_answer_format[] =
+char switches_answer_format[] =  /* Initial values for the switches editor */
     "GROUP=%s%cCMD00=%s%cREF00=%s%cCMD01=%s%cREF01=%s%cCMD02=%s%cREF02=%s%c"
     "CMD03=%s%cREF03=%s%cCMD04=%s%cREF04=%s%cCMD05=%s%cREF05=%s%cCMD06=%s%c"
     "REF06=%s%cCMD07=%s%cREF07=%s%cCMD08=%s%cREF08=%s%cCMD09=%s%cREF09=%s%c"
     "CMD10=%s%cREF10=%s%cCMD11=%s%cREF11=%s%cCMD12=%s%cREF12=%s%cCMD13=%s%c"
     "REF13=%s%cCMD14=%s%cREF14=%s%cCMD15=%s%cREF15=%s%cCMD16=%s%cREF16=%s%c"
     "CMD17=%s%cREF17=%s%cCMD18=%s%cREF18=%s%cCMD19=%s%cREF19=%s%c";
-char comment_template[] = "LINE1 LINE2 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char preferences_template[] =
+char comment_template[] = "LINE1 LINE2 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";  /* Field definitions for the comment editor */
+char preferences_template[] =  /* Field definitions for the preferences editor */
     "UID NICK TAG SEELON(ALT=YES ALT=NO MULTICHOICE) LONPUB(ALT=YES ALT=NO "
     "MULTICHOICE) LONMSG SEELOF(ALT=YES ALT=NO MULTICHOICE) LOFPUB(ALT=YES "
     "ALT=NO MULTICHOICE) LOFMSG FGMODE(ALT=YES ALT=NO MULTICHOICE) "
     "PFWD(ALT=ASK ALT=ALWAYS ALT=OFF MULTICHOICE) EDITOR(ALT=FSE ALT=LINE "
     "MULTICHOICE) OLDPWD(SECRET) NEWPWD(SECRET) VFYPWD(SECRET) DONE(ALT=SAVE "
     "ALT=QUIT MULTICHOICE)";
-char preferences_answer_format[] =
+char preferences_answer_format[] =  /* Initial values for the preferences editor */
     "UID=%s%cNICK=%s%cTAG=%s%cSEELON=%s%cLONPUB=%s%cLONMSG=%s%cSEELOF=%s%c"
     "LOFPUB=%s%cLOFMSG=%s%cFGMODE=%s%cPFWD=%s%cEDITOR=%s%cOLDPWD=%s%c"
     "NEWPWD=%s%cVFYPWD=%s%c";
-char macros_template[] = "UID MACGRP SEPCHAR MAC00(NOSPACES) DEF00 MAC01(NOSPACES) DEF01 "
+char macros_template[] = "UID MACGRP SEPCHAR MAC00(NOSPACES) DEF00 MAC01(NOSPACES) DEF01 "  /* Field definitions for the macros editor */
                          "MAC02(NOSPACES) DEF02 MAC03(NOSPACES) DEF03 MAC04(NOSPACES) DEF04 "
                          "MAC05(NOSPACES) DEF05 MAC06(NOSPACES) DEF06 MAC07(NOSPACES) DEF07 "
                          "MAC08(NOSPACES) DEF08 MAC09(NOSPACES) DEF09 MAC10(NOSPACES) DEF10 "
                          "MAC11(NOSPACES) DEF11 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char macros_answer_format[] =
+char macros_answer_format[] =  /* Initial values for the macros editor */
     "UID=%s%cMACGRP=%s%cSEPCHAR=%s%cMAC00=%s%cDEF00=%s%cMAC01=%s%cDEF01=%s%c"
     "MAC02=%s%cDEF02=%s%cMAC03=%s%cDEF03=%s%cMAC04=%s%cDEF04=%s%cMAC05=%s%c"
     "DEF05=%s%cMAC06=%s%cDEF06=%s%cMAC07=%s%cDEF07=%s%cMAC08=%s%cDEF08=%s%c"
     "MAC09=%s%cDEF09=%s%cMAC10=%s%cDEF10=%s%cMAC11=%s%cDEF11=%s%c";
-char config_1_template[] = "FLD01 FLD02(ALT=YES ALT=NO MULTICHOICE) FLD03 FLD04(ALT=YES ALT=NO "
+char config_1_template[] = "FLD01 FLD02(ALT=YES ALT=NO MULTICHOICE) FLD03 FLD04(ALT=YES ALT=NO "  /* Field definitions for the config 1 editor */
                            "MULTICHOICE) FLD05 FLD06(ALT=ON ALT=OFF MULTICHOICE) FLD07 FLD08 FLD09 "
                            "FLD10 FLD11 FLD12 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_1_answer_format[] =
+char config_1_answer_format[] =  /* Initial values for the config 1 editor */
     "FLD01=%s%cFLD02=%s%cFLD03=%s%cFLD04=%s%cFLD05=%s%cFLD06=%s%cFLD07=%s%c"
     "FLD08=%s%cFLD09=%s%cFLD10=%s%cFLD11=%s%cFLD12=%s%c";
-char config_2_template[] =
+char config_2_template[] =  /* Field definitions for the config 2 editor */
     "FLD13 FLD14 FLD15 FLD16 FLD17 FLD18 FLD19 FLD20(ALT=ON ALT=OFF "
     "ALT=DISABLE MULTICHOICE) FLD21 FLD22 FLD23 FLD24 DONE(ALT=SAVE ALT=QUIT "
     "MULTICHOICE)";
-char config_2_answer_format[] =
+char config_2_answer_format[] =  /* Initial values for the config 2 editor */
     "FLD13=%s%cFLD14=%s%cFLD15=%s%cFLD16=%s%cFLD17=%s%cFLD18=%s%cFLD19=%s%c"
     "FLD20=%s%cFLD21=%s%cFLD22=%s%cFLD23=%s%cFLD24=%s%c";
-char config_3_template[] = "FLD25 FLD26 FLD27 FLD28 FLD29(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) "
+char config_3_template[] = "FLD25 FLD26 FLD27 FLD28 FLD29(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) "  /* Field definitions for the config 3 editor */
                            "FLD30 FLD31 FLD32(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) FLD33 FLD34 "
                            "FLD35 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_3_answer_format[] =
+char config_3_answer_format[] =  /* Initial values for the config 3 editor */
     "FLD25=%s%cFLD26=%s%cFLD27=%s%cFLD28=%s%cFLD29=%s%cFLD30=%s%cFLD31=%s%c"
     "FLD32=%s%cFLD33=%s%cFLD34=%s%cFLD35=%s%c";
-char config_4_template[] =
+char config_4_template[] =  /* Field definitions for the config 4 editor */
     "FLD36 FLD37 FLD38(ALT=YES ALT=NO MULTICHOICE) FLD39(ALT=YES ALT=NO "
     "MULTICHOICE) FLD40(ALT=ON ALT=OFF ALT=DISABLE MULTICHOICE) FLD41(ALT=ON "
     "ALT=OFF ALT=DISABLE MULTICHOICE) FLD42 FLD43(ALT=YES ALT=NO "
     "MULTICHOICE) FLD44 FLD45 FLD46 DONE(ALT=SAVE ALT=QUIT MULTICHOICE)";
-char config_4_answer_format[] =
+char config_4_answer_format[] =  /* Initial values for the config 4 editor */
     "FLD36=%s%cFLD37=%s%cFLD38=%s%cFLD39=%s%cFLD40=%s%cFLD41=%s%cFLD42=%s%c"
     "FLD43=%s%cFLD44=%s%cFLD45=%s%cFLD46=%s%c";
-char config_5_template[] =
+char config_5_template[] =  /* Field definitions for the config 5 editor */
     "FLD47(ALT=YES ALT=NO MULTICHOICE) FLD48(ALT=YES ALT=NO MULTICHOICE) "
     "FLD49 FLD50(ALT=PAID ALT=FREE MULTICHOICE) FLD51 FLD51b(ALT=DAYS "
     "ALT=CREDS MULTICHOICE) FLD52 FLD53(ALT=YES ALT=NO MULTICHOICE) FLD54 "
     "FLD55 FLD55b(ALT=DAYS ALT=CREDS MULTICHOICE) FLD56 FLD57(ALT=YES ALT=NO "
     "MULTICHOICE) FLD58(ALT=PAID ALT=FREE MULTICHOICE) DONE(ALT=SAVE "
     "ALT=QUIT MULTICHOICE)";
-char config_5_answer_format[] =
+char config_5_answer_format[] =  /* Initial values for the config 5 editor */
     "FLD47=%s%cFLD48=%s%cFLD49=%s%cFLD50=%s%cFLD51=%s%cFLD51b=%s%cFLD52=%s%c"
     "FLD53=%s%cFLD54=%s%cFLD55=%s%cFLD55b=%s%cFLD56=%s%cFLD57=%s%cFLD58=%s%c";
-char config_6_template[] =
+char config_6_template[] =  /* Field definitions for the config 6 editor */
     "FLD59 FLD60 FLD61(ALT=SHORT ALT=LONG MULTICHOICE) FLD62(ALT=LIMIT-INPUT "
     "ALT=AUTO-UN-AFK ALT=NONE MULTICHOICE) FLD63 FLD64 FLD65 FLD66 "
     "FLD67(ALT=YES ALT=NO MULTICHOICE) FLD68(ALT=YES ALT=NO MULTICHOICE) "
     "FLD69(ALT=YES ALT=NO MULTICHOICE) FLD70 DONE(ALT=SAVE ALT=QUIT "
     "MULTICHOICE)";
-char config_6_answer_format[] =
+char config_6_answer_format[] =  /* Initial values for the config 6 editor */
     "FLD59=%s%cFLD60=%s%cFLD61=%s%cFLD62=%s%cFLD63=%s%cFLD64=%s%cFLD65=%s%c"
     "FLD66=%s%cFLD67=%s%cFLD68=%s%cFLD69=%s%cFLD70=%s%c";
 #endif
@@ -1459,9 +1459,9 @@ void finish_audit_comment(int save)
 #endif
 {
 #ifdef GCWINNT
-    char *block;
+    char *block;  /* Field data for the full-screen editor */
 #else
-    char *blk;
+    char *blk;  /* Field data for the full-screen editor */
 #endif
 
     current_user = channel_user(usrnum);
@@ -1664,16 +1664,16 @@ void finish_preferences(int save)
 {
 #ifndef GCWINNT
     int   online;
-    char *blk;
-    char  newpsw[10];
-    char  vfypsw[10];
+    char *blk;  /* Field data for the full-screen editor */
+    char  newpsw[10];  /* Proposed password */
+    char  vfypsw[10];  /* Confirmation entry */
 #endif
     char  ok;
 #ifdef GCWINNT
     int   status;
-    char  psw1[12];
-    char  psw2[12];
-    char *block;
+    char  psw1[12];  /* First password entry */
+    char  psw2[12];  /* Confirmation entry */
+    char *block;  /* Field data for the full-screen editor */
 #endif
 
     ok = 1;
@@ -1926,13 +1926,13 @@ void finish_macros(int save)
     int   exists;
     int   slot;
     int   field_number;
-    char *block;
+    char *block;  /* Field data for the full-screen editor */
 #else
     int   i;
     int   j;
-    char *blk;
+    char *blk;  /* Field data for the full-screen editor */
     int   found;
-    char  userid[30];
+    char  userid[30];  /* Account identifier */
 #endif
 
     current_user = channel_user(usrnum);
@@ -2042,7 +2042,7 @@ void edit_config_page_1(int message_number, int answer_mode)
 #else
     char *pwdonl;
     char *mkeinv;
-    char *audmod;
+    char *audmod;  /* Audit mode displayed in the editor */
 #endif
 
 #ifdef GCWINNT
@@ -2179,7 +2179,7 @@ void edit_config_page_2(int message_number, int answer_mode)
 #ifdef GCWINNT
     char *onofst;
 #else
-    char *lulmod;
+    char *lulmod;  /* User listing mode at login */
 #endif
 
 #ifdef GCWINNT
@@ -2307,8 +2307,8 @@ void edit_config_page_3(int message_number, int answer_mode)
     char *lofstt;
     char *yn1;
 #else
-    char *lonmod;
-    char *lofmod;
+    char *lonmod;  /* Logon message mode */
+    char *lofmod;  /* Logoff message mode */
     char *nocsll;
 #endif
 
@@ -2468,10 +2468,10 @@ void edit_config_page_4(int message_number, int answer_mode)
     char *stt2;
     char *yn3;
 #else
-    char *mhsmai;
+    char *mhsmai;  /* Internet mail option */
     char *isidpa;
-    char *bsymod;
-    char *invmod;
+    char *bsymod;  /* Automatic busy mode */
+    char *invmod;  /* Automatic invisibility setting */
     char *rctmas;
 #endif
 
@@ -2888,12 +2888,12 @@ void edit_config_page_6(int message_number, int answer_mode)
 {
 #ifdef GCWINNT
     char *loctyp;
-    char *afkact;
+    char *afkact;  /* Action on input while away */
     char *yn1;
     char *yn2;
 #else
-    char *afkdsc;
-    char *afktyp;
+    char *afkdsc;  /* Length setting for the away description */
+    char *afktyp;  /* Input policy while away */
     char *atrec;
     char *prvinv;
     char *rlgsan;

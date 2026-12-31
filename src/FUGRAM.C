@@ -41,10 +41,10 @@
 
 char *fugram_status_names[3] = {"NEW", "", "PERMANENT"};
 #ifdef GCWINNT
-char  address_buffer[256];
+char  address_buffer[256];  /* Working copy of the destination address */
 #else
 int (*address_fixer)(char *, char *);
-char address_buffer[256];
+char address_buffer[256];  /* Working copy of the destination address */
 char address_fix_status;
 #endif
 
@@ -731,7 +731,7 @@ char can_receive_fugram(char *uid, int sysop)
 char can_receive_fugram(char *userid, int flags)
 #endif
 {
-    int message_number;
+    int message_number;  /* Entry in the message catalog */
 
     message_number = 0;
 #ifdef GCWINNT
@@ -1288,7 +1288,7 @@ char first_fugram(char *uid, char sent)
 char first_fugram(char *userid, char key_number)
 #endif
 {
-    char found;
+    char found;  /* Text comparison result */
 
     found = 0;
 #ifdef GCWINNT
@@ -1330,9 +1330,9 @@ char last_fugram(char *userid, char key_number)
 #endif
 {
 #ifdef GCWINNT
-    short found;
+    short found;  /* Text comparison result */
 #else
-    char found;
+    char found;  /* Text comparison result */
 #endif
 
 #ifdef GCWINNT
@@ -1393,7 +1393,7 @@ char next_fugram(int num, char *uid, char sent)
 char first_new_fugram(char *userid)
 #endif
 {
-    char found;
+    char found;  /* Text comparison result */
 
     found = 0;
 #ifdef GCWINNT
@@ -1436,7 +1436,7 @@ char previous_fugram(int num, char *uid, char sent)
 char next_fugram(long num, char *userid, char key_number)
 #endif
 {
-    char found;
+    char found;  /* Text comparison result */
 
     found = 0;
 #ifdef GCWINNT
@@ -1481,7 +1481,7 @@ char previous_fugram(long num, char *userid, char key_number)
 #endif
 {
 #ifndef GCWINNT
-    char found;
+    char found;  /* Text comparison result */
 #endif
 
 #ifdef GCWINNT
