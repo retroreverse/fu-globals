@@ -52,13 +52,11 @@ char address_fix_status;
 /*
  * Is this an Internet or MHS address?.
  * Adr supplies the address.
- * Original address: 0x004142E4.
  */
 #else
 /*
  * Is this an Internet or MHS address?.
  * Adr supplies the address.
- * Original address: 04:0000.
  */
 #endif
 char is_network_address(char *adr)
@@ -74,14 +72,12 @@ char is_network_address(char *adr)
 /*
  * Get the user's shared editor buffer, or a free one.
  * Owner identifies the buffer owner.
- * Original address: 0x00414315.
  */
 struct fu_repeat_edit *shared_editor_buffer(char *owner)
 #else
 /*
  * Find the host's address fixing routine.
  * No arguments; uses the host module/channel context.
- * Original address: 04:003B.
  */
 void find_address_fixer(void)
 #endif
@@ -106,7 +102,6 @@ void find_address_fixer(void)
 /*
  * Get the user's shared editor buffer, or a free one.
  * Owner identifies the buffer owner.
- * Original address: 04:0080.
  */
 char *shared_editor_buffer(char *owner)
 {
@@ -153,13 +148,11 @@ char *shared_editor_buffer(char *owner)
 /*
  * May this user be pulled into an editor?.
  * User_number selects the host channel.
- * Original address: 0x004143A2.
  */
 #else
 /*
  * May this user be pulled into an editor?.
  * User_number selects the host channel.
- * Original address: 04:014C.
  */
 #endif
 char can_start_editor(int user_number)
@@ -177,14 +170,12 @@ char can_start_editor(int user_number)
 /*
  * Edit the last command, then repeat it.
  * Uid identifies the user; txt supplies the message text.
- * Original address: 0x004143C7.
  */
 char edit_repeated_command(char *uid, char *txt)
 #else
 /*
  * Edit the last command, then repeat it.
  * Userid identifies the user; txt supplies the message text.
- * Original address: 04:017F.
  */
 char edit_repeated_command(char *userid, char *txt)
 #endif
@@ -260,14 +251,12 @@ char edit_repeated_command(char *userid, char *txt)
 /*
  * Finish the repeated command editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004144BE.
  */
 short finish_repeated_command(short save)
 #else
 /*
  * Finish the repeated command editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 04:02CA.
  */
 int finish_repeated_command(int save)
 #endif
@@ -363,14 +352,12 @@ int finish_repeated_command(int save)
 /*
  * Get an editor buffer for e-mail.
  * Owner identifies the buffer owner.
- * Original address: 0x004145DC.
  */
 struct fu_email_edit *email_editor_buffer(char *owner)
 #else
 /*
  * Get an editor buffer for e-mail.
  * Owner identifies the buffer owner.
- * Original address: 04:0479.
  */
 char *email_editor_buffer(char *owner)
 #endif
@@ -392,14 +379,12 @@ char *email_editor_buffer(char *owner)
  * Edit an e-mail message.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 0x004145EA.
  */
 #else
 /*
  * Edit an e-mail message.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 04:049F.
  */
 #endif
 char edit_email(char *from, char *to, char *txt, char *topic, char flags)
@@ -521,14 +506,12 @@ char edit_email(char *from, char *to, char *txt, char *topic, char flags)
 /*
  * Finish the email editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x0041478E.
  */
 short finish_email(short save)
 #else
 /*
  * Finish the email editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 04:06D7.
  */
 int finish_email(int save)
 #endif
@@ -610,7 +593,6 @@ int finish_email(int save)
  * Send an e-mail message.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; flags selects message options.
- * Original address: 0x0041489D.
  */
 char send_email(char *from, char *to, char *txt, char flags)
 #else
@@ -618,7 +600,6 @@ char send_email(char *from, char *to, char *txt, char flags)
  * Send an e-mail message.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 04:085B.
  */
 char send_email(char *from, char *to, char *txt, char *topic, char flags)
 #endif
@@ -740,14 +721,12 @@ char send_email(char *from, char *to, char *txt, char *topic, char flags)
 /*
  * Can this user be sent a FUgram?.
  * Uid identifies the user; sysop selects the privileged view.
- * Original address: 0x00414AE2.
  */
 char can_receive_fugram(char *uid, int sysop)
 #else
 /*
  * Can this user be sent a FUgram?.
  * Userid identifies the user; flags selects message options.
- * Original address: 04:0BB5.
  */
 char can_receive_fugram(char *userid, int flags)
 #endif
@@ -800,14 +779,12 @@ char can_receive_fugram(char *userid, int flags)
 /*
  * Get an editor buffer for a FUgram.
  * Owner identifies the buffer owner.
- * Original address: 0x00414B89.
  */
 struct fu_gram_edit *fugram_editor_buffer(char *owner)
 #else
 /*
  * Get an editor buffer for a FUgram.
  * Owner identifies the buffer owner.
- * Original address: 04:0C97.
  */
 char *fugram_editor_buffer(char *owner)
 #endif
@@ -829,14 +806,12 @@ char *fugram_editor_buffer(char *owner)
  * Edit a FUgram.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 0x00414B97.
  */
 #else
 /*
  * Edit a FUgram.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 04:0CBD.
  */
 #endif
 char edit_fugram(char *from, char *to, char *txt, char *topic, char flags)
@@ -938,14 +913,12 @@ char edit_fugram(char *from, char *to, char *txt, char *topic, char flags)
 /*
  * Finish the fugram editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00414D19.
  */
 short finish_fugram(short save)
 #else
 /*
  * Finish the fugram editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 04:0EC2.
  */
 int finish_fugram(int save)
 #endif
@@ -1027,14 +1000,12 @@ int finish_fugram(int save)
  * Send a FUgram.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 0x00414E26.
  */
 #else
 /*
  * Send a FUgram.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text; topic supplies the subject; flags selects message options.
- * Original address: 04:1044.
  */
 #endif
 char send_fugram(char *from, char *to, char *txt, char *topic, char flags)
@@ -1179,7 +1150,6 @@ char send_fugram(char *from, char *to, char *txt, char *topic, char flags)
 /*
  * List a user's FUgrams.
  * Uid identifies the user; mode selects the operation; sent selects the sent/received view.
- * Original address: 0x00415142.
  */
 void list_fugrams(char *uid, char mode, char sent)
 #else
@@ -1187,7 +1157,6 @@ void list_fugrams(char *uid, char mode, char sent)
  * List a user's FUgrams.
  * Userid identifies the user; key_number selects the database index; ascend selects ascending
  * order.
- * Original address: 04:14D7.
  */
 void list_fugrams(char *userid, char key_number, char ascend)
 #endif
@@ -1309,14 +1278,12 @@ void list_fugrams(char *userid, char key_number, char ascend)
 /*
  * Get the first FUgram.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x004153B2.
  */
 char first_fugram(char *uid, char sent)
 #else
 /*
  * Get the first FUgram.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:1842.
  */
 char first_fugram(char *userid, char key_number)
 #endif
@@ -1352,14 +1319,12 @@ char first_fugram(char *userid, char key_number)
 /*
  * Get the last FUgram.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x00415457.
  */
 char last_fugram(char *uid, char sent)
 #else
 /*
  * Get the last FUgram.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:1932.
  */
 char last_fugram(char *userid, char key_number)
 #endif
@@ -1393,7 +1358,6 @@ char last_fugram(char *userid, char key_number)
 /*
  * Get the first new FUgram.
  * Uid identifies the user.
- * Original address: 0x004154DA.
  */
 char first_new_fugram(char *uid)
 {
@@ -1419,14 +1383,12 @@ char first_new_fugram(char *uid)
 /*
  * Get the next FUgram.
  * Num selects the record number; uid identifies the user; sent selects the sent/received view.
- * Original address: 0x0041558F.
  */
 char next_fugram(int num, char *uid, char sent)
 #else
 /*
  * Get the first new FUgram.
  * Userid identifies the user.
- * Original address: 04:1A1A.
  */
 char first_new_fugram(char *userid)
 #endif
@@ -1463,7 +1425,6 @@ char first_new_fugram(char *userid)
 /*
  * Get the previous FUgram.
  * Num selects the record number; uid identifies the user; sent selects the sent/received view.
- * Original address: 0x00415635.
  */
 char previous_fugram(int num, char *uid, char sent)
 #else
@@ -1471,7 +1432,6 @@ char previous_fugram(int num, char *uid, char sent)
  * Get the next FUgram.
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index.
- * Original address: 04:1B16.
  */
 char next_fugram(long num, char *userid, char key_number)
 #endif
@@ -1509,7 +1469,6 @@ char next_fugram(long num, char *userid, char key_number)
 /*
  * Toggle a FUgram permanent.
  * Num selects the record number; uid identifies the user.
- * Original address: 0x004156DB.
  */
 void toggle_permanent_fugram(long num, char *uid)
 #else
@@ -1517,7 +1476,6 @@ void toggle_permanent_fugram(long num, char *uid)
  * Get the previous FUgram.
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index.
- * Original address: 04:1C08.
  */
 char previous_fugram(long num, char *userid, char key_number)
 #endif
@@ -1549,7 +1507,6 @@ char previous_fugram(long num, char *userid, char key_number)
 /*
  * Toggle a FUgram permanent.
  * Num selects the record number; userid identifies the user.
- * Original address: 04:1CFA.
  */
 void toggle_permanent_fugram(long num, char *userid)
 {
@@ -1581,14 +1538,12 @@ void toggle_permanent_fugram(long num, char *userid)
 /*
  * Delete a FUgram.
  * Num selects the record number; uid identifies the user.
- * Original address: 0x004157ED.
  */
 char delete_fugram(long num, char *uid)
 #else
 /*
  * Delete a FUgram.
  * Num selects the record number; userid identifies the user.
- * Original address: 04:1E40.
  */
 char delete_fugram(long num, char *userid)
 #endif
@@ -1664,7 +1619,6 @@ char delete_fugram(long num, char *userid)
 /*
  * Display a FUgram.
  * Num selects the record number; uid identifies the user; sent selects the sent/received view.
- * Original address: 0x0041593A.
  */
 char read_fugram(int num, char *uid, char sent)
 #else
@@ -1672,7 +1626,6 @@ char read_fugram(int num, char *uid, char sent)
  * Display a FUgram.
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index.
- * Original address: 04:1FD3.
  */
 char read_fugram(long num, char *userid, char key_number)
 #endif
@@ -1759,7 +1712,6 @@ char read_fugram(long num, char *userid, char key_number)
  * Num selects the record number; uid identifies the user; sent selects the sent/received view;
  * quote includes the original text; from identifies the sender/source; topic supplies the
  * subject; message_number selects the message/screen.
- * Original address: 0x00415BA4.
  */
 char reply_fugram(long num, char *uid, char sent, char quote, char *from, char *topic,
 #else
@@ -1768,7 +1720,6 @@ char reply_fugram(long num, char *uid, char sent, char quote, char *from, char *
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index; quote includes the original text; from identifies the sender/source; topic supplies the
  * subject; message_number selects the message/screen.
- * Original address: 04:23A3.
  */
 char reply_fugram(long num, char *userid, char key_number, char quote, char *from, char *topic,
 #endif
@@ -1890,7 +1841,6 @@ char reply_fugram(long num, char *userid, char key_number, char quote, char *fro
  * Num selects the record number; uid identifies the user; sent selects the sent/received view;
  * quote includes the original text; from identifies the sender/source; topic supplies the
  * subject; message_number selects the message/screen.
- * Original address: 0x00415E4D.
  */
 char reply_fugram_by_email(long num, char *uid, char sent, char quote, char *from, char *topic,
                            int message_number)
@@ -1900,7 +1850,6 @@ char reply_fugram_by_email(long num, char *uid, char sent, char quote, char *fro
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index; quote includes the original text; from identifies the sender/source; topic supplies the
  * subject; message_number selects the message/screen.
- * Original address: 04:273D.
  */
 char reply_fugram_by_email(long num, char *userid, char key_number, char quote, char *from,
                            char *topic, int message_number)
@@ -2019,7 +1968,6 @@ char reply_fugram_by_email(long num, char *userid, char key_number, char quote, 
  * Copy or forward a FUgram.
  * Num selects the record number; uid identifies the user; sent selects the sent/received view;
  * to identifies the recipient/destination; fwd selects forwarding.
- * Original address: 0x004160DE.
  */
 char copy_fugram(int num, char *uid, char sent, char *to, char fwd)
 #else
@@ -2027,7 +1975,6 @@ char copy_fugram(int num, char *uid, char sent, char *to, char fwd)
  * Copy or forward a FUgram.
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index; to identifies the recipient/destination; fwd selects forwarding.
- * Original address: 04:2AB9.
  */
 char copy_fugram(long num, char *userid, char key_number, char *to, char fwd)
 #endif
@@ -2126,7 +2073,6 @@ char copy_fugram(long num, char *userid, char key_number, char *to, char fwd)
  * Copy or forward a FUgram as e-mail.
  * Num selects the record number; uid identifies the user; sent selects the sent/received view;
  * to identifies the recipient/destination; fwd selects forwarding.
- * Original address: 0x004162DF.
  */
 char copy_fugram_to_email(int num, char *uid, char sent, char *to, char fwd)
 #else
@@ -2134,7 +2080,6 @@ char copy_fugram_to_email(int num, char *uid, char sent, char *to, char fwd)
  * Copy or forward a FUgram as e-mail.
  * Num selects the record number; userid identifies the user; key_number selects the database
  * index; to identifies the recipient/destination; fwd selects forwarding.
- * Original address: 04:2D33.
  */
 char copy_fugram_to_email(long num, char *userid, char key_number, char *to, char fwd)
 #endif
@@ -2241,14 +2186,12 @@ char copy_fugram_to_email(long num, char *userid, char key_number, char *to, cha
 /*
  * FUgrams to you: which one to start with.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x004164C2.
  */
 int received_fugram_menu(char *uid, char sent)
 #else
 /*
  * FUgrams to you: which one to start with.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:2F8A.
  */
 int received_fugram_menu(char *userid, char key_number)
 #endif
@@ -2440,14 +2383,12 @@ done:
 /*
  * FUgrams to you: what to do with this one.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x0041684C.
  */
 int received_fugram_actions(char *uid, char sent)
 #else
 /*
  * FUgrams to you: what to do with this one.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:31C4.
  */
 int received_fugram_actions(char *userid, char key_number)
 #endif
@@ -2764,14 +2705,12 @@ int received_fugram_actions(char *userid, char key_number)
 /*
  * FUgrams from you: which one to start with.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x00416DC4.
  */
 int sent_fugram_menu(char *uid, char sent)
 #else
 /*
  * FUgrams from you: which one to start with.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:35A9.
  */
 int sent_fugram_menu(char *userid, char key_number)
 #endif
@@ -2931,14 +2870,12 @@ done:
 /*
  * FUgrams from you: what to do with this one.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x00417098.
  */
 int sent_fugram_actions(char *uid, char sent)
 #else
 /*
  * FUgrams from you: what to do with this one.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:377A.
  */
 int sent_fugram_actions(char *userid, char key_number)
 #endif
@@ -3236,14 +3173,12 @@ int sent_fugram_actions(char *userid, char key_number)
 /*
  * Reply to a FUgram: quote it?.
  * Uid identifies the user; sent selects the sent/received view.
- * Original address: 0x004175B0.
  */
 int quote_fugram_prompt(char *uid, char sent)
 #else
 /*
  * Reply to a FUgram: quote it?.
  * Userid identifies the user; key_number selects the database index.
- * Original address: 04:3B45.
  */
 int quote_fugram_prompt(char *userid, char key_number)
 #endif
@@ -3322,7 +3257,6 @@ int quote_fugram_prompt(char *userid, char key_number)
  * Copy and forward prompts.
  * Uid identifies the user; sent selects the sent/received view; stt selects the continuation
  * state.
- * Original address: 0x0041768A.
  */
 int forward_fugram_prompt(char *uid, char sent, int stt)
 #else
@@ -3330,7 +3264,6 @@ int forward_fugram_prompt(char *uid, char sent, int stt)
  * Copy and forward prompts.
  * Userid identifies the user; key_number selects the database index; stt selects the
  * continuation state.
- * Original address: 04:3C30.
  */
 int forward_fugram_prompt(char *userid, char key_number, int stt)
 #endif
@@ -3756,14 +3689,12 @@ int forward_fugram_prompt(char *userid, char key_number, int stt)
 /*
  * Get an editor buffer for an announcement.
  * Owner identifies the buffer owner.
- * Original address: 0x00417FE9.
  */
 struct fu_announcement_edit *announcement_editor_buffer(char *owner)
 #else
 /*
  * Get an editor buffer for an announcement.
  * Owner identifies the buffer owner.
- * Original address: 04:470A.
  */
 char *announcement_editor_buffer(char *owner)
 #endif
@@ -3784,14 +3715,12 @@ char *announcement_editor_buffer(char *owner)
 /*
  * Edit an announcement.
  * Uid identifies the user; txt supplies the message text.
- * Original address: 0x00417FF7.
  */
 char edit_announcement(char *uid, char *txt)
 #else
 /*
  * Edit an announcement.
  * From identifies the sender/source; to identifies the recipient/destination.
- * Original address: 04:4730.
  */
 char edit_announcement(char *from, char *to)
 #endif
@@ -3856,14 +3785,12 @@ char edit_announcement(char *from, char *to)
 /*
  * Finish the announcement editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004180DD.
  */
 short finish_announcement(short save)
 #else
 /*
  * Finish the announcement editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 04:4863.
  */
 int finish_announcement(int save)
 #endif
@@ -3916,14 +3843,12 @@ int finish_announcement(int save)
  * Send an announcement.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text.
- * Original address: 0x0041818C.
  */
 #else
 /*
  * Send an announcement.
  * From identifies the sender/source; to identifies the recipient/destination; txt supplies the
  * message text.
- * Original address: 04:4964.
  */
 #endif
 void send_announcement(char *from, char *to, char *txt)
@@ -3979,13 +3904,11 @@ void send_announcement(char *from, char *to, char *txt)
 /*
  * Begin editing an audit trail comment.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041829B.
  */
 #else
 /*
  * Begin editing an audit trail comment.
  * No arguments; uses the host module/channel context.
- * Original address: 04:4AA8.
  */
 #endif
 char begin_audit_comment(void)
@@ -4043,14 +3966,12 @@ char begin_audit_comment(void)
 /*
  * Begin editing preferences.
  * Uid identifies the user; psw supplies the password.
- * Original address: 0x0041835E.
  */
 char begin_preferences(char *uid, char psw)
 #else
 /*
  * Begin editing preferences.
  * Userid identifies the user; set_password permits a password change.
- * Original address: 04:4BB4.
  */
 char begin_preferences(char *userid, char set_password)
 #endif
@@ -4115,14 +4036,12 @@ char begin_preferences(char *userid, char set_password)
 /*
  * Begin editing macros.
  * Grp selects the macro group.
- * Original address: 0x00418458.
  */
 char begin_macros(int grp)
 #else
 /*
  * Begin editing macros.
  * Message_number selects the message/screen.
- * Original address: 04:4D07.
  */
 char begin_macros(int message_number)
 #endif

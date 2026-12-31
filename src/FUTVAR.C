@@ -55,13 +55,11 @@ char *tafk = "Afk";
 /*
  * Register all text variables.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041B8C0.
  */
 #else
 /*
  * Register all text variables.
  * No arguments; uses the host module/channel context.
- * Original address: 06:0000.
  */
 #endif
 void register_text_variables(void)
@@ -225,13 +223,11 @@ void register_text_variables(void)
 /*
  * Format a time of day.
  * Tim points to the time.
- * Original address: 0x0041C480.
  */
 #else
 /*
  * Format a time of day.
  * Tim points to the time.
- * Original address: 06:0A94.
  */
 #endif
 char *format_time(struct time *tim)
@@ -266,13 +262,11 @@ char *format_time(struct time *tim)
 /*
  * Name of a day of the week.
  * Day selects the weekday.
- * Original address: 0x0041C4D2.
  */
 #else
 /*
  * Name of a day of the week.
  * Day selects the weekday.
- * Original address: 06:0B00.
  */
 #endif
 char *weekday_name(int day)
@@ -290,13 +284,11 @@ char *weekday_name(int day)
 /*
  * Format a date.
  * Dat points to the date.
- * Original address: 0x0041C4F1.
  */
 #else
 /*
  * Format a date.
  * Dat points to the date.
- * Original address: 06:0B2C.
  */
 #endif
 char *format_long_date(struct date *dat)
@@ -311,13 +303,11 @@ char *format_long_date(struct date *dat)
 /*
  * Format a date in columns.
  * Dat points to the date.
- * Original address: 0x0041C52C.
  */
 #else
 /*
  * Format a date in columns.
  * Dat points to the date.
- * Original address: 06:0B85.
  */
 #endif
 char *format_short_date(struct date *dat)
@@ -332,13 +322,11 @@ char *format_short_date(struct date *dat)
 /*
  * Compute an age from a birthday.
  * Bday supplies the birthday.
- * Original address: 0x0041C567.
  */
 #else
 /*
  * Compute an age from a birthday.
  * Bday supplies the birthday.
- * Original address: 06:0BDE.
  */
 #endif
 int birthday_age(char *bday)
@@ -366,13 +354,11 @@ int birthday_age(char *bday)
 /*
  * ANSI code of a color name, negative if not bright.
  * Name names the color.
- * Original address: 0x0041C575.
  */
 #else
 /*
  * ANSI code of a color name, negative if not bright.
  * Name names the color.
- * Original address: 06:0C5D.
  */
 #endif
 int color_index(char *name)
@@ -411,13 +397,11 @@ int color_index(char *name)
 /*
  * ANSI escape sequence for a pair of colors.
  * Fore names the foreground; back names the background.
- * Original address: 0x0041C5C4.
  */
 #else
 /*
  * ANSI escape sequence for a pair of colors.
  * Fore names the foreground; back names the background.
- * Original address: 06:0CCC.
  */
 #endif
 char *color_escape(char *fore, char *back)
@@ -481,13 +465,11 @@ char *color_escape(char *fore, char *back)
 /*
  * ANSI escape sequence for a user's color by key.
  * User_number selects the host channel.
- * Original address: 0x0041C68C.
  */
 #else
 /*
  * ANSI escape sequence for a user's color by key.
  * User_number selects the host channel.
- * Original address: 06:0D8C.
  */
 #endif
 char *user_key_color(int user_number)
@@ -598,14 +580,12 @@ char *user_key_color(int user_number)
 /*
  * Put a menu page's options in their numbered slots and clear unused entries.
  * Buf points to the menu page to reorder in place.
- * Original address: 0x0041C91E.
  */
 void order_menu_options(struct fu_menu_page *buf)
 #else
 /*
  * Put a menu page's options in their slots.
  * Mnu points to the menu record.
- * Original address: 06:1170.
  */
 void order_menu_options(struct fu_menu_page *mnu)
 #endif
@@ -651,13 +631,11 @@ void order_menu_options(struct fu_menu_page *mnu)
 /*
  * Describe where a user is.
  * User_number selects the host channel.
- * Original address: 0x0041C9B3.
  */
 #else
 /*
  * Describe where a user is.
  * User_number selects the host channel.
- * Original address: 06:1238.
  */
 #endif
 char *user_location(int user_number)
@@ -817,14 +795,12 @@ char *user_location(int user_number)
 /*
  * Return free disk space in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CB79.
  */
 char *EXPORT tvar_fusi_hdfree(void)
 #else
 /*
  * Return free disk space in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:16CB.
  */
 char *tvar_fusi_hdfree(void)
 #endif
@@ -841,14 +817,12 @@ char *tvar_fusi_hdfree(void)
 /*
  * Return free disk bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CB89.
  */
 char *EXPORT tvar_fusi_hdfreeb(void)
 #else
 /*
  * Return free disk bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:16E5.
  */
 char *tvar_fusi_hdfreeb(void)
 #endif
@@ -865,14 +839,12 @@ char *tvar_fusi_hdfreeb(void)
 /*
  * Return free extended memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CB99.
  */
 char *EXPORT tvar_fusi_upmem(void)
 #else
 /*
  * Return free extended memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:16FF.
  */
 char *tvar_fusi_upmem(void)
 #endif
@@ -893,14 +865,12 @@ char *tvar_fusi_upmem(void)
 /*
  * Return free extended-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBA9.
  */
 char *EXPORT tvar_fusi_upmemb(void)
 #else
 /*
  * Return free extended-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1724.
  */
 char *tvar_fusi_upmemb(void)
 #endif
@@ -921,14 +891,12 @@ char *tvar_fusi_upmemb(void)
 /*
  * Return free conventional memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBB9.
  */
 char *EXPORT tvar_fusi_lowmem(void)
 #else
 /*
  * Return free conventional memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1749.
  */
 char *tvar_fusi_lowmem(void)
 #endif
@@ -949,14 +917,12 @@ char *tvar_fusi_lowmem(void)
 /*
  * Return free conventional-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBC9.
  */
 char *EXPORT tvar_fusi_lowmemb(void)
 #else
 /*
  * Return free conventional-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:176E.
  */
 char *tvar_fusi_lowmemb(void)
 #endif
@@ -977,14 +943,12 @@ char *tvar_fusi_lowmemb(void)
 /*
  * Return total available memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBD9.
  */
 char *EXPORT tvar_fusi_totmem(void)
 #else
 /*
  * Return total available memory in display units.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1793.
  */
 char *tvar_fusi_totmem(void)
 #endif
@@ -1007,14 +971,12 @@ char *tvar_fusi_totmem(void)
 /*
  * Return total available-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBE9.
  */
 char *EXPORT tvar_fusi_totmemb(void)
 #else
 /*
  * Return total available-memory bytes.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:17CA.
  */
 char *tvar_fusi_totmemb(void)
 #endif
@@ -1037,14 +999,12 @@ char *tvar_fusi_totmemb(void)
 /*
  * Return the host system load.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CBF9.
  */
 char *EXPORT tvar_fusi_sysload(void)
 #else
 /*
  * Return the host system load.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1801.
  */
 char *tvar_fusi_sysload(void)
 #endif
@@ -1059,14 +1019,12 @@ char *tvar_fusi_sysload(void)
 /*
  * Return the occupied channel count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CC0E.
  */
 char *EXPORT tvar_fusi_numchan(void)
 #else
 /*
  * Return the occupied channel count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:181F.
  */
 char *tvar_fusi_numchan(void)
 #endif
@@ -1096,14 +1054,12 @@ char *tvar_fusi_numchan(void)
 /*
  * Return the online user count visible to the caller.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CC3F.
  */
 char *EXPORT tvar_fusi_users(void)
 #else
 /*
  * Return the online user count visible to the caller.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1861.
  */
 char *tvar_fusi_users(void)
 #endif
@@ -1136,7 +1092,6 @@ char *tvar_fusi_users(void)
 /*
  * Return the permitted invisible-user count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CC96.
  */
 char *EXPORT tvar_fusi_invis(void)
 {
@@ -1162,7 +1117,6 @@ char *EXPORT tvar_fusi_invis(void)
 /*
  * Return the visible busy-user count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CCF1.
  */
 char *EXPORT tvar_fusi_busy(void)
 {
@@ -1186,14 +1140,12 @@ char *EXPORT tvar_fusi_busy(void)
 /*
  * Return the configured channel-group count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CD54.
  */
 char *EXPORT tvar_fusi_chngrps(void)
 #else
 /*
  * Return the permitted invisible-user count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:18E7.
  */
 char *tvar_fusi_invis(void)
 #endif
@@ -1226,14 +1178,12 @@ char *tvar_fusi_invis(void)
 /*
  * Return all credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CD7D.
  */
 char *EXPORT tvar_fusi_tcredevr(void)
 #else
 /*
  * Return the visible busy-user count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:196F.
  */
 char *tvar_fusi_busy(void)
 #endif
@@ -1259,7 +1209,6 @@ char *tvar_fusi_busy(void)
 /*
  * Return the configured channel-group count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1A0D.
  */
 char *tvar_fusi_chngrps(void)
 {
@@ -1278,7 +1227,6 @@ char *tvar_fusi_chngrps(void)
 /*
  * Return all credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1A3F.
  */
 char *tvar_fusi_tcredevr(void)
 {
@@ -1290,14 +1238,12 @@ char *tvar_fusi_tcredevr(void)
 /*
  * Return all credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CD9C.
  */
 char *EXPORT tvar_fusi_tcredtdy(void)
 #else
 /*
  * Return all credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1A6E.
  */
 char *tvar_fusi_tcredtdy(void)
 #endif
@@ -1312,14 +1258,12 @@ char *tvar_fusi_tcredtdy(void)
 /*
  * Return free credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CDCD.
  */
 char *EXPORT tvar_fusi_fcredevr(void)
 #else
 /*
  * Return free credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1AC8.
  */
 char *tvar_fusi_fcredevr(void)
 #endif
@@ -1334,14 +1278,12 @@ char *tvar_fusi_fcredevr(void)
 /*
  * Return free credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CDDF.
  */
 char *EXPORT tvar_fusi_fcredtdy(void)
 #else
 /*
  * Return free credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1AE7.
  */
 char *tvar_fusi_fcredtdy(void)
 #endif
@@ -1356,14 +1298,12 @@ char *tvar_fusi_fcredtdy(void)
 /*
  * Return paid credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CDFB.
  */
 char *EXPORT tvar_fusi_pcredevr(void)
 #else
 /*
  * Return paid credits ever posted.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1B1B.
  */
 char *tvar_fusi_pcredevr(void)
 #endif
@@ -1378,14 +1318,12 @@ char *tvar_fusi_pcredevr(void)
 /*
  * Return paid credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CE0D.
  */
 char *EXPORT tvar_fusi_pcredtdy(void)
 #else
 /*
  * Return paid credits posted since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1B3A.
  */
 char *tvar_fusi_pcredtdy(void)
 #endif
@@ -1400,14 +1338,12 @@ char *tvar_fusi_pcredtdy(void)
 /*
  * Return credits used since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CE29.
  */
 char *EXPORT tvar_fusi_ucredtdy(void)
 #else
 /*
  * Return credits used since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1B6E.
  */
 char *tvar_fusi_ucredtdy(void)
 #endif
@@ -1448,14 +1384,12 @@ char *tvar_fusi_ucredtdy(void)
 /*
  * Return rounded connect hours since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CE7B.
  */
 char *EXPORT tvar_fusi_hourstdy(void)
 #else
 /*
  * Return rounded connect hours since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1BE9.
  */
 char *tvar_fusi_hourstdy(void)
 #endif
@@ -1496,14 +1430,12 @@ char *tvar_fusi_hourstdy(void)
 /*
  * Return credits used per rounded connect hour.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CED5.
  */
 char *EXPORT tvar_fusi_crdperhr(void)
 #else
 /*
  * Return credits used per rounded connect hour.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1C77.
  */
 char *tvar_fusi_crdperhr(void)
 #endif
@@ -1552,14 +1484,12 @@ char *tvar_fusi_crdperhr(void)
 /*
  * Return calls since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CF7D.
  */
 char *EXPORT tvar_fusi_callstdy(void)
 #else
 /*
  * Return calls since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1D7D.
  */
 char *tvar_fusi_callstdy(void)
 #endif
@@ -1574,14 +1504,12 @@ char *tvar_fusi_callstdy(void)
 /*
  * Return new accounts since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CF99.
  */
 char *EXPORT tvar_fusi_newtdy(void)
 #else
 /*
  * Return new accounts since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1DB1.
  */
 char *tvar_fusi_newtdy(void)
 #endif
@@ -1596,14 +1524,12 @@ char *tvar_fusi_newtdy(void)
 /*
  * Return the saved monthly call count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CFB5.
  */
 char *EXPORT tvar_fusi_callsmnth(void)
 #else
 /*
  * Return the saved monthly call count.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1DDD.
  */
 char *tvar_fusi_callsmnth(void)
 #endif
@@ -1631,14 +1557,12 @@ char *tvar_fusi_callsmnth(void)
 /*
  * Return uploads since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CFD0.
  */
 char *EXPORT tvar_fusi_uptdy(void)
 #else
 /*
  * Return uploads since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1E28.
  */
 char *tvar_fusi_uptdy(void)
 #endif
@@ -1653,14 +1577,12 @@ char *tvar_fusi_uptdy(void)
 /*
  * Return downloads since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041CFEC.
  */
 char *EXPORT tvar_fusi_dltdy(void)
 #else
 /*
  * Return downloads since midnight.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1E5C.
  */
 char *tvar_fusi_dltdy(void)
 #endif
@@ -1675,14 +1597,12 @@ char *tvar_fusi_dltdy(void)
 /*
  * Return the host X.25 packet statistic.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D008.
  */
 char *EXPORT tvar_fusi_x25kps(void)
 #else
 /*
  * Return the host X.25 packet statistic.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1E90.
  */
 char *tvar_fusi_x25kps(void)
 #endif
@@ -1697,14 +1617,12 @@ char *tvar_fusi_x25kps(void)
 /*
  * Return the host X.25 byte statistic.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D01A.
  */
 char *EXPORT tvar_fusi_x25mbs(void)
 #else
 /*
  * Return the host X.25 byte statistic.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1EAF.
  */
 char *tvar_fusi_x25mbs(void)
 #endif
@@ -1719,14 +1637,12 @@ char *tvar_fusi_x25mbs(void)
 /*
  * Return the FU Globals handler position.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D02C.
  */
 char *EXPORT tvar_fusi_glohndlr(void)
 #else
 /*
  * Return the FU Globals handler position.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1ECE.
  */
 char *tvar_fusi_glohndlr(void)
 #endif
@@ -1752,14 +1668,12 @@ char *tvar_fusi_glohndlr(void)
 /*
  * Return the edition version text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D06D.
  */
 char *EXPORT tvar_fusi_vnum(void)
 #else
 /*
  * Return the edition version text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1F21.
  */
 char *tvar_fusi_vnum(void)
 #endif
@@ -1776,14 +1690,12 @@ char *tvar_fusi_vnum(void)
 /*
  * Return the last midnight-cleanup date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D073.
  */
 char *EXPORT tvar_fusi_lastmcu(void)
 #else
 /*
  * Return the last midnight-cleanup date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1F37.
  */
 char *tvar_fusi_lastmcu(void)
 #endif
@@ -1798,14 +1710,12 @@ char *tvar_fusi_lastmcu(void)
 /*
  * Return the active audit entry time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D087.
  */
 char *EXPORT tvar_at_time(void)
 #else
 /*
  * Return the active audit entry time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1F4F.
  */
 char *tvar_at_time(void)
 #endif
@@ -1818,7 +1728,6 @@ char *tvar_at_time(void)
 /*
  * Return the active audit entry date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D0B2.
  */
 char *EXPORT tvar_at_date(void)
 {
@@ -1829,7 +1738,6 @@ char *EXPORT tvar_at_date(void)
 /*
  * Return the active audit entry location.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D0E1.
  */
 char *EXPORT tvar_at_location(void)
 {
@@ -1840,7 +1748,6 @@ char *EXPORT tvar_at_location(void)
 /*
  * Return the active audit location with a shortened channel label.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D110.
  */
 char *EXPORT tvar_at_locshort(void)
 {
@@ -1865,14 +1772,12 @@ char *EXPORT tvar_at_locshort(void)
 /*
  * Return the first active audit text line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D171.
  */
 char *EXPORT tvar_at_line1(void)
 #else
 /*
  * Return the active audit entry date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1F93.
  */
 char *tvar_at_date(void)
 #endif
@@ -1892,14 +1797,12 @@ char *tvar_at_date(void)
 /*
  * Return the second active audit text line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D1A0.
  */
 char *EXPORT tvar_at_line2(void)
 #else
 /*
  * Return the active audit entry location.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:1FDA.
  */
 char *tvar_at_location(void)
 #endif
@@ -1919,14 +1822,12 @@ char *tvar_at_location(void)
 /*
  * Select the current channel record and return the file sender User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D1CF.
  */
 char *EXPORT tvar_fu_fromuser(void)
 #else
 /*
  * Return the active audit location with a shortened channel label.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2021.
  */
 char *tvar_at_locshort(void)
 #endif
@@ -1946,7 +1847,6 @@ char *tvar_at_locshort(void)
 /*
  * Return the first active audit text line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:20AA.
  */
 char *tvar_at_line1(void)
 {
@@ -1959,7 +1859,6 @@ char *tvar_at_line1(void)
 /*
  * Return the second active audit text line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:20F1.
  */
 char *tvar_at_line2(void)
 {
@@ -1972,7 +1871,6 @@ char *tvar_at_line2(void)
 /*
  * Select the current channel record and return the file sender User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2138.
  */
 char *tvar_fu_fromuser(void)
 {
@@ -1985,14 +1883,12 @@ char *tvar_fu_fromuser(void)
 /*
  * Read and format the current time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D1EC.
  */
 char *EXPORT tvar_fu_time(void)
 #else
 /*
  * Read and format the current time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:216F.
  */
 char *tvar_fu_time(void)
 #endif
@@ -2008,14 +1904,12 @@ char *tvar_fu_time(void)
 /*
  * Return the current weekday name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D203.
  */
 char *EXPORT tvar_fu_daytoday(void)
 #else
 /*
  * Return the current weekday name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2192.
  */
 char *tvar_fu_daytoday(void)
 #endif
@@ -2030,14 +1924,12 @@ char *tvar_fu_daytoday(void)
 /*
  * Read and format the current date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D213.
  */
 char *EXPORT tvar_fu_date(void)
 #else
 /*
  * Read and format the current date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:21A5.
  */
 char *tvar_fu_date(void)
 #endif
@@ -2053,14 +1945,12 @@ char *tvar_fu_date(void)
 /*
  * Copy the last command in lower case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D22A.
  */
 char *EXPORT tvar_fu_lastcmd(void)
 #else
 /*
  * Copy the last command in lower case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:21C8.
  */
 char *tvar_fu_lastcmd(void)
 #endif
@@ -2076,14 +1966,12 @@ char *tvar_fu_lastcmd(void)
 /*
  * Return the terminal attribute-reset sequence.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D251.
  */
 char *EXPORT tvar_fu_killansi(void)
 #else
 /*
  * Return the terminal attribute-reset sequence.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2211.
  */
 char *tvar_fu_killansi(void)
 #endif
@@ -2098,14 +1986,12 @@ char *tvar_fu_killansi(void)
 /*
  * Return the mean age of online users with a recorded age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D257.
  */
 char *EXPORT tvar_fu_avgage(void)
 #else
 /*
  * Return the mean age of online users with a recorded age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:221E.
  */
 char *tvar_fu_avgage(void)
 #endif
@@ -2164,14 +2050,12 @@ char *tvar_fu_avgage(void)
 /*
  * Return the mean age accumulated by the current user list.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D2B5.
  */
 char *EXPORT tvar_fu_avgage2(void)
 #else
 /*
  * Return the mean age accumulated by the current user list.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:229F.
  */
 char *tvar_fu_avgage2(void)
 #endif
@@ -2195,14 +2079,12 @@ char *tvar_fu_avgage2(void)
 /*
  * Return the current channel input/AFK text buffer.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D325.
  */
 char *EXPORT tvar_fu_lastline(void)
 #else
 /*
  * Return the current channel input/AFK text buffer.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:22FE.
  */
 char *tvar_fu_lastline(void)
 #endif
@@ -2217,14 +2099,12 @@ char *tvar_fu_lastline(void)
 /*
  * Return message text after the recipient in the saved input line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D330.
  */
 char *EXPORT tvar_fu_dmsgwhsp(void)
 #else
 /*
  * Return message text after the recipient in the saved input line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2317.
  */
 char *tvar_fu_dmsgwhsp(void)
 #endif
@@ -2296,14 +2176,12 @@ char *tvar_fu_dmsgwhsp(void)
 /*
  * Set the current host channel invisible and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3B1.
  */
 char *EXPORT tvar_fu_invisible(void)
 #else
 /*
  * Set the current host channel invisible and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:23D5.
  */
 char *tvar_fu_invisible(void)
 #endif
@@ -2319,14 +2197,12 @@ char *tvar_fu_invisible(void)
 /*
  * Set the current host channel visible and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3C4.
  */
 char *EXPORT tvar_fu_visible(void)
 #else
 /*
  * Set the current host channel visible and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:23F7.
  */
 char *tvar_fu_visible(void)
 #endif
@@ -2342,14 +2218,12 @@ char *tvar_fu_visible(void)
 /*
  * Toggle current host channel visibility and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3D7.
  */
 char *EXPORT tvar_fu_invtoggle(void)
 #else
 /*
  * Toggle current host channel visibility and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2419.
  */
 char *tvar_fu_invtoggle(void)
 #endif
@@ -2365,14 +2239,12 @@ char *tvar_fu_invtoggle(void)
 /*
  * Return the active global command name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3EA.
  */
 char *EXPORT tvar_fu_cmd(void)
 #else
 /*
  * Return the active global command name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:243B.
  */
 char *tvar_fu_cmd(void)
 #endif
@@ -2387,14 +2259,12 @@ char *tvar_fu_cmd(void)
 /*
  * Return alias 1 of global command 37.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3F0.
  */
 char *EXPORT tvar_fu_cmd37_1(void)
 #else
 /*
  * Return alias 1 of global command 37.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2449.
  */
 char *tvar_fu_cmd37_1(void)
 #endif
@@ -2411,14 +2281,12 @@ char *tvar_fu_cmd37_1(void)
 /*
  * Return alias 2 of global command 37.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D3FB.
  */
 char *EXPORT tvar_fu_cmd37_2(void)
 #else
 /*
  * Return alias 2 of global command 37.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2462.
  */
 char *tvar_fu_cmd37_2(void)
 #endif
@@ -2435,14 +2303,12 @@ char *tvar_fu_cmd37_2(void)
 /*
  * Return alias 1 of global command 38.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D406.
  */
 char *EXPORT tvar_fu_cmd38_1(void)
 #else
 /*
  * Return alias 1 of global command 38.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:247B.
  */
 char *tvar_fu_cmd38_1(void)
 #endif
@@ -2459,14 +2325,12 @@ char *tvar_fu_cmd38_1(void)
 /*
  * Return alias 2 of global command 38.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D411.
  */
 char *EXPORT tvar_fu_cmd38_2(void)
 #else
 /*
  * Return alias 2 of global command 38.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2494.
  */
 char *tvar_fu_cmd38_2(void)
 #endif
@@ -2483,14 +2347,12 @@ char *tvar_fu_cmd38_2(void)
 /*
  * Return alias 1 of global command 60.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D41C.
  */
 char *EXPORT tvar_fu_cmd60_1(void)
 #else
 /*
  * Return alias 1 of global command 60.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:24AD.
  */
 char *tvar_fu_cmd60_1(void)
 #endif
@@ -2507,14 +2369,12 @@ char *tvar_fu_cmd60_1(void)
 /*
  * Return alias 2 of global command 60.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D427.
  */
 char *EXPORT tvar_fu_cmd60_2(void)
 #else
 /*
  * Return alias 2 of global command 60.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:24C6.
  */
 char *tvar_fu_cmd60_2(void)
 #endif
@@ -2531,14 +2391,12 @@ char *tvar_fu_cmd60_2(void)
 /*
  * Return alias 1 of global command 62.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D432.
  */
 char *EXPORT tvar_fu_cmd62_1(void)
 #else
 /*
  * Return alias 1 of global command 62.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:24DF.
  */
 char *tvar_fu_cmd62_1(void)
 #endif
@@ -2555,14 +2413,12 @@ char *tvar_fu_cmd62_1(void)
 /*
  * Return alias 2 of global command 62.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D43D.
  */
 char *EXPORT tvar_fu_cmd62_2(void)
 #else
 /*
  * Return alias 2 of global command 62.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:24F8.
  */
 char *tvar_fu_cmd62_2(void)
 #endif
@@ -2579,14 +2435,12 @@ char *tvar_fu_cmd62_2(void)
 /*
  * Return alias 1 of global command 99.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D448.
  */
 char *EXPORT tvar_fu_cmd99_1(void)
 #else
 /*
  * Return alias 1 of global command 99.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2511.
  */
 char *tvar_fu_cmd99_1(void)
 #endif
@@ -2603,14 +2457,12 @@ char *tvar_fu_cmd99_1(void)
 /*
  * Return alias 2 of global command 99.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D453.
  */
 char *EXPORT tvar_fu_cmd99_2(void)
 #else
 /*
  * Return alias 2 of global command 99.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:252A.
  */
 char *tvar_fu_cmd99_2(void)
 #endif
@@ -2627,14 +2479,12 @@ char *tvar_fu_cmd99_2(void)
 /*
  * Return alias 1 of global command 107.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D45E.
  */
 char *EXPORT tvar_fu_cmd107_1(void)
 #else
 /*
  * Return alias 1 of global command 107.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2543.
  */
 char *tvar_fu_cmd107_1(void)
 #endif
@@ -2651,14 +2501,12 @@ char *tvar_fu_cmd107_1(void)
 /*
  * Return alias 2 of global command 107.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D469.
  */
 char *EXPORT tvar_fu_cmd107_2(void)
 #else
 /*
  * Return alias 2 of global command 107.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:255C.
  */
 char *tvar_fu_cmd107_2(void)
 #endif
@@ -2675,14 +2523,12 @@ char *tvar_fu_cmd107_2(void)
 /*
  * Stop any active display, mark the current user paused and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D474.
  */
 char *EXPORT tvar_pause_fu(void)
 #else
 /*
  * Stop any active display, mark the current user paused and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2575.
  */
 char *tvar_pause_fu(void)
 #endif
@@ -2719,14 +2565,12 @@ char *tvar_pause_fu(void)
 /*
  * Clear the current user pause and its counter; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D5B4.
  */
 char *EXPORT tvar_unpause_fu(void)
 #else
 /*
  * Clear the current user pause and its counter; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2782.
  */
 char *tvar_unpause_fu(void)
 #endif
@@ -2748,14 +2592,12 @@ char *tvar_unpause_fu(void)
 /*
  * Clear the other user pause while preserving the selected record; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D614.
  */
 char *EXPORT tvar_unpause_fuo(void)
 #else
 /*
  * Clear the other user pause while preserving the selected record; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:280F.
  */
 char *tvar_unpause_fuo(void)
 #endif
@@ -2790,14 +2632,12 @@ char *tvar_unpause_fuo(void)
 /*
  * Schedule the current channel hangup and lock its input; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D681.
  */
 char *EXPORT tvar_fuu_seeya(void)
 #else
 /*
  * Schedule the current channel hangup and lock its input; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:28D0.
  */
 char *tvar_fuu_seeya(void)
 #endif
@@ -2819,14 +2659,12 @@ char *tvar_fuu_seeya(void)
 /*
  * Schedule the other channel hangup and lock its input; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D6F6.
  */
 char *EXPORT tvar_fuo_seeya(void)
 #else
 /*
  * Schedule the other channel hangup and lock its input; return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:296C.
  */
 char *tvar_fuo_seeya(void)
 #endif
@@ -2863,14 +2701,12 @@ char *tvar_fuo_seeya(void)
 /*
  * Select the other channel FU record and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D7A2.
  */
 char *EXPORT tvar_fuo_setfuo(void)
 #else
 /*
  * Select the other channel FU record and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2A68.
  */
 char *tvar_fuo_setfuo(void)
 #endif
@@ -2886,14 +2722,12 @@ char *tvar_fuo_setfuo(void)
 /*
  * Return the other user User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D7BA.
  */
 char *EXPORT tvar_fuo_uid(void)
 #else
 /*
  * Return the other user User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2A93.
  */
 char *tvar_fuo_uid(void)
 #endif
@@ -2908,14 +2742,12 @@ char *tvar_fuo_uid(void)
 /*
  * Return the other user nickname.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D7C2.
  */
 char *EXPORT tvar_fuo_nickname(void)
 #else
 /*
  * Return the other user nickname.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2AA9.
  */
 char *tvar_fuo_nickname(void)
 #endif
@@ -2935,14 +2767,12 @@ char *tvar_fuo_nickname(void)
 /*
  * Return the other user nickname with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D7E0.
  */
 char *EXPORT tvar_fuo_dullnick(void)
 #else
 /*
  * Return the other user nickname with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2AE3.
  */
 char *tvar_fuo_dullnick(void)
 #endif
@@ -2965,14 +2795,12 @@ char *tvar_fuo_dullnick(void)
 /*
  * Return the other user tag line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D81C.
  */
 char *EXPORT tvar_fuo_tagline(void)
 #else
 /*
  * Return the other user tag line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2B4E.
  */
 char *tvar_fuo_tagline(void)
 #endif
@@ -2992,14 +2820,12 @@ char *tvar_fuo_tagline(void)
 /*
  * Return the other user tag line with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D837.
  */
 char *EXPORT tvar_fuo_dulltag(void)
 #else
 /*
  * Return the other user tag line with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2B7F.
  */
 char *tvar_fuo_dulltag(void)
 #endif
@@ -3022,14 +2848,12 @@ char *tvar_fuo_dulltag(void)
 /*
  * Return the other user real name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D870.
  */
 char *EXPORT tvar_fuo_realname(void)
 #else
 /*
  * Return the other user real name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2BE1.
  */
 char *tvar_fuo_realname(void)
 #endif
@@ -3044,14 +2868,12 @@ char *tvar_fuo_realname(void)
 /*
  * Return the other user password subject to the configured display restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D87B.
  */
 char *EXPORT tvar_fuo_password(void)
 #else
 /*
  * Return the other user password subject to the configured display restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2BFA.
  */
 char *tvar_fuo_password(void)
 #endif
@@ -3069,14 +2891,12 @@ char *tvar_fuo_password(void)
 /*
  * Return the other user phone number.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D89B.
  */
 char *EXPORT tvar_fuo_phone(void)
 #else
 /*
  * Return the other user phone number.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2C32.
  */
 char *tvar_fuo_phone(void)
 #endif
@@ -3091,14 +2911,12 @@ char *tvar_fuo_phone(void)
 /*
  * Return the other user company/address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D8A8.
  */
 char *EXPORT tvar_fuo_company(void)
 #else
 /*
  * Return the other user company/address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2C4B.
  */
 char *tvar_fuo_company(void)
 #endif
@@ -3113,14 +2931,12 @@ char *tvar_fuo_company(void)
 /*
  * Return the other user second address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D8B3.
  */
 char *EXPORT tvar_fuo_address2(void)
 #else
 /*
  * Return the other user second address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2C64.
  */
 char *tvar_fuo_address2(void)
 #endif
@@ -3135,14 +2951,12 @@ char *tvar_fuo_address2(void)
 /*
  * Return the other user third address line with the configured postal-code restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D8BE.
  */
 char *EXPORT tvar_fuo_address3(void)
 #else
 /*
  * Return the other user third address line with the configured postal-code restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2C7D.
  */
 char *tvar_fuo_address3(void)
 #endif
@@ -3160,14 +2974,12 @@ char *tvar_fuo_address3(void)
 /*
  * Return the other user city/state portion of the address.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D8E7.
  */
 char *EXPORT tvar_fuo_citystate(void)
 #else
 /*
  * Return the other user city/state portion of the address.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2CBB.
  */
 char *tvar_fuo_citystate(void)
 #endif
@@ -3191,14 +3003,12 @@ char *tvar_fuo_citystate(void)
 /*
  * Return the other user fourth address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D925.
  */
 char *EXPORT tvar_fuo_address4(void)
 #else
 /*
  * Return the other user fourth address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2D3C.
  */
 char *tvar_fuo_address4(void)
 #endif
@@ -3213,14 +3023,12 @@ char *tvar_fuo_address4(void)
 /*
  * Return the other user class name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D932.
  */
 char *EXPORT tvar_fuo_class(void)
 #else
 /*
  * Return the other user class name.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2D55.
  */
 char *tvar_fuo_class(void)
 #endif
@@ -3235,14 +3043,12 @@ char *tvar_fuo_class(void)
 /*
  * Return the other user class name in display case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D93F.
  */
 char *EXPORT tvar_fuo_classy(void)
 #else
 /*
  * Return the other user class name in display case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2D6E.
  */
 char *tvar_fuo_classy(void)
 #endif
@@ -3259,14 +3065,12 @@ char *tvar_fuo_classy(void)
 /*
  * Return the other user remaining subscription days.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D971.
  */
 char *EXPORT tvar_fuo_daysleft(void)
 #else
 /*
  * Return the other user remaining subscription days.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2DC7.
  */
 char *tvar_fuo_daysleft(void)
 #endif
@@ -3298,14 +3102,12 @@ char *tvar_fuo_daysleft(void)
 /*
  * Return the other user birthday-derived age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041D9BF.
  */
 char *EXPORT tvar_fuo_age(void)
 #else
 /*
  * Return the other user birthday-derived age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2E35.
  */
 char *tvar_fuo_age(void)
 #endif
@@ -3334,14 +3136,12 @@ char *tvar_fuo_age(void)
 /*
  * Return the other user birthday.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DA39.
  */
 char *EXPORT tvar_fuo_dob(void)
 #else
 /*
  * Return the other user birthday.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2EDA.
  */
 char *tvar_fuo_dob(void)
 #endif
@@ -3356,14 +3156,12 @@ char *tvar_fuo_dob(void)
 /*
  * Return the other user sex description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DA46.
  */
 char *EXPORT tvar_fuo_sex(void)
 #else
 /*
  * Return the other user sex description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2EF3.
  */
 char *tvar_fuo_sex(void)
 #endif
@@ -3386,14 +3184,12 @@ char *tvar_fuo_sex(void)
 /*
  * Return the other user last-used time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DA7B.
  */
 char *EXPORT tvar_fuo_lasttime(void)
 #else
 /*
  * Return the other user last-used time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2F32.
  */
 char *tvar_fuo_lasttime(void)
 #endif
@@ -3408,14 +3204,12 @@ char *tvar_fuo_lasttime(void)
 /*
  * Return the other user last-used date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DA8C.
  */
 char *EXPORT tvar_fuo_lastdate(void)
 #else
 /*
  * Return the other user last-used date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2F4E.
  */
 char *tvar_fuo_lastdate(void)
 #endif
@@ -3430,14 +3224,12 @@ char *tvar_fuo_lastdate(void)
 /*
  * Return the other user account creation date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DAA2.
  */
 char *EXPORT tvar_fuo_credate(void)
 #else
 /*
  * Return the other user account creation date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2F6B.
  */
 char *tvar_fuo_credate(void)
 #endif
@@ -3452,14 +3244,12 @@ char *tvar_fuo_credate(void)
 /*
  * Return the other user terminal system type.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DAB8.
  */
 char *EXPORT tvar_fuo_systype(void)
 #else
 /*
  * Return the other user terminal system type.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2F88.
  */
 char *tvar_fuo_systype(void)
 #endif
@@ -3474,14 +3264,12 @@ char *tvar_fuo_systype(void)
 /*
  * Return the other user credit balance.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DAD0.
  */
 char *EXPORT tvar_fuo_credits(void)
 #else
 /*
  * Return the other user credit balance.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:2FB5.
  */
 char *tvar_fuo_credits(void)
 #endif
@@ -3501,14 +3289,12 @@ char *tvar_fuo_credits(void)
 /*
  * Return the other user location and AFK description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DB12.
  */
 char *EXPORT tvar_fuo_location(void)
 #else
 /*
  * Return the other user location and AFK description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3017.
  */
 char *tvar_fuo_location(void)
 #endif
@@ -3542,14 +3328,12 @@ char *tvar_fuo_location(void)
 /*
  * Return the other user channel number in hexadecimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DB7B.
  */
 char *EXPORT tvar_fuo_chanhex(void)
 #else
 /*
  * Return the other user channel number in hexadecimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:30A8.
  */
 char *tvar_fuo_chanhex(void)
 #endif
@@ -3564,14 +3348,12 @@ char *tvar_fuo_chanhex(void)
 /*
  * Return the other user channel number in decimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DBA2.
  */
 char *EXPORT tvar_fuo_chandec(void)
 #else
 /*
  * Return the other user channel number in decimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:30E0.
  */
 char *tvar_fuo_chandec(void)
 #endif
@@ -3586,14 +3368,12 @@ char *tvar_fuo_chandec(void)
 /*
  * Return the other user compact status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DBC9.
  */
 char *EXPORT tvar_fuo_flags(void)
 #else
 /*
  * Return the other user compact status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3118.
  */
 char *tvar_fuo_flags(void)
 #endif
@@ -3716,14 +3496,12 @@ char *tvar_fuo_flags(void)
 /*
  * Return the other user expanded status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DCBE.
  */
 char *EXPORT tvar_fuo_longflags(void)
 #else
 /*
  * Return the other user expanded status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3288.
  */
 char *tvar_fuo_longflags(void)
 #endif
@@ -3767,14 +3545,12 @@ char *tvar_fuo_longflags(void)
 /*
  * Return the other user line speed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DDC1.
  */
 char *EXPORT tvar_fuo_baud(void)
 #else
 /*
  * Return the other user line speed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:33FF.
  */
 char *tvar_fuo_baud(void)
 #endif
@@ -3791,14 +3567,12 @@ char *tvar_fuo_baud(void)
 /*
  * Return the other user minutes used this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DDC7.
  */
 char *EXPORT tvar_fuo_time4call(void)
 #else
 /*
  * Return the other user minutes used this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3421.
  */
 char *tvar_fuo_time4call(void)
 #endif
@@ -3815,14 +3589,12 @@ char *tvar_fuo_time4call(void)
 /*
  * Return the other user minutes used today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DDF3.
  */
 char *EXPORT tvar_fuo_time2day(void)
 #else
 /*
  * Return the other user minutes used today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:345B.
  */
 char *tvar_fuo_time2day(void)
 #endif
@@ -3839,14 +3611,12 @@ char *tvar_fuo_time2day(void)
 /*
  * Return the other user minutes remaining this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DE13.
  */
 char *EXPORT tvar_fuo_tleft4call(void)
 #else
 /*
  * Return the other user minutes remaining this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3492.
  */
 char *tvar_fuo_tleft4call(void)
 #endif
@@ -3873,14 +3643,12 @@ char *tvar_fuo_tleft4call(void)
 /*
  * Return the other user minutes remaining today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DEAA.
  */
 char *EXPORT tvar_fuo_tleft2day(void)
 #else
 /*
  * Return the other user minutes remaining today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3570.
  */
 char *tvar_fuo_tleft2day(void)
 #endif
@@ -3902,14 +3670,12 @@ char *tvar_fuo_tleft2day(void)
 /*
  * Return the other user FU Globals suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DEF4.
  */
 char *EXPORT tvar_fuo_fususp(void)
 #else
 /*
  * Return the other user FU Globals suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:35E7.
  */
 char *tvar_fuo_fususp(void)
 #endif
@@ -3933,14 +3699,12 @@ char *tvar_fuo_fususp(void)
 /*
  * Return the other user persistent master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DF48.
  */
 char *EXPORT tvar_fuo_haspmkey(void)
 #else
 /*
  * Return the other user persistent master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3653.
  */
 char *tvar_fuo_haspmkey(void)
 #endif
@@ -3960,14 +3724,12 @@ char *tvar_fuo_haspmkey(void)
 /*
  * Return the other user online master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DF65.
  */
 char *EXPORT tvar_fuo_hasomkey(void)
 #else
 /*
  * Return the other user online master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:368C.
  */
 char *tvar_fuo_hasomkey(void)
 #endif
@@ -3987,14 +3749,12 @@ char *tvar_fuo_hasomkey(void)
 /*
  * Return the other user account protection status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DF7E.
  */
 char *EXPORT tvar_fuo_protected(void)
 #else
 /*
  * Return the other user account protection status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:36C8.
  */
 char *tvar_fuo_protected(void)
 #endif
@@ -4014,14 +3774,12 @@ char *tvar_fuo_protected(void)
 /*
  * Return the other user host global-command suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DF9B.
  */
 char *EXPORT tvar_fuo_gcommsusp(void)
 #else
 /*
  * Return the other user host global-command suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3701.
  */
 char *tvar_fuo_gcommsusp(void)
 #endif
@@ -4041,14 +3799,12 @@ char *tvar_fuo_gcommsusp(void)
 /*
  * Return the other user account deletion tag.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DFB8.
  */
 char *EXPORT tvar_fuo_tag4kill(void)
 #else
 /*
  * Return the other user account deletion tag.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:373A.
  */
 char *tvar_fuo_tag4kill(void)
 #endif
@@ -4068,14 +3824,12 @@ char *tvar_fuo_tag4kill(void)
 /*
  * Return the other user last-paged User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DFD5.
  */
 char *EXPORT tvar_fuo_repageid(void)
 #else
 /*
  * Return the other user last-paged User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3773.
  */
 char *tvar_fuo_repageid(void)
 #endif
@@ -4095,14 +3849,12 @@ char *tvar_fuo_repageid(void)
 /*
  * Return the other user AFK indicator.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041DFF5.
  */
 char *EXPORT tvar_fuo_afk(void)
 #else
 /*
  * Return the other user AFK indicator.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:37A5.
  */
 char *tvar_fuo_afk(void)
 #endif
@@ -4122,14 +3874,12 @@ char *tvar_fuo_afk(void)
 /*
  * Select the current channel FU record and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E010.
  */
 char *EXPORT tvar_fuu_setfuu(void)
 #else
 /*
  * Select the current channel FU record and return empty text.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:37D1.
  */
 char *tvar_fuu_setfuu(void)
 #endif
@@ -4145,14 +3895,12 @@ char *tvar_fuu_setfuu(void)
 /*
  * Return the current user nickname.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E028.
  */
 char *EXPORT tvar_fuu_nickname(void)
 #else
 /*
  * Return the current user nickname.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:37FC.
  */
 char *tvar_fuu_nickname(void)
 #endif
@@ -4167,14 +3915,12 @@ char *tvar_fuu_nickname(void)
 /*
  * Return the current user nickname with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E031.
  */
 char *EXPORT tvar_fuu_dullnick(void)
 #else
 /*
  * Return the current user nickname with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3815.
  */
 char *tvar_fuu_dullnick(void)
 #endif
@@ -4190,14 +3936,12 @@ char *tvar_fuu_dullnick(void)
 /*
  * Return the current user tag line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E057.
  */
 char *EXPORT tvar_fuu_tagline(void)
 #else
 /*
  * Return the current user tag line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:385F.
  */
 char *tvar_fuu_tagline(void)
 #endif
@@ -4212,14 +3956,12 @@ char *tvar_fuu_tagline(void)
 /*
  * Return the current user tag line with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E060.
  */
 char *EXPORT tvar_fuu_dulltag(void)
 #else
 /*
  * Return the current user tag line with terminal escapes removed.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3878.
  */
 char *tvar_fuu_dulltag(void)
 #endif
@@ -4235,14 +3977,12 @@ char *tvar_fuu_dulltag(void)
 /*
  * Return the current user password subject to the configured display restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E086.
  */
 char *EXPORT tvar_fuu_password(void)
 #else
 /*
  * Return the current user password subject to the configured display restriction.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:38C2.
  */
 char *tvar_fuu_password(void)
 #endif
@@ -4260,14 +4000,12 @@ char *tvar_fuu_password(void)
 /*
  * Return the current user city/state portion of the address.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E0A6.
  */
 char *EXPORT tvar_fuu_citystate(void)
 #else
 /*
  * Return the current user city/state portion of the address.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:38FA.
  */
 char *tvar_fuu_citystate(void)
 #endif
@@ -4291,14 +4029,12 @@ char *tvar_fuu_citystate(void)
 /*
  * Return the current user fourth address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E0E4.
  */
 char *EXPORT tvar_fuu_address4(void)
 #else
 /*
  * Return the current user fourth address line.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:397B.
  */
 char *tvar_fuu_address4(void)
 #endif
@@ -4313,14 +4049,12 @@ char *tvar_fuu_address4(void)
 /*
  * Return the current user class name in display case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E0F1.
  */
 char *EXPORT tvar_fuu_classy(void)
 #else
 /*
  * Return the current user class name in display case.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3994.
  */
 char *tvar_fuu_classy(void)
 #endif
@@ -4336,14 +4070,12 @@ char *tvar_fuu_classy(void)
 /*
  * Return the current user birthday-derived age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E106.
  */
 char *EXPORT tvar_fuu_age(void)
 #else
 /*
  * Return the current user birthday-derived age.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:39BC.
  */
 char *tvar_fuu_age(void)
 #endif
@@ -4358,14 +4090,12 @@ char *tvar_fuu_age(void)
 /*
  * Return the current user birthday.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E129.
  */
 char *EXPORT tvar_fuu_dob(void)
 #else
 /*
  * Return the current user birthday.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:39EA.
  */
 char *tvar_fuu_dob(void)
 #endif
@@ -4380,14 +4110,12 @@ char *tvar_fuu_dob(void)
 /*
  * Return the current user last-used time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E136.
  */
 char *EXPORT tvar_fuu_lasttime(void)
 #else
 /*
  * Return the current user last-used time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3A03.
  */
 char *tvar_fuu_lasttime(void)
 #endif
@@ -4402,14 +4130,12 @@ char *tvar_fuu_lasttime(void)
 /*
  * Return the current user location and AFK description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E147.
  */
 char *EXPORT tvar_fuu_location(void)
 #else
 /*
  * Return the current user location and AFK description.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3A1F.
  */
 char *tvar_fuu_location(void)
 #endif
@@ -4442,14 +4168,12 @@ char *tvar_fuu_location(void)
 /*
  * Return the current user channel number in hexadecimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E1A1.
  */
 char *EXPORT tvar_fuu_chanhex(void)
 #else
 /*
  * Return the current user channel number in hexadecimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3AB0.
  */
 char *tvar_fuu_chanhex(void)
 #endif
@@ -4464,14 +4188,12 @@ char *tvar_fuu_chanhex(void)
 /*
  * Return the current user channel number in decimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E1C8.
  */
 char *EXPORT tvar_fuu_chandec(void)
 #else
 /*
  * Return the current user channel number in decimal.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3AE8.
  */
 char *tvar_fuu_chandec(void)
 #endif
@@ -4486,14 +4208,12 @@ char *tvar_fuu_chandec(void)
 /*
  * Return the current user compact status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E1EF.
  */
 char *EXPORT tvar_fuu_flags(void)
 #else
 /*
  * Return the current user compact status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3B20.
  */
 char *tvar_fuu_flags(void)
 #endif
@@ -4616,14 +4336,12 @@ char *tvar_fuu_flags(void)
 /*
  * Return the current user expanded status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E2E4.
  */
 char *EXPORT tvar_fuu_longflags(void)
 #else
 /*
  * Return the current user expanded status flags.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3C90.
  */
 char *tvar_fuu_longflags(void)
 #endif
@@ -4667,14 +4385,12 @@ char *tvar_fuu_longflags(void)
 /*
  * Return the current user minutes remaining this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E3E7.
  */
 char *EXPORT tvar_fuu_tleft4call(void)
 #else
 /*
  * Return the current user minutes remaining this call.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3E07.
  */
 char *tvar_fuu_tleft4call(void)
 #endif
@@ -4701,14 +4417,12 @@ char *tvar_fuu_tleft4call(void)
 /*
  * Return the current user minutes remaining today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E47E.
  */
 char *EXPORT tvar_fuu_tleft2day(void)
 #else
 /*
  * Return the current user minutes remaining today.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3EE5.
  */
 char *tvar_fuu_tleft2day(void)
 #endif
@@ -4730,14 +4444,12 @@ char *tvar_fuu_tleft2day(void)
 /*
  * Return the current user FU Globals suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E4C8.
  */
 char *EXPORT tvar_fuu_fususp(void)
 #else
 /*
  * Return the current user FU Globals suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3F5C.
  */
 char *tvar_fuu_fususp(void)
 #endif
@@ -4761,14 +4473,12 @@ char *tvar_fuu_fususp(void)
 /*
  * Return the current user persistent master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E51C.
  */
 char *EXPORT tvar_fuu_haspmkey(void)
 #else
 /*
  * Return the current user persistent master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:3FC8.
  */
 char *tvar_fuu_haspmkey(void)
 #endif
@@ -4788,14 +4498,12 @@ char *tvar_fuu_haspmkey(void)
 /*
  * Return the current user online master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E539.
  */
 char *EXPORT tvar_fuu_hasomkey(void)
 #else
 /*
  * Return the current user online master-key status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4001.
  */
 char *tvar_fuu_hasomkey(void)
 #endif
@@ -4815,14 +4523,12 @@ char *tvar_fuu_hasomkey(void)
 /*
  * Return the current user account protection status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E552.
  */
 char *EXPORT tvar_fuu_protected(void)
 #else
 /*
  * Return the current user account protection status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:403D.
  */
 char *tvar_fuu_protected(void)
 #endif
@@ -4842,14 +4548,12 @@ char *tvar_fuu_protected(void)
 /*
  * Return the current user host global-command suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E56F.
  */
 char *EXPORT tvar_fuu_gcommsusp(void)
 #else
 /*
  * Return the current user host global-command suspension status.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4076.
  */
 char *tvar_fuu_gcommsusp(void)
 #endif
@@ -4869,14 +4573,12 @@ char *tvar_fuu_gcommsusp(void)
 /*
  * Return the current user account deletion tag.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E58C.
  */
 char *EXPORT tvar_fuu_tag4kill(void)
 #else
 /*
  * Return the current user account deletion tag.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:40AF.
  */
 char *tvar_fuu_tag4kill(void)
 #endif
@@ -4896,14 +4598,12 @@ char *tvar_fuu_tag4kill(void)
 /*
  * Return the current user last-paged User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E5A9.
  */
 char *EXPORT tvar_fuu_repageid(void)
 #else
 /*
  * Return the current user last-paged User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:40E8.
  */
 char *tvar_fuu_repageid(void)
 #endif
@@ -4923,14 +4623,12 @@ char *tvar_fuu_repageid(void)
 /*
  * Return the current user AFK indicator.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E5C9.
  */
 char *EXPORT tvar_fuu_afk(void)
 #else
 /*
  * Return the current user AFK indicator.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:411A.
  */
 char *tvar_fuu_afk(void)
 #endif
@@ -4950,14 +4648,12 @@ char *tvar_fuu_afk(void)
 /*
  * Return the other user key-selected color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E5E4.
  */
 char *EXPORT tvar_fuo_keycolor(void)
 #else
 /*
  * Return the other user key-selected color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4146.
  */
 char *tvar_fuo_keycolor(void)
 #endif
@@ -4972,14 +4668,12 @@ char *tvar_fuo_keycolor(void)
 /*
  * Return the current user key-selected color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E5F2.
  */
 char *EXPORT tvar_fuu_keycolor(void)
 #else
 /*
  * Return the current user key-selected color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:415D.
  */
 char *tvar_fuu_keycolor(void)
 #endif
@@ -4994,14 +4688,12 @@ char *tvar_fuu_keycolor(void)
 /*
  * Return the recent caller color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E600.
  */
 char *EXPORT tvar_fur_usercolor(void)
 #else
 /*
  * Return the recent caller color escape.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4174.
  */
 char *tvar_fur_usercolor(void)
 #endif
@@ -5018,14 +4710,12 @@ char *tvar_fur_usercolor(void)
 /*
  * Return the recent caller User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E60F.
  */
 char *EXPORT tvar_fur_uid(void)
 #else
 /*
  * Return the recent caller User-ID.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4193.
  */
 char *tvar_fur_uid(void)
 #endif
@@ -5042,14 +4732,12 @@ char *tvar_fur_uid(void)
 /*
  * Return the recent caller class.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E61E.
  */
 char *EXPORT tvar_fur_class(void)
 #else
 /*
  * Return the recent caller class.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:41B2.
  */
 char *tvar_fur_class(void)
 #endif
@@ -5066,14 +4754,12 @@ char *tvar_fur_class(void)
 /*
  * Return the recent caller logon time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E62D.
  */
 char *EXPORT tvar_fur_lon_time(void)
 #else
 /*
  * Return the recent caller logon time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:41D1.
  */
 char *tvar_fur_lon_time(void)
 #endif
@@ -5090,14 +4776,12 @@ char *tvar_fur_lon_time(void)
 /*
  * Return the recent caller logon date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E644.
  */
 char *EXPORT tvar_fur_lon_date(void)
 #else
 /*
  * Return the recent caller logon date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:41F2.
  */
 char *tvar_fur_lon_date(void)
 #endif
@@ -5114,14 +4798,12 @@ char *tvar_fur_lon_date(void)
 /*
  * Return the recent caller logoff time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E65B.
  */
 char *EXPORT tvar_fur_lof_time(void)
 #else
 /*
  * Return the recent caller logoff time.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4213.
  */
 char *tvar_fur_lof_time(void)
 #endif
@@ -5138,14 +4820,12 @@ char *tvar_fur_lof_time(void)
 /*
  * Return the recent caller logoff date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E672.
  */
 char *EXPORT tvar_fur_lof_date(void)
 #else
 /*
  * Return the recent caller logoff date.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4234.
  */
 char *tvar_fur_lof_date(void)
 #endif
@@ -5162,14 +4842,12 @@ char *tvar_fur_lof_date(void)
 /*
  * Return the recent caller elapsed call minutes, including the midnight wrap.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 0x0041E689.
  */
 char *EXPORT tvar_fur_mins_on(void)
 #else
 /*
  * Return the recent caller elapsed call minutes, including the midnight wrap.
  * No arguments; uses the text-variable channel context. Returned storage may be shared.
- * Original address: 06:4255.
  */
 char *tvar_fur_mins_on(void)
 #endif
@@ -5207,7 +4885,6 @@ char *tvar_fur_mins_on(void)
 /*
  * Keep the original disabled debug-log entry point.
  * Msg supplies the log text; val supplies the logged value.
- * Original address: 0x0041E72F.
  */
 void debug_log(char *msg, int val)
 {
@@ -5237,7 +4914,6 @@ void debug_log(char *msg, int val)
 
 /*
  * Retain this vendor helper unchanged.
- * Original address: 0x0041E76D.
  */
 short chkexp(void)
 {
@@ -5250,7 +4926,6 @@ short chkexp(void)
 
 /*
  * Retain this vendor helper unchanged.
- * Original address: 0x0041E78E.
  */
 int volser(char *drive)
 {
@@ -5321,7 +4996,6 @@ int volser(char *drive)
 /*
  * Append the supplied message to the configured audit text file.
  * Line1 supplies the first audit line; line2 supplies the second audit line.
- * Original address: 0x0041E8EA.
  */
 void append_audit_log(char *line1, char *line2)
 {

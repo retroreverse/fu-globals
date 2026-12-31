@@ -46,7 +46,6 @@ char audit_filename[13];
 /* (sic) The original buffer is smaller than the formatted audit path. */ /*
  * Pass the input on to all global command handlers.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418520.
  */
 #else
 #define SEED(n)   (seed[n] - 17)
@@ -62,7 +61,6 @@ char *saved_editor_screen;
 /*
  * Pass the input on to all global command handlers.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0000.
  */
 #endif
 void pass_global_input(void)
@@ -101,13 +99,11 @@ void pass_global_input(void)
 /*
  * Is a user in one of these modules?.
  * User_number selects the host channel; list supplies the module names.
- * Original address: 0x0041855F.
  */
 #else
 /*
  * Is a user in one of these modules?.
  * User_number selects the host channel; list supplies the module names.
- * Original address: 05:0053.
  */
 #endif
 char user_in_modules(int user_number, char (*list)[25])
@@ -142,14 +138,12 @@ char user_in_modules(int user_number, char (*list)[25])
 /*
  * Load users who got on without our logon handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x004185D9.
  */
 void EXPORT FUrtkick_LoadUsers(void)
 #else
 /*
  * Load users who got on without our logon handler.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0100.
  */
 void EXPORT furtkick_loadusers(void)
 #endif
@@ -264,14 +258,12 @@ void EXPORT furtkick_loadusers(void)
 /*
  * Save users who left without our hang-up handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418898.
  */
 void EXPORT FUrtkick_SaveUsers(void)
 #else
 /*
  * Save users who left without our hang-up handler.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0570.
  */
 void EXPORT furtkick_saveusers(void)
 #endif
@@ -317,14 +309,12 @@ void EXPORT furtkick_saveusers(void)
 /*
  * Keep our global command handler second in line.
  * No arguments; uses the host module/channel context.
- * Original address: 0x004188FF.
  */
 void EXPORT FUrtkick_globalcmd()
 #else
 /*
  * Keep our global command handler second in line.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0616.
  */
 void EXPORT furtkick_globalcmd(void)
 #endif
@@ -382,14 +372,12 @@ void EXPORT furtkick_globalcmd(void)
 /*
  * Tell users about FUgrams they could not be told of.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041899F.
  */
 void EXPORT FUrtkick_FUnotify(void)
 #else
 /*
  * Tell users about FUgrams they could not be told of.
  * No arguments; uses the host module/channel context.
- * Original address: 05:073D.
  */
 void EXPORT furtkick_funotify(void)
 #endif
@@ -479,14 +467,12 @@ void EXPORT furtkick_funotify(void)
 /*
  * Make users busy in auto-busy modules.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418B70.
  */
 void EXPORT FUrtkick_AutoBusy(void)
 #else
 /*
  * Make users busy in auto-busy modules.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0A63.
  */
 void EXPORT furtkick_autobusy(void)
 #endif
@@ -553,14 +539,12 @@ void EXPORT furtkick_autobusy(void)
 /*
  * Make users invisible in auto-invisible modules.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418C79.
  */
 void EXPORT FUrtkick_AutoInvis(void)
 #else
 /*
  * Make users invisible in auto-invisible modules.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0C19.
  */
 void EXPORT furtkick_autoinvis(void)
 #endif
@@ -634,14 +618,12 @@ void EXPORT furtkick_autoinvis(void)
 /*
  * Make idle users AFK.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418DC5.
  */
 void EXPORT FUrtkick_AutoAFK(void)
 #else
 /*
  * Make idle users AFK.
  * No arguments; uses the host module/channel context.
- * Original address: 05:0E0A.
  */
 void EXPORT furtkick_autoafk(void)
 #endif
@@ -734,14 +716,12 @@ void EXPORT furtkick_autoafk(void)
 /*
  * Count down pauses and hang-ups, tell who is unbusy.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00418F9B.
  */
 void EXPORT FUrtkick_UnbsyNtfy(void)
 #else
 /*
  * Count down pauses and hang-ups, tell who is unbusy.
  * No arguments; uses the host module/channel context.
- * Original address: 05:1132.
  */
 void EXPORT furtkick_unbsyntfy(void)
 #endif
@@ -886,14 +866,12 @@ void EXPORT furtkick_unbsyntfy(void)
 /*
  * Beep the console as a sign of life.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00419218.
  */
 void EXPORT FUrtkick_HeartMon(void)
 #else
 /*
  * Beep the console as a sign of life.
  * No arguments; uses the host module/channel context.
- * Original address: 05:14F1.
  */
 void EXPORT furtkick_heartmon(void)
 #endif
@@ -924,13 +902,11 @@ void EXPORT furtkick_heartmon(void)
 /*
  * Task: who's-on lists and recent callers.
  * Taskid identifies the cyclic task.
- * Original address: 0x00419268.
  */
 #else
 /*
  * Task: who's-on lists and recent callers.
  * Taskid identifies the cyclic task.
- * Original address: 05:157A.
  */
 #endif
 void cycle_user_lists(int taskid)
@@ -1307,13 +1283,11 @@ void cycle_user_lists(int taskid)
 /*
  * Task: file, picture and directory displays.
  * Taskid identifies the cyclic task.
- * Original address: 0x00419A26.
  */
 #else
 /*
  * Task: file, picture and directory displays.
  * Taskid identifies the cyclic task.
- * Original address: 05:1F9F.
  */
 #endif
 void cycle_file_displays(int taskid)
@@ -1594,13 +1568,11 @@ void cycle_file_displays(int taskid)
 /*
  * Task: background file copies.
  * Taskid identifies the cyclic task.
- * Original address: 0x00419EC4.
  */
 #else
 /*
  * Task: background file copies.
  * Taskid identifies the cyclic task.
- * Original address: 05:2621.
  */
 #endif
 void cycle_file_copies(int taskid)
@@ -1817,13 +1789,11 @@ void cycle_file_copies(int taskid)
 /*
  * Logon and logoff message command.
  * Txt supplies the message text; is_logoff selects logon or logoff text.
- * Original address: 0x0041A242.
  */
 #else
 /*
  * Logon and logoff message command.
  * Txt supplies the message text; is_logoff selects logon or logoff text.
- * Original address: 05:2B3E.
  */
 #endif
 void set_logon_message(char *txt, char is_logoff)
@@ -1919,7 +1889,6 @@ void set_logon_message(char *txt, char is_logoff)
  * Tell others that a user logs on or off.
  * Ptr points to the user record; message_number selects the message/screen; online restricts
  * matches to online users.
- * Original address: 0x0041A4ED.
  */
 void notify_logon_logoff(struct fu_user *ptr, int message_number, char online)
 #else
@@ -1927,7 +1896,6 @@ void notify_logon_logoff(struct fu_user *ptr, int message_number, char online)
  * Tell others that a user logs on or off.
  * Ptr points to the user record; message_number selects the message/screen; invis controls
  * invisible-user notices.
- * Original address: 05:2F04.
  */
 void notify_logon_logoff(struct fu_user *ptr, int message_number, char invis)
 #endif
@@ -2071,14 +2039,12 @@ void notify_logon_logoff(struct fu_user *ptr, int message_number, char invis)
 /*
  * Post days to a user: 1=ok, 2=none left, 3=unlimited class.
  * Uid identifies the user; days supplies the day count or transfer mode.
- * Original address: 0x0041A743.
  */
 char post_account_days(char *uid, int days)
 #else
 /*
  * Post days to a user: 1=ok, 2=none left, 3=unlimited class.
  * Userid identifies the user; days supplies the day count or transfer mode.
- * Original address: 05:3316.
  */
 char post_account_days(char *userid, int days)
 #endif
@@ -2117,7 +2083,6 @@ char post_account_days(char *userid, int days)
  * Check a transfer and its surcharge: 4=pay, 3=exempt, 2=free.
  * Acc points to the account; amt supplies the amount; days supplies the day count or transfer
  * mode.
- * Original address: 0x0041A800.
  */
 char check_transfer(struct usracc *acc, int amt, int days)
 {
@@ -2170,7 +2135,6 @@ char check_transfer(struct usracc *acc, int amt, int days)
  * Check a transfer and its surcharge: 4=pay, 3=exempt, 2=free.
  * Acc points to the account; amt supplies the amount; days supplies the day count or transfer
  * mode.
- * Original address: 05:3420.
  */
 char check_transfer(struct usracc *acc, long amt, int days)
 {
@@ -2384,14 +2348,12 @@ char check_transfer(struct usracc *acc, long amt, int days)
 /*
  * Charge a surcharge.
  * Uid identifies the user; days supplies the day count or transfer mode.
- * Original address: 0x0041AB12.
  */
 void charge_surcharge(char *uid, char days)
 #else
 /*
  * Charge a surcharge.
  * Userid identifies the user; isdays selects the surcharge unit.
- * Original address: 05:380E.
  */
 void charge_surcharge(char *userid, char isdays)
 #endif
@@ -2459,14 +2421,12 @@ void charge_surcharge(char *userid, char isdays)
 /*
  * Give a surcharge back.
  * Uid identifies the user; amt supplies the amount.
- * Original address: 0x0041AC50.
  */
 void refund_surcharge(char *uid, char amt)
 #else
 /*
  * Give a surcharge back.
  * Userid identifies the user; isdays selects the surcharge unit.
- * Original address: 05:3971.
  */
 void refund_surcharge(char *userid, char isdays)
 #endif
@@ -2535,7 +2495,6 @@ void refund_surcharge(char *userid, char isdays)
  * Transfer credits.
  * From identifies the sender/source; to identifies the recipient/destination; amt supplies the
  * amount.
- * Original address: 0x0041AD4F.
  */
 char transfer_credits(char *from, char *to, int amt)
 #else
@@ -2543,7 +2502,6 @@ char transfer_credits(char *from, char *to, int amt)
  * Transfer credits.
  * From identifies the sender/source; to identifies the recipient/destination; amt supplies the
  * amount.
- * Original address: 05:3AA4.
  */
 char transfer_credits(char *from, char *to, long amt)
 #endif
@@ -2683,14 +2641,12 @@ char transfer_credits(char *from, char *to, long amt)
  * Transfer days.
  * From identifies the sender/source; to identifies the recipient/destination; amt supplies the
  * amount.
- * Original address: 0x0041B016.
  */
 #else
 /*
  * Transfer days.
  * From identifies the sender/source; to identifies the recipient/destination; amt supplies the
  * amount.
- * Original address: 05:3E3E.
  */
 #endif
 char transfer_days(char *from, char *to, int amt)
@@ -2837,7 +2793,6 @@ char transfer_days(char *from, char *to, int amt)
 /*
  * Query channel status and mark loaded users active when input is pending.
  * User_number selects the host channel.
- * Original address: 0x0041B2A5.
  */
 int track_channel_activity(int user_number)
 #else
@@ -2845,7 +2800,6 @@ int track_channel_activity(int user_number)
  * Prepare a jump that patches over a host routine.
  * Thk receives the host hook descriptor; from identifies the sender/source; to identifies the
  * recipient/destination; desc supplies the description.
- * Original address: 05:4122.
  */
 int EXPORT fu_thunk_setup(struct fu_host_thunk *thk, void *from, void *to, char *desc)
 {
@@ -2873,7 +2827,6 @@ int EXPORT fu_thunk_setup(struct fu_host_thunk *thk, void *from, void *to, char 
 /*
  * Query channel status and mark loaded users active when input is pending.
  * Chan selects the host channel.
- * Original address: 05:41D4.
  */
 int track_channel_activity(int chan)
 #endif
@@ -2921,14 +2874,12 @@ int track_channel_activity(int chan)
 /*
  * Create the audit trail directory and file name.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041B2F1.
  */
 #else
 /*
  * Replaces shocst(): copies our audit trail entries to a file.
  * Summry supplies the audit summary; detail supplies the audit detail; p1 supplies audit
  * argument 1; p2 supplies audit argument 2; p3 supplies audit argument 3.
- * Original address: 05:4338.
  */
 void capture_audit_entry(char *summry, char *detail, char *p1, char *p2, char *p3)
 {
@@ -2980,7 +2931,6 @@ char *p3;
 /*
  * Create the audit trail directory and file name.
  * No arguments; uses the host module/channel context.
- * Original address: 05:45CF.
  */
 #endif
 void set_audit_filename(void)
@@ -3010,7 +2960,6 @@ void set_audit_filename(void)
 /*
  * Return free bytes on the requested drive.
  * Drive selects the DOS drive.
- * Original address: 0x0041B358.
  */
 int free_disk_bytes(unsigned drive)
 {
@@ -3023,7 +2972,6 @@ int free_disk_bytes(unsigned drive)
 /*
  * Return the host file timestamp using the original call convention.
  * Fd is retained for call compatibility.
- * Original address: 0x0041B37A.
  */
 long file_timestamp(int fd)
 {
@@ -3036,13 +2984,11 @@ long file_timestamp(int fd)
 /*
  * Inject a command into another user's input.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041B38A.
  */
 #else
 /*
  * Inject a command into another user's input.
  * No arguments; uses the host module/channel context.
- * Original address: 05:466A.
  */
 #endif
 void inject_command(void)
@@ -3143,14 +3089,12 @@ void inject_command(void)
 /*
  * Prepare to delete an account in real time.
  * Uid identifies the user.
- * Original address: 0x0041B50F.
  */
 int prepare_account_delete(char *uid)
 #else
 /*
  * Relog a user.
  * User_number selects the host channel.
- * Original address: 05:4814.
  */
 void relog_user(int user_number)
 #endif
@@ -3207,7 +3151,6 @@ void relog_user(int user_number)
 /*
  * Delete an account in real time.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0041B652.
  */
 void delete_account_now(void)
 {
@@ -3255,13 +3198,11 @@ void delete_account_now(void)
 /*
  * Hang up a user.
  * User_number selects the host channel.
- * Original address: 0x0041B7DE.
  */
 #else
 /*
  * Hang up a user.
  * User_number selects the host channel.
- * Original address: 05:48C1.
  */
 #endif
 void hangup_user(int user_number)
@@ -3284,14 +3225,12 @@ void hangup_user(int user_number)
 #ifdef GCWINNT
 /*
  * Retain this vendor routine unchanged.
- * Original address: 0x0041B821.
  */
 char chkact(char *code)
 #else
 /*
  * Prepare to delete an account in real time.
  * Userid identifies the user.
- * Original address: 05:491C.
  */
 int prepare_account_delete(char *userid)
 #endif
@@ -3357,7 +3296,6 @@ int prepare_account_delete(char *userid)
 /*
  * Delete an account in real time.
  * No arguments; uses the host module/channel context.
- * Original address: 05:4ABC.
  */
 void delete_account_now(void)
 {
@@ -3401,7 +3339,6 @@ void delete_account_now(void)
 
 /*
  * Retain this vendor routine unchanged.
- * Original address: 05:4CBD.
  */
 char chkact(char *regno, char *code)
 {

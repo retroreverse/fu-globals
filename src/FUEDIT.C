@@ -398,14 +398,12 @@ char edited_logoff_message[75];
 /*
  * Range check a numeric FSD answer.
  * Lo sets the lower bound; hi sets the upper bound; answer is the submitted text.
- * Original address: 0x00410624.
  */
 char validate_number_range(int lo, int hi, char *answer)
 #else
 /*
  * Range check a numeric FSD answer.
  * Lo sets the lower bound; hi sets the upper bound; answer is the submitted text.
- * Original address: 03:0000.
  */
 char validate_number_range(long lo, long hi, char *answer)
 #endif
@@ -433,13 +431,11 @@ char validate_number_range(long lo, long hi, char *answer)
 /*
  * Edit a command.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00410670.
  */
 #else
 /*
  * Edit a command.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:007B.
  */
 #endif
 void edit_command(int message_number, int answer_mode)
@@ -479,13 +475,11 @@ void edit_command(int message_number, int answer_mode)
 /*
  * Validate one answer in the command editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x0041079D.
  */
 #else
 /*
  * Validate one answer in the command editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:0252.
  */
 #endif
 int validate_command(int field_number, char *answer)
@@ -500,14 +494,12 @@ int validate_command(int field_number, char *answer)
 /*
  * Finish the command editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004107B0.
  */
 void finish_command(short save)
 #else
 /*
  * Finish the command editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:026F.
  */
 void finish_command(int save)
 #endif
@@ -605,13 +597,11 @@ void finish_command(int save)
 /*
  * Edit colors by key.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00410A64.
  */
 #else
 /*
  * Edit colors by key.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:06F1.
  */
 #endif
 void edit_key_colors(int message_number, int answer_mode)
@@ -647,13 +637,11 @@ void edit_key_colors(int message_number, int answer_mode)
 /*
  * Validate one answer in the key colors editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00410C46.
  */
 #else
 /*
  * Validate one answer in the key colors editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:0A22.
  */
 #endif
 int validate_key_colors(int field_number, char *answer)
@@ -668,14 +656,12 @@ int validate_key_colors(int field_number, char *answer)
 /*
  * Finish the key colors editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00410C59.
  */
 void finish_key_colors(short save)
 #else
 /*
  * Finish the key colors editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:0A3F.
  */
 void finish_key_colors(int save)
 #endif
@@ -750,13 +736,11 @@ void finish_key_colors(int save)
 /*
  * Edit a picture.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00410E0D.
  */
 #else
 /*
  * Edit a picture.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:0C91.
  */
 #endif
 void edit_picture(int message_number, int answer_mode)
@@ -777,13 +761,11 @@ void edit_picture(int message_number, int answer_mode)
 /*
  * Validate one answer in the picture editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00410ECE.
  */
 #else
 /*
  * Validate one answer in the picture editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:0DA4.
  */
 #endif
 int validate_picture(int field_number, char *answer)
@@ -798,14 +780,12 @@ int validate_picture(int field_number, char *answer)
 /*
  * Finish the picture editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00410EE1.
  */
 void finish_picture(short save)
 #else
 /*
  * Finish the picture editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:0DC1.
  */
 void finish_picture(int save)
 #endif
@@ -873,13 +853,11 @@ void finish_picture(int save)
 /*
  * Edit the modules users can't be pulled from.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00411027.
  */
 #else
 /*
  * Edit the modules users can't be pulled from.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:0FA6.
  */
 #endif
 void edit_no_pull_modules(int message_number, int answer_mode)
@@ -908,13 +886,11 @@ void edit_no_pull_modules(int message_number, int answer_mode)
 /*
  * Validate one answer in the no pull modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x0041117E.
  */
 #else
 /*
  * Validate one answer in the no pull modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:11D3.
  */
 #endif
 int validate_no_pull_modules(int field_number, char *answer)
@@ -929,14 +905,12 @@ int validate_no_pull_modules(int field_number, char *answer)
 /*
  * Finish the no pull modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411191.
  */
 void finish_no_pull_modules(short save)
 #else
 /*
  * Finish the no pull modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:11F0.
  */
 void finish_no_pull_modules(int save)
 #endif
@@ -970,13 +944,11 @@ void finish_no_pull_modules(int save)
 /*
  * Edit the auto-busy modules.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00411227.
  */
 #else
 /*
  * Edit the auto-busy modules.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:12A9.
  */
 #endif
 void edit_auto_busy_modules(int message_number, int answer_mode)
@@ -1005,13 +977,11 @@ void edit_auto_busy_modules(int message_number, int answer_mode)
 /*
  * Validate one answer in the auto busy modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x0041137E.
  */
 #else
 /*
  * Validate one answer in the auto busy modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:14D6.
  */
 #endif
 int validate_auto_busy_modules(int field_number, char *answer)
@@ -1026,14 +996,12 @@ int validate_auto_busy_modules(int field_number, char *answer)
 /*
  * Finish the auto busy modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411391.
  */
 void finish_auto_busy_modules(short save)
 #else
 /*
  * Finish the auto busy modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:14F3.
  */
 void finish_auto_busy_modules(int save)
 #endif
@@ -1067,13 +1035,11 @@ void finish_auto_busy_modules(int save)
 /*
  * Edit the auto-invisible modules.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00411427.
  */
 #else
 /*
  * Edit the auto-invisible modules.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:15AC.
  */
 #endif
 void edit_auto_invisible_modules(int message_number, int answer_mode)
@@ -1104,14 +1070,12 @@ void edit_auto_invisible_modules(int message_number, int answer_mode)
  * Validate one answer in the auto invisible modules editor; report an invalid field through the
  * host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x0041157E.
  */
 #else
 /*
  * Validate one answer in the auto invisible modules editor; report an invalid field through the
  * host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:17D9.
  */
 #endif
 int validate_auto_invisible_modules(int field_number, char *answer)
@@ -1126,14 +1090,12 @@ int validate_auto_invisible_modules(int field_number, char *answer)
 /*
  * Finish the auto invisible modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411591.
  */
 void finish_auto_invisible_modules(short save)
 #else
 /*
  * Finish the auto invisible modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:17F6.
  */
 void finish_auto_invisible_modules(int save)
 #endif
@@ -1167,13 +1129,11 @@ void finish_auto_invisible_modules(int save)
 /*
  * Edit the modules where /GO is off limits.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00411627.
  */
 #else
 /*
  * Edit the modules where /GO is off limits.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:18AF.
  */
 #endif
 void edit_no_go_modules(int message_number, int answer_mode)
@@ -1202,13 +1162,11 @@ void edit_no_go_modules(int message_number, int answer_mode)
 /*
  * Validate one answer in the no go modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x0041177E.
  */
 #else
 /*
  * Validate one answer in the no go modules editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:1ADC.
  */
 #endif
 int validate_no_go_modules(int field_number, char *answer)
@@ -1223,14 +1181,12 @@ int validate_no_go_modules(int field_number, char *answer)
 /*
  * Finish the no go modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411791.
  */
 void finish_no_go_modules(short save)
 #else
 /*
  * Finish the no go modules editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:1AF9.
  */
 void finish_no_go_modules(int save)
 #endif
@@ -1264,13 +1220,11 @@ void finish_no_go_modules(int save)
 /*
  * Edit the switch-module macros.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00411827.
  */
 #else
 /*
  * Edit the switch-module macros.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:1BB2.
  */
 #endif
 void edit_module_switches(int message_number, int answer_mode)
@@ -1336,13 +1290,11 @@ void edit_module_switches(int message_number, int answer_mode)
 /*
  * Validate one answer in the module switches editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00411A13.
  */
 #else
 /*
  * Validate one answer in the module switches editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:1E88.
  */
 #endif
 int validate_module_switches(int field_number, char *answer)
@@ -1376,14 +1328,12 @@ int validate_module_switches(int field_number, char *answer)
 /*
  * Finish the module switches editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411A81.
  */
 void finish_module_switches(short save)
 #else
 /*
  * Finish the module switches editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:1F12.
  */
 void finish_module_switches(int save)
 #endif
@@ -1449,7 +1399,6 @@ void finish_module_switches(int save)
  * Edit an audit trail comment.
  * Message_number selects the message/screen; answer_mode selects the answer mode; txt supplies
  * the message text.
- * Original address: 0x00411BDA.
  */
 void edit_audit_comment(int message_number, int answer_mode, char *txt)
 #else
@@ -1457,7 +1406,6 @@ void edit_audit_comment(int message_number, int answer_mode, char *txt)
  * Edit an audit trail comment.
  * Message_number selects the message/screen; answer_mode selects the answer mode; ansbuf
  * supplies the editor answers.
- * Original address: 03:20A5.
  */
 void edit_audit_comment(int message_number, int answer_mode, char *ansbuf)
 #endif
@@ -1481,13 +1429,11 @@ void edit_audit_comment(int message_number, int answer_mode, char *ansbuf)
 /*
  * Validate one answer in the audit comment editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00411C50.
  */
 #else
 /*
  * Validate one answer in the audit comment editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:2140.
  */
 #endif
 int validate_audit_comment(int field_number, char *answer)
@@ -1502,14 +1448,12 @@ int validate_audit_comment(int field_number, char *answer)
 /*
  * Finish the audit comment editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00411C63.
  */
 void finish_audit_comment(short save)
 #else
 /*
  * Finish the audit comment editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:215D.
  */
 void finish_audit_comment(int save)
 #endif
@@ -1561,13 +1505,11 @@ void finish_audit_comment(int save)
 /*
  * Write a comment to the audit trail.
  * Line1 supplies the first audit line; line2 supplies the second audit line.
- * Original address: 0x00411D53.
  */
 #else
 /*
  * Write a comment to the audit trail.
  * Line1 supplies the first audit line; line2 supplies the second audit line.
- * Original address: 03:22BB.
  */
 #endif
 void write_audit_comment(char *line1, char *line2)
@@ -1600,7 +1542,6 @@ void write_audit_comment(char *line1, char *line2)
  * Edit a user's preferences.
  * Message_number selects the message/screen; uid identifies the user; answer_mode selects the
  * answer mode; psw supplies the password.
- * Original address: 0x00411DDD.
  */
 char edit_preferences(int message_number, char *uid, char answer_mode, char *psw)
 #else
@@ -1608,7 +1549,6 @@ char edit_preferences(int message_number, char *uid, char answer_mode, char *psw
  * Edit a user's preferences.
  * Message_number selects the message/screen; userid identifies the user; set_password permits a
  * password change; ansbuf supplies the editor answers.
- * Original address: 03:232B.
  */
 char edit_preferences(int message_number, char *userid, char set_password, char *ansbuf)
 #endif
@@ -1693,13 +1633,11 @@ char edit_preferences(int message_number, char *userid, char set_password, char 
 /*
  * Validate one answer in the preferences editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x004120C6.
  */
 #else
 /*
  * Validate one answer in the preferences editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:270D.
  */
 #endif
 int validate_preferences(int field_number, char *answer)
@@ -1714,14 +1652,12 @@ int validate_preferences(int field_number, char *answer)
 /*
  * Finish the preferences editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004120D9.
  */
 void finish_preferences(short save)
 #else
 /*
  * Finish the preferences editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:272A.
  */
 void finish_preferences(int save)
 #endif
@@ -1886,7 +1822,6 @@ void finish_preferences(int save)
  * Edit a user's macros.
  * Message_number selects the message/screen; answer_mode selects the answer mode; grp selects
  * the macro group.
- * Original address: 0x00412510.
  */
 void edit_macros(int message_number, int answer_mode, char *grp)
 #else
@@ -1894,7 +1829,6 @@ void edit_macros(int message_number, int answer_mode, char *grp)
  * Edit a user's macros.
  * Message_number selects the message/screen; answer_mode selects the answer mode; ansbuf
  * supplies the editor answers.
- * Original address: 03:2D26.
  */
 void edit_macros(int message_number, int answer_mode, char *ansbuf)
 #endif
@@ -1958,13 +1892,11 @@ void edit_macros(int message_number, int answer_mode, char *ansbuf)
 /*
  * Validate one answer in the macros editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00412711.
  */
 #else
 /*
  * Validate one answer in the macros editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:3128.
  */
 #endif
 int validate_macros(int field_number, char *answer)
@@ -1979,14 +1911,12 @@ int validate_macros(int field_number, char *answer)
 /*
  * Finish the macros editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00412724.
  */
 void finish_macros(short save)
 #else
 /*
  * Finish the macros editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:3145.
  */
 void finish_macros(int save)
 #endif
@@ -2096,13 +2026,11 @@ void finish_macros(int save)
 /*
  * Edit system configuration, screen 1.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x004128E6.
  */
 #else
 /*
  * Edit system configuration, screen 1.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:33D3.
  */
 #endif
 void edit_config_page_1(int message_number, int answer_mode)
@@ -2155,13 +2083,11 @@ void edit_config_page_1(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 1 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00412A2C.
  */
 #else
 /*
  * Validate one answer in the config page 1 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:35F9.
  */
 #endif
 int validate_config_page_1(int field_number, char *answer)
@@ -2176,14 +2102,12 @@ int validate_config_page_1(int field_number, char *answer)
 /*
  * Finish the config page 1 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00412A3F.
  */
 void finish_config_page_1(short save)
 #else
 /*
  * Finish the config page 1 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:3616.
  */
 void finish_config_page_1(int save)
 #endif
@@ -2243,13 +2167,11 @@ void finish_config_page_1(int save)
 /*
  * Edit system configuration, screen 2.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00412C29.
  */
 #else
 /*
  * Edit system configuration, screen 2.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:392A.
  */
 #endif
 void edit_config_page_2(int message_number, int answer_mode)
@@ -2293,13 +2215,11 @@ void edit_config_page_2(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 2 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00412D4E.
  */
 #else
 /*
  * Validate one answer in the config page 2 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:3B0D.
  */
 #endif
 int validate_config_page_2(int field_number, char *answer)
@@ -2314,14 +2234,12 @@ int validate_config_page_2(int field_number, char *answer)
 /*
  * Finish the config page 2 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00412D61.
  */
 void finish_config_page_2(short save)
 #else
 /*
  * Finish the config page 2 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:3B2A.
  */
 void finish_config_page_2(int save)
 #endif
@@ -2375,13 +2293,11 @@ void finish_config_page_2(int save)
 /*
  * Edit system configuration, screen 3.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00412F2B.
  */
 #else
 /*
  * Edit system configuration, screen 3.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:3DC3.
  */
 #endif
 void edit_config_page_3(int message_number, int answer_mode)
@@ -2442,13 +2358,11 @@ void edit_config_page_3(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 3 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x004130A2.
  */
 #else
 /*
  * Validate one answer in the config page 3 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:4030.
  */
 #endif
 int validate_config_page_3(int field_number, char *answer)
@@ -2463,14 +2377,12 @@ int validate_config_page_3(int field_number, char *answer)
 /*
  * Finish the config page 3 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004130B5.
  */
 void finish_config_page_3(short save)
 #else
 /*
  * Finish the config page 3 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:404D.
  */
 void finish_config_page_3(int save)
 #endif
@@ -2540,13 +2452,11 @@ void finish_config_page_3(int save)
 /*
  * Edit system configuration, screen 4.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x004132F2.
  */
 #else
 /*
  * Edit system configuration, screen 4.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:440E.
  */
 #endif
 void edit_config_page_4(int message_number, int answer_mode)
@@ -2615,13 +2525,11 @@ void edit_config_page_4(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 4 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x004134B1.
  */
 #else
 /*
  * Validate one answer in the config page 4 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:46EC.
  */
 #endif
 int validate_config_page_4(int field_number, char *answer)
@@ -2669,14 +2577,12 @@ int validate_config_page_4(int field_number, char *answer)
 /*
  * Finish the config page 4 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00413537.
  */
 void finish_config_page_4(short save)
 #else
 /*
  * Finish the config page 4 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:4783.
  */
 void finish_config_page_4(int save)
 #endif
@@ -2767,13 +2673,11 @@ void finish_config_page_4(int save)
 /*
  * Edit system configuration, screen 5.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00413844.
  */
 #else
 /*
  * Edit system configuration, screen 5.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:4CB6.
  */
 #endif
 void edit_config_page_5(int message_number, int answer_mode)
@@ -2854,13 +2758,11 @@ void edit_config_page_5(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 5 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00413A40.
  */
 #else
 /*
  * Validate one answer in the config page 5 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:502B.
  */
 #endif
 int validate_config_page_5(int field_number, char *answer)
@@ -2880,14 +2782,12 @@ int validate_config_page_5(int field_number, char *answer)
 /*
  * Finish the config page 5 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00413A7E.
  */
 void finish_config_page_5(short save)
 #else
 /*
  * Finish the config page 5 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:5077.
  */
 void finish_config_page_5(int save)
 #endif
@@ -2977,13 +2877,11 @@ void finish_config_page_5(int save)
 /*
  * Edit system configuration, screen 6.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 0x00413D87.
  */
 #else
 /*
  * Edit system configuration, screen 6.
  * Message_number selects the message/screen; answer_mode selects the answer mode.
- * Original address: 03:55F1.
  */
 #endif
 void edit_config_page_6(int message_number, int answer_mode)
@@ -3057,13 +2955,11 @@ void edit_config_page_6(int message_number, int answer_mode)
 /*
  * Validate one answer in the config page 6 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 0x00413F05.
  */
 #else
 /*
  * Validate one answer in the config page 6 editor; report an invalid field through the host.
  * Field_number selects the field; answer is the submitted text.
- * Original address: 03:5888.
  */
 #endif
 int validate_config_page_6(int field_number, char *answer)
@@ -3095,14 +2991,12 @@ int validate_config_page_6(int field_number, char *answer)
 /*
  * Finish the config page 6 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x00413F49.
  */
 void finish_config_page_6(short save)
 #else
 /*
  * Finish the config page 6 editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:58E4.
  */
 void finish_config_page_6(int save)
 #endif
@@ -3198,14 +3092,12 @@ void finish_config_page_6(int save)
 /*
  * Finish the file edit editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 0x004141C1.
  */
 short finish_file_edit(short save)
 #else
 /*
  * Finish the file edit editor and save its answers when requested.
  * Save selects save or cancel.
- * Original address: 03:5D9A.
  */
 int finish_file_edit(int save)
 #endif

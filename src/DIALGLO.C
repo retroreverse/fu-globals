@@ -225,13 +225,11 @@ char           *transfer_filename;
 /*
  * Read the statistics saved at the last midnight cleanup.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00401120.
  */
 #else
 /*
  * Read the statistics saved at the last midnight cleanup.
  * No arguments; uses the host module/channel context.
- * Original address: 02:0000.
  */
 #endif
 void load_statistics(void)
@@ -289,13 +287,11 @@ void load_statistics(void)
 /*
  * Get the module name from an .MDF file.
  * Filename names the module file; dst receives the module name.
- * Original address: 0x00401289.
  */
 #else
 /*
  * Get the module name from an .MDF file.
  * Filename names the module file; dst receives the module name.
- * Original address: 02:01BB.
  */
 #endif
 char read_module_name(char *filename, char *dst)
@@ -331,14 +327,12 @@ char read_module_name(char *filename, char *dst)
 /*
  * Initialize FU Globals and register its host callbacks, databases and options.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00401314.
  */
 void EXPORT init__dialglo(void)
 #else
 /*
  * FU Globals initialisation.
  * No arguments; uses the host module/channel context.
- * Original address: 02:0269.
  */
 void EXPORT init__fu_globals(void)
 #endif
@@ -672,13 +666,11 @@ void EXPORT init__fu_globals(void)
 /*
  * Console handler stage: reset this channel, finish initialising.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00401C67.
  */
 #else
 /*
  * Console handler stage: reset this channel, finish initialising.
  * No arguments; uses the host module/channel context.
- * Original address: 02:0C44.
  */
 #endif
 void finish_console_setup(void)
@@ -736,13 +728,11 @@ void finish_console_setup(void)
 /*
  * Read options from the message file, all (0) or one group.
  * Stopts selects an option group (zero reads all).
- * Original address: 0x00401D81.
  */
 #else
 /*
  * Read options from the message file, all (0) or one group.
  * Stopts selects an option group (zero reads all).
- * Original address: 02:0D90.
  */
 #endif
 void read_config_options(char stopts)
@@ -1174,14 +1164,12 @@ void read_config_options(char stopts)
 /*
  * Load the vendor configuration record and present its status when requested.
  * Inform selects the user-facing status notice.
- * Original address: 0x00402972.
  */
 void chkreg(int inform)
 #else
 /*
  * Load the vendor configuration record and present its status when requested.
  * Inform selects the user-facing status notice.
- * Original address: 02:1BCA.
  */
 void chkreg(char inform)
 #endif
@@ -1340,13 +1328,11 @@ void chkreg(char inform)
 /*
  * Save the configuration record.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00402CE2.
  */
 #else
 /*
  * Save the configuration record.
  * No arguments; uses the host module/channel context.
- * Original address: 02:2090.
  */
 #endif
 void save_config(void)
@@ -1391,13 +1377,11 @@ void save_config(void)
 /*
  * Get a color option.
  * Message_number selects the message/screen; keybrd selects keyboard color encoding.
- * Original address: 0x00402D5A.
  */
 #else
 /*
  * Get a color option.
  * Message_number selects the message/screen; keybrd selects keyboard color encoding.
- * Original address: 02:2117.
  */
 #endif
 char *read_color_option(int message_number, char keybrd)
@@ -1439,13 +1423,11 @@ char *read_color_option(int message_number, char keybrd)
 /*
  * Reset the colors by key to those in the message file.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00402DE5.
  */
 #else
 /*
  * Reset the colors by key to those in the message file.
  * No arguments; uses the host module/channel context.
- * Original address: 02:2229.
  */
 #endif
 void reset_key_colors(void)
@@ -1499,13 +1481,11 @@ void reset_key_colors(void)
 /*
  * Get a channel's volatile FU Globals data.
  * User_number selects the host channel.
- * Original address: 0x00403007.
  */
 #else
 /*
  * Get a channel's volatile FU Globals data.
  * User_number selects the host channel.
- * Original address: 02:245C.
  */
 #endif
 struct fu_user *channel_user(int user_number)
@@ -1520,7 +1500,6 @@ struct fu_user *channel_user(int user_number)
 /*
  * Load a user's settings, creating them if asked to.
  * Uid identifies the user; ptr points to the user record; create permits a new settings record.
- * Original address: 0x0040301F.
  */
 void load_user_settings(char *uid, struct fu_user *ptr, char create)
 #else
@@ -1528,7 +1507,6 @@ void load_user_settings(char *uid, struct fu_user *ptr, char create)
  * Load a user's settings, creating them if asked to.
  * Userid identifies the user; ptr points to the user record; create permits a new settings
  * record.
- * Original address: 02:247B.
  */
 void load_user_settings(char *userid, struct fu_user *ptr, char create)
 #endif
@@ -1722,13 +1700,11 @@ void load_user_settings(char *userid, struct fu_user *ptr, char create)
 /*
  * Stop whatever a user was doing in FU Globals.
  * Ptr points to the user record.
- * Original address: 0x004034CF.
  */
 #else
 /*
  * Stop whatever a user was doing in FU Globals.
  * Ptr points to the user record.
- * Original address: 02:2AA4.
  */
 #endif
 void clear_user_activity(struct fu_user *ptr)
@@ -1773,14 +1749,12 @@ void clear_user_activity(struct fu_user *ptr)
  * Save a user's settings, and record the call if logging off.
  * Ptr points to the user record; logon_message supplies the logon text; logoff_message supplies
  * the logoff text; rsn supplies the reason; logoff also records the completed call.
- * Original address: 0x0040352C.
  */
 #else
 /*
  * Save a user's settings, and record the call if logging off.
  * Ptr points to the user record; logon_message supplies the logon text; logoff_message supplies
  * the logoff text; rsn supplies the reason; logoff also records the completed call.
- * Original address: 02:2B22.
  */
 #endif
 void save_user_settings(struct fu_user *ptr, char *logon_message, char *logoff_message, char *rsn,
@@ -1959,14 +1933,12 @@ void save_user_settings(struct fu_user *ptr, char *logon_message, char *logoff_m
 /*
  * Point to a user, on-line or not: >0 on-line, 0 not, -1 error.
  * Uid identifies the user; see_invisible permits invisible-user matches.
- * Original address: 0x00403977.
  */
 int select_user(char *uid, char see_invisible)
 #else
 /*
  * Point to a user, on-line or not: >0 on-line, 0 not, -1 error.
  * Userid identifies the user; create permits a new settings record.
- * Original address: 02:30E1.
  */
 int select_user(char *userid, char create)
 #endif
@@ -2034,14 +2006,12 @@ int select_user(char *userid, char create)
 /*
  * _FUMKEY_ pseudokey: who has the master key.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 0x00403A5A.
  */
 int has_master_key(int user_number, const char *lock)
 #else
 /*
  * _FUMKEY_ pseudokey: who has the master key.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 02:320C.
  */
 int has_master_key(int user_number, char *lock)
 #endif
@@ -2105,14 +2075,12 @@ int has_master_key(int user_number, char *lock)
 /*
  * _NOT_ pseudokey: who doesn't have some other key.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 0x00403B11.
  */
 int lacks_key(int user_number, const char *lock)
 #else
 /*
  * _NOT_ pseudokey: who doesn't have some other key.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 02:32FF.
  */
 int lacks_key(int user_number, char *lock)
 #endif
@@ -2137,14 +2105,12 @@ int lacks_key(int user_number, char *lock)
 /*
  * _FU_AFK pseudokey: who is AFK.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 0x00403B62.
  */
 int is_away_key(int user_number, const char *lock)
 #else
 /*
  * _FU_AFK pseudokey: who is AFK.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 02:3373.
  */
 int is_away_key(int user_number, char *lock)
 #endif
@@ -2165,14 +2131,12 @@ int is_away_key(int user_number, char *lock)
 /*
  * _FU_BBSPRV pseudokey: who is on a private channel.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 0x00403B8B.
  */
 int is_private_key(int user_number, const char *lock)
 #else
 /*
  * _FU_BBSPRV pseudokey: who is on a private channel.
  * User_number selects the host channel; lock names the requested key.
- * Original address: 02:33B0.
  */
 int is_private_key(int user_number, char *lock)
 #endif
@@ -2193,13 +2157,11 @@ int is_private_key(int user_number, char *lock)
 /*
  * Wrap one long line of text at spaces.
  * Str supplies the input text.
- * Original address: 0x00403BB1.
  */
 #else
 /*
  * Wrap one long line of text at spaces.
  * Str supplies the input text.
- * Original address: 02:33EB.
  */
 #endif
 char *wrap_text_line(char *str)
@@ -2281,13 +2243,11 @@ char *wrap_text_line(char *str)
 /*
  * Cut the last word off a string, or cut it to length.
  * Str supplies the input text; ncut sets the cut length.
- * Original address: 0x00403C08.
  */
 #else
 /*
  * Cut the last word off a string, or cut it to length.
  * Str supplies the input text; ncut sets the cut length.
- * Original address: 02:348D.
  */
 #endif
 void trim_last_word(char *str, int ncut)
@@ -2357,14 +2317,12 @@ void trim_last_word(char *str, int ncut)
  * Find an on-line user by partial User-ID, "!" none "+" many.
  * Str supplies the input text; app limits the module search; see_invisible permits invisible-
  * user matches.
- * Original address: 0x00403C7F.
  */
 #else
 /*
  * Find an on-line user by partial User-ID, "!" none "+" many.
  * Str supplies the input text; app limits the module search; see_invisible permits invisible-
  * user matches.
- * Original address: 02:3552.
  */
 #endif
 char *find_online_user(char *str, char *app, char see_invisible)
@@ -2438,13 +2396,11 @@ char *find_online_user(char *str, char *app, char see_invisible)
 /*
  * Find any user by partial User-ID, "!" none "+" many.
  * Str supplies the input text.
- * Original address: 0x00403D68.
  */
 #else
 /*
  * Find any user by partial User-ID, "!" none "+" many.
  * Str supplies the input text.
- * Original address: 02:367C.
  */
 #endif
 char *find_account(char *str)
@@ -2520,7 +2476,6 @@ char *find_account(char *str)
  * Str supplies the input text; pos receives the consumed character count; app limits the module
  * search; online restricts matches to online users; see_invisible permits invisible-user
  * matches.
- * Original address: 0x00403E0E.
  */
 char *parse_user_id(char *str, int *pos, char *app, char online, char see_invisible)
 #else
@@ -2529,7 +2484,6 @@ char *parse_user_id(char *str, int *pos, char *app, char online, char see_invisi
  * Str supplies the input text; pos receives the consumed character count; app limits the module
  * search; see_invisible permits invisible-user matches; online restricts matches to online
  * users.
- * Original address: 02:3732.
  */
 char *parse_user_id(char *str, int *pos, char *app, char see_invisible, char online)
 #endif
@@ -2661,7 +2615,6 @@ char *parse_user_id(char *str, int *pos, char *app, char see_invisible, char onl
 /*
  * Audit trail announcement to on-line sysops.
  * Str supplies the input text.
- * Original address: 0x00404033.
  */
 void notify_sysops(char *str)
 {
@@ -2731,13 +2684,11 @@ void notify_sysops(char *str)
  * Save a user's state before FU Globals takes over.
  * Ptr points to the user record; usp points to host channel state; message_number selects the
  * message/screen.
- * Original address: 0x004041E1.
  */
 #else
 /*
  * Audit trail announcement to on-line sysops.
  * Str supplies the input text.
- * Original address: 02:39AF.
  */
 void notify_sysops(char *str)
 {
@@ -2783,7 +2734,6 @@ void notify_sysops(char *str)
  * Save a user's state before FU Globals takes over.
  * Ptr points to the user record; usp points to host channel state; message_number selects the
  * message/screen.
- * Original address: 02:3C0F.
  */
 #endif
 int save_user_state(struct fu_user *ptr, struct user *usp, int message_number)
@@ -2807,13 +2757,11 @@ int save_user_state(struct fu_user *ptr, struct user *usp, int message_number)
 /*
  * Restore a user's state.
  * Ptr points to the user record; message_number selects the message/screen.
- * Original address: 0x0040424A.
  */
 #else
 /*
  * Restore a user's state.
  * Ptr points to the user record; message_number selects the message/screen.
- * Original address: 02:3C9D.
  */
 #endif
 void restore_user_state(struct fu_user *ptr, int message_number)
@@ -2838,14 +2786,12 @@ void restore_user_state(struct fu_user *ptr, int message_number)
 /*
  * Logon handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x004042C1.
  */
 short handle_logon(void)
 #else
 /*
  * Logon handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:3D30.
  */
 int handle_logon(void)
 #endif
@@ -3009,13 +2955,11 @@ int handle_logon(void)
 /*
  * List all commands.
  * No arguments; uses the host module/channel context.
- * Original address: 0x004046E8.
  */
 #else
 /*
  * List all commands.
  * No arguments; uses the host module/channel context.
- * Original address: 02:4232.
  */
 #endif
 void list_commands(void)
@@ -3098,13 +3042,11 @@ void list_commands(void)
 /*
  * List pictures.
  * Tomenu selects the return menu; showkey includes access keys in the display.
- * Original address: 0x0040481D.
  */
 #else
 /*
  * List pictures.
  * Tomenu selects the return menu; showkey includes access keys in the display.
- * Original address: 02:4378.
  */
 #endif
 void list_pictures(int tomenu, char showkey)
@@ -3180,13 +3122,11 @@ void list_pictures(int tomenu, char showkey)
 /*
  * Lay a command record out as strings.
  * Command_number selects the global command; buf receives the formatted record.
- * Original address: 0x00404961.
  */
 #else
 /*
  * Lay a command record out as strings.
  * Command_number selects the global command; buf receives the formatted record.
- * Original address: 02:44CC.
  */
 #endif
 void format_command_record(int command_number, char *buf)
@@ -3291,13 +3231,11 @@ void format_command_record(int command_number, char *buf)
 /*
  * Reset a command from DIALGLOC.MST.
  * Command_number selects the global command.
- * Original address: 0x00404BB4.
  */
 #else
 /*
  * Reset a command from DIALGLOC.MST.
  * Command_number selects the global command.
- * Original address: 02:4761.
  */
 #endif
 void reset_command(int command_number)
@@ -3407,13 +3345,11 @@ void reset_command(int command_number)
 /*
  * Display a command's settings.
  * Command_number selects the global command.
- * Original address: 0x00404E52.
  */
 #else
 /*
  * Display a command's settings.
  * Command_number selects the global command.
- * Original address: 02:49D3.
  */
 #endif
 void show_command(int command_number)
@@ -3445,14 +3381,12 @@ void show_command(int command_number)
 /*
  * Input a command number.
  * Message_number selects the message/screen; hi sets the upper bound.
- * Original address: 0x00404EF4.
  */
 int read_command_number(int message_number, int hi)
 #else
 /*
  * Input a command number.
  * Lo sets the lower bound; hi sets the upper bound.
- * Original address: 02:4AFC.
  */
 int read_command_number(int lo, int hi)
 #endif
@@ -3521,13 +3455,11 @@ int read_command_number(int lo, int hi)
 /*
  * Input a picture name.
  * Prompt_message selects the prompt.
- * Original address: 0x00405021.
  */
 #else
 /*
  * Input a picture name.
  * Prompt_message selects the prompt.
- * Original address: 02:4C23.
  */
 #endif
 int read_picture_name(int prompt_message)
@@ -3617,14 +3549,12 @@ int read_picture_name(int prompt_message)
 /*
  * Input handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0040519F.
  */
 short handle_input(void)
 #else
 /*
  * Input handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:4D7F.
  */
 int handle_input(void)
 #endif
@@ -4987,13 +4917,11 @@ int handle_input(void)
 /*
  * Status handler, carries on with a command list.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00406AB2.
  */
 #else
 /*
  * Status handler, carries on with a command list.
  * No arguments; uses the host module/channel context.
- * Original address: 02:5F06.
  */
 #endif
 void handle_status(void)
@@ -5107,13 +5035,11 @@ void handle_status(void)
 /*
  * Find a command by name.
  * Str supplies the input text.
- * Original address: 0x00406C6C.
  */
 #else
 /*
  * Find a command by name.
  * Str supplies the input text.
- * Original address: 02:60F9.
  */
 #endif
 int find_command(char *str)
@@ -5145,13 +5071,11 @@ int find_command(char *str)
 /*
  * Put the command name in place of @CMD.
  * Str supplies the input text.
- * Original address: 0x00406D32.
  */
 #else
 /*
  * Put the command name in place of @CMD.
  * Str supplies the input text.
- * Original address: 02:61D9.
  */
 #endif
 char *expand_command_name(char *str)
@@ -5202,13 +5126,11 @@ char *expand_command_name(char *str)
 /*
  * Display help on a command.
  * Command_number selects the global command.
- * Original address: 0x00406DA1.
  */
 #else
 /*
  * Display help on a command.
  * Command_number selects the global command.
- * Original address: 02:6293.
  */
 #endif
 void show_command_help(int command_number)
@@ -5242,13 +5164,11 @@ void show_command_help(int command_number)
 /*
  * Display a menu of commands.
  * Menu selects the command menu; showkey includes access keys in the display.
- * Original address: 0x00406ED4.
  */
 #else
 /*
  * Display a menu of commands.
  * Menu selects the command menu; showkey includes access keys in the display.
- * Original address: 02:63FF.
  */
 #endif
 void show_command_menu(int menu, int showkey)
@@ -5311,13 +5231,11 @@ void show_command_menu(int menu, int showkey)
 /*
  * Audit trail display settings.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00406FC4.
  */
 #else
 /*
  * Audit trail display settings.
  * No arguments; uses the host module/channel context.
- * Original address: 02:6533.
  */
 #endif
 void set_audit_display(void)
@@ -5400,7 +5318,6 @@ void set_audit_display(void)
  * Display digits in a big font.
  * Title supplies the display title; message_number selects the message/screen; nopts supplies
  * the option count.
- * Original address: 0x0040721B.
  */
 void show_large_digits(char *title, int message_number, int nopts)
 #else
@@ -5408,7 +5325,6 @@ void show_large_digits(char *title, int message_number, int nopts)
  * Display digits in a big font.
  * Digits supplies the digits; message_number selects the message/screen; ndigs limits the
  * displayed digit count.
- * Original address: 02:67F9.
  */
 void show_large_digits(char *digits, int message_number, int ndigs)
 #endif
@@ -5499,13 +5415,11 @@ void show_large_digits(char *digits, int message_number, int ndigs)
 /*
  * Display user information and keys.
  * No arguments; uses the host module/channel context.
- * Original address: 0x004074CB.
  */
 #else
 /*
  * Display user information and keys.
  * No arguments; uses the host module/channel context.
- * Original address: 02:6B4E.
  */
 #endif
 void show_user_keys(void)
@@ -5597,14 +5511,12 @@ void show_user_keys(void)
 /*
  * Look up a user's password.
  * Uid identifies the user.
- * Original address: 0x004076FF.
  */
 void show_user_password(char *uid)
 #else
 /*
  * Look up a user's password.
  * Userid identifies the user.
- * Original address: 02:6DBE.
  */
 void show_user_password(char *userid)
 #endif
@@ -5640,13 +5552,11 @@ void show_user_password(char *userid)
 /*
  * List the keys on a keyring.
  * Keylst supplies the keyring.
- * Original address: 0x004077F3.
  */
 #else
 /*
  * List the keys on a keyring.
  * Keylst supplies the keyring.
- * Original address: 02:6E85.
  */
 #endif
 char list_keyring(char *keylst)
@@ -5724,7 +5634,6 @@ char list_keyring(char *keylst)
  * Start displaying a file to a user.
  * Path names the file/directory; desc supplies the description; uid identifies the user; conf
  * selects confirmation; ftype selects the file display mode.
- * Original address: 0x004078F4.
  */
 int show_user_file(char *path, char *desc, char *uid, char conf, int ftype)
 #else
@@ -5732,7 +5641,6 @@ int show_user_file(char *path, char *desc, char *uid, char conf, int ftype)
  * Start displaying a file to a user.
  * Path names the file/directory; desc supplies the description; userid identifies the user; conf
  * selects confirmation; ftype selects the file display mode.
- * Original address: 02:6FBF.
  */
 int show_user_file(char *path, char *desc, char *userid, char conf, int ftype)
 #endif
@@ -5857,14 +5765,12 @@ int show_user_file(char *path, char *desc, char *userid, char conf, int ftype)
 /*
  * Start displaying a picture to a user.
  * Picnam names the picture; uid identifies the user.
- * Original address: 0x00407B62.
  */
 int show_user_picture(char *picnam, char *uid)
 #else
 /*
  * Start displaying a picture to a user.
  * Userid identifies the user; picnam names the picture.
- * Original address: 02:7279.
  */
 int show_user_picture(char *userid, char *picnam)
 #endif
@@ -5929,14 +5835,12 @@ int show_user_picture(char *userid, char *picnam)
 /*
  * Put commas in a number.
  * Byte_count supplies the count.
- * Original address: 0x00407D26.
  */
 char *format_byte_count(unsigned long byte_count)
 #else
 /*
  * Put commas in a number.
  * Byte_count supplies the count.
- * Original address: 02:745A.
  */
 char *format_byte_count(long byte_count)
 #endif
@@ -5989,13 +5893,11 @@ char *format_byte_count(long byte_count)
 /*
  * Start a directory listing.
  * Path names the file/directory.
- * Original address: 0x00407DA4.
  */
 #else
 /*
  * Start a directory listing.
  * Path names the file/directory.
- * Original address: 02:7515.
  */
 #endif
 char start_directory_list(char *path)
@@ -6162,13 +6064,11 @@ char start_directory_list(char *path)
 /*
  * Format one line of a directory listing.
  * Ptr points to the user record.
- * Original address: 0x004082A5.
  */
 #else
 /*
  * Format one line of a directory listing.
  * Ptr points to the user record.
- * Original address: 02:79DA.
  */
 #endif
 char *format_directory_entry(struct fu_user *ptr)
@@ -6304,7 +6204,6 @@ char *format_directory_entry(struct fu_user *ptr)
  * Suspend a user for some days or minutes.
  * Uid identifies the user; rsn supplies the reason; days supplies the day count or transfer
  * mode; perm selects permanent suspension.
- * Original address: 0x0040855C.
  */
 void suspend_user(char *uid, char *rsn, int days, char perm)
 #else
@@ -6312,7 +6211,6 @@ void suspend_user(char *uid, char *rsn, int days, char perm)
  * Suspend a user for some days or minutes.
  * Userid identifies the user; rsn supplies the reason; days supplies the day count or transfer
  * mode; perm selects permanent suspension.
- * Original address: 02:7D41.
  */
 void suspend_user(char *userid, char *rsn, int days, char perm)
 #endif
@@ -6564,7 +6462,6 @@ void suspend_user(char *userid, char *rsn, int days, char perm)
 /*
  * Is a user suspended?.
  * Ptr points to the user record; date supplies the packed date; time supplies the packed time.
- * Original address: 0x00408AA7.
  */
 char user_is_suspended(struct fu_user *ptr, long *date, long *time)
 #else
@@ -6572,7 +6469,6 @@ char user_is_suspended(struct fu_user *ptr, long *date, long *time)
  * Is a user suspended?.
  * Ptr points to the user record; datp optionally receives the ending date; timp optionally
  * receives the ending time.
- * Original address: 02:8225.
  */
 char user_is_suspended(struct fu_user *ptr, int *datp, int *timp)
 #endif
@@ -6599,13 +6495,11 @@ char user_is_suspended(struct fu_user *ptr, int *datp, int *timp)
 /*
  * Start the list of recent callers.
  * Arg supplies the list command argument.
- * Original address: 0x00408AFB.
  */
 #else
 /*
  * Start the list of recent callers.
  * Arg supplies the list command argument.
- * Original address: 02:828A.
  */
 #endif
 char start_recent_callers(char *arg)
@@ -6661,13 +6555,11 @@ char start_recent_callers(char *arg)
 /*
  * Do a global command: 1=done, -1=no prompt, -2=output is done.
  * Command_number selects the global command.
- * Original address: 0x00408BE6.
  */
 #else
 /*
  * Do a global command: 1=done, -1=no prompt, -2=output is done.
  * Command_number selects the global command.
- * Original address: 02:83AC.
  */
 #endif
 int dispatch_global_command(int command_number)
@@ -11094,14 +10986,12 @@ int dispatch_global_command(int command_number)
 /*
  * Forward a page as a FUgram.
  * Uid identifies the user; txt supplies the message text.
- * Original address: 0x0040EE2A.
  */
 void forward_page(char *uid, char *txt)
 #else
 /*
  * Forward a page as a FUgram.
  * Userid identifies the user; txt supplies the message text.
- * Original address: 02:E36F.
  */
 void forward_page(char *userid, char *txt)
 #endif
@@ -11133,13 +11023,11 @@ void forward_page(char *userid, char *txt)
 /*
  * Handle global input and macro continuation for the current channel.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0040EEC5.
  */
 #else
 /*
  * Handle global input and macro continuation for the current channel.
  * No arguments; uses the host module/channel context.
- * Original address: 02:E43A.
  */
 #endif
 int fuglob(void)
@@ -11741,14 +11629,12 @@ int fuglob(void)
 /*
  * Logoff supplement handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0040FE5C.
  */
 short handle_logoff(void)
 #else
 /*
  * Logoff supplement handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:F616.
  */
 int handle_logoff(void)
 #endif
@@ -11767,13 +11653,11 @@ int handle_logoff(void)
 /*
  * Hang-up handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0040FE86.
  */
 #else
 /*
  * Hang-up handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:F648.
  */
 #endif
 void handle_hangup(void)
@@ -11831,13 +11715,11 @@ void handle_hangup(void)
 /*
  * Midnight cleanup handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x0040FFAD.
  */
 #else
 /*
  * Midnight cleanup handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:F7CD.
  */
 #endif
 void handle_midnight(void)
@@ -12090,14 +11972,12 @@ void handle_midnight(void)
 /*
  * Delete-account handler.
  * Uid identifies the user.
- * Original address: 0x004103FD.
  */
 void handle_delete_account(char *uid)
 #else
 /*
  * Delete-account handler.
  * Userid identifies the user.
- * Original address: 02:FCD9.
  */
 void handle_delete_account(char *userid)
 #endif
@@ -12194,13 +12074,11 @@ void handle_delete_account(char *userid)
 /*
  * System shutdown handler.
  * No arguments; uses the host module/channel context.
- * Original address: 0x00410566.
  */
 #else
 /*
  * System shutdown handler.
  * No arguments; uses the host module/channel context.
- * Original address: 02:FE68.
  */
 #endif
 void handle_shutdown(void)
