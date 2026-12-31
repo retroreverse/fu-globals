@@ -44,7 +44,7 @@ All DLLs were read from the vendor's own archives; `_Cracks/` was not used.
 
 Borland C++ 3.1 (BCC), Turbo Link 5.1 and IMPLIB from the same package, Phar Lap 286|DOS-Extender
 `C0PHDLL.OBJ`, `PHAPI.LIB` and `BCH286.LIB`, run in headless dosbox-staging. All are used where they
-are, under `/home/retroreverse/agent/dedos/research/mbbs-62-td/toolchain`, mounted read-only.
+are, under `<toolchain-or-research-path>`, mounted read-only.
 
 | | SHA-256 |
 |---|---|

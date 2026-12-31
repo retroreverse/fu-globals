@@ -12,7 +12,7 @@ import layout_contract
 
 HERE = Path(__file__).resolve().parent
 SRC, WORK = HERE.parent / 'src', HERE / 'work'
-TOOLS = Path.home().joinpath('agent/dedos/research/mbbs-62-td/toolchain')
+TOOLS = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/mbbs-62-td/toolchain'
 MOUNTS = {
     'b': TOOLS / 'BC31',                # Borland C++ 3.1: BCC, IMPLIB, TLINK, INCLUDE
     's': TOOLS / 'kit/SRC',             # host SDK headers

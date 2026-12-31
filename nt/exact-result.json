@@ -1,6 +1,6 @@
 {
-  "target": "/home/retroreverse/agent/dedos/reconstructions/utilities/fu-globals-nt/reference/DIALGLO.DLL",
-  "candidate": "/home/retroreverse/agent/dedos/reconstructions/utilities/fu-globals-nt/DIALGLO.DLL",
+  "target": "<repo-path>",
+  "candidate": "<repo-path>",
   "target_sha256": "b09645d1dd63e695e52d4b97f2254ba6079d2a0260aab0bbd2cfc1dda80467ec",
   "candidate_sha256": "b09645d1dd63e695e52d4b97f2254ba6079d2a0260aab0bbd2cfc1dda80467ec",
   "target_bytes": 167936,
