@@ -1,44 +1,34 @@
 @echo off
-rem Native Windows NT (Win32) build script for fu-globals (FUGLOBAL.DLL)
-rem No Python required. Override tool paths via environment variables:
+rem Native Windows NT (Win32) build script for FU Globals v0.99a (DIALGLO.DLL)
+rem Override toolchain/SDK paths via environment variables:
 rem   set BC5_DIR=C:\BC5
+rem   set BC50_DIR=C:\BC50
 rem   set WG_INC=C:\WGSDEV\INC
 rem   set WG_LIB=C:\WGSDEV\LIB
 
 if "%BC5_DIR%"=="" set BC5_DIR=C:\BC5
+if "%BC50_DIR%"=="" set BC50_DIR=%BC5_DIR%
 if "%WG_INC%"=="" set WG_INC=vendor\inc
 if "%WG_LIB%"=="" set WG_LIB=vendor\lib
 
 if not exist obj mkdir obj
 if not exist out mkdir out
 
-echo Building NT target FUGLOBAL.DLL using %BC5_DIR%\BIN\BCC32.EXE ...
-%BC5_DIR%\BIN\BCC32.EXE -c -w- -3 -a8 -WM -D_RTLDLL -DGCWINNT -d -K -k- -N- -Od -I..\src -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj ..\src\DIALGLO.C
-if errorlevel 1 goto fail
-%BC5_DIR%\BIN\BCC32.EXE -c -w- -3 -a8 -WM -D_RTLDLL -DGCWINNT -d -K -k- -N- -Od -I..\src -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj ..\src\FUEDIT.C
-if errorlevel 1 goto fail
-%BC5_DIR%\BIN\BCC32.EXE -c -w- -3 -a8 -WM -D_RTLDLL -DGCWINNT -d -K -k- -N- -Od -I..\src -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj ..\src\FUGRAM.C
-if errorlevel 1 goto fail
-%BC5_DIR%\BIN\BCC32.EXE -c -w- -3 -a8 -WM -D_RTLDLL -DGCWINNT -d -K -k- -N- -Od -I..\src -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj ..\src\FURTKS.C
-if errorlevel 1 goto fail
-%BC5_DIR%\BIN\BCC32.EXE -c -w- -3 -a8 -WM -D_RTLDLL -DGCWINNT -d -K -k- -N- -Od -I..\src -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj ..\src\FUTVAR.C
+echo Compiling FU Globals v0.99a NT with %BC5_DIR%\BIN\BCC32.EXE ...
+%BC5_DIR%\BIN\BCC32.EXE -c -3 -Od -k- -a4 -d -K -w- -DGCWINNT -Isrc -I%WG_INC% -I%BC5_DIR%\INCLUDE -nobj src\DIALGLO.C src\FUEDIT.C src\FUGRAM.C src\FURTKS.C src\FUTVAR.C
 if errorlevel 1 goto fail
 
-echo Generating TLINK32 response file obj\link32.rsp ...
-echo -Tpd -ap -c -m -V3.10 %BC5_DIR%\LIB\c0d32.obj + > obj\link32.rsp
-echo obj\DIALGLO.obj + >> obj\link32.rsp
-echo obj\FUEDIT.obj + >> obj\link32.rsp
-echo obj\FUGRAM.obj + >> obj\link32.rsp
-echo obj\FURTKS.obj + >> obj\link32.rsp
-echo obj\FUTVAR.obj + >> obj\link32.rsp
-echo , out\FUGLOBAL.DLL, out\FUGLOBAL.map, %WG_LIB%\wgserver.lib %WG_LIB%\galgsbl.lib %BC5_DIR%\LIB\import32.lib %BC5_DIR%\LIB\cw32mti.lib, DIALGLO.DEF >> obj\link32.rsp
-%BC5_DIR%\BIN\TLINK32.EXE @obj\link32.rsp
+echo Linking out\DIALGLO.DLL with %BC50_DIR%\BIN\TLINK32.EXE ...
+echo -V3.10 -Tpd -ap -m -s -L%BC50_DIR%\LIB %BC50_DIR%\LIB\c0d32.obj+obj\DIALGLO.obj+obj\FUEDIT.obj+obj\FUGRAM.obj+obj\FURTKS.obj+obj\FUTVAR.obj,out\dialglo.DLL,out\DIALGLO.MAP,%BC50_DIR%\LIB\cw32mti.lib+%BC50_DIR%\LIB\import32.lib+%WG_LIB%\galgsbl.lib+%WG_LIB%\galme.lib+%WG_LIB%\wgserver.lib,DIALGLO.DEF > out\LINK.RSP
+%BC50_DIR%\BIN\TLINK32.EXE @out\LINK.RSP
 if errorlevel 1 goto fail
-echo SUCCESS: Built out\FUGLOBAL.DLL
+if exist out\DIALGLO.DLL del out\DIALGLO.DLL
+ren out\dialglo.DLL DIALGLO.DLL
+echo SUCCESS: Built out\DIALGLO.DLL
 goto end
 
 :fail
-echo ERROR: NT build of FUGLOBAL.DLL failed.
+echo ERROR: NT build of DIALGLO.DLL failed.
 exit /b 1
 
 :end
